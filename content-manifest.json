@@ -1,0 +1,27 @@
+{
+  "contentAuthority": "Google Drive",
+  "publishingMode": "manual snapshot; refresh from Drive before publishing",
+  "editorialDocument": "https://docs.google.com/document/d/1R1VWFlhlfBuxeaFUQt1ecoOJzgFhYnLbXd-fOjZOgQ4/edit",
+  "websiteFolder": "https://drive.google.com/drive/folders/1-Qe85g-5R8Hw7f57jlKhct5KyjDfAwDz",
+  "projects": {
+    "go2-terrain-navigation": "https://docs.google.com/document/d/1ueNmaHmDGOGfFTrhcG_1HjFRXvnQuxc0yvyb75FR5OE/edit",
+    "nmpc-wbc-controller": "https://docs.google.com/document/d/1n7reXbOtpFC7t9wWFyd8bMAPhbjCHO4UP8tcXw5Pi5M/edit",
+    "silicon-synapse-lab": "https://docs.google.com/document/d/1Hydi4nJ5ROmBkyV66At596hRVuF-OKRnZMT-n9M4_RI/edit",
+    "unibots-uk-2023": "https://docs.google.com/document/d/1dGjd6sa80WisSREp3h-khTF6Il7iWnTkVhKQTP5HMMc/edit",
+    "mit-bwsi-auv-challenge": "https://docs.google.com/document/d/1lV7L_acHW1bIY_3HpHqv4Pj1V_tIsi53Hdw0-H_Dvk4/edit",
+    "nest": "https://docs.google.com/document/d/1gcKNKcjGMgAi87YYEr1Gd4ixTjDvTugsVW30bEk5w6Y/edit",
+    "mit-bwsi-tainternship-build-a-cubesat": "https://docs.google.com/document/d/1mlmqG-cHW3YbUgFnKLlsIx2Eb8NTi5f7UDiE0bSsOUg/edit",
+    "vex-robotics": "https://docs.google.com/document/d/1ZFST4BIK85F_BkY2T1uUV5lUMfK1K8HtI8h9kKbac_A/edit",
+    "robosail": "https://docs.google.com/document/d/1rEVPhc6jKl5vzOA9VxUVbJJCu0PwOJlbCy-htRIxPCA/edit",
+    "project-arcturus-personal-robot": "https://docs.google.com/document/d/1fzVyY66Hmqz2r9mMD9Igh2Ap84AjclCN35wluMpuurQ/edit",
+    "nuwave": "https://docs.google.com/document/d/13P_U-UFiXj10RK04Ai57Sw9_ZhnJFgk5XwRPuR63Hmg/edit",
+    "arm-adillo": "https://docs.google.com/document/d/1gYqKmcrRdTPsawlEhDs1DKkWMg7ns9oPybnVcPXBEVM/edit",
+    "tilemap-sfml-project": "https://docs.google.com/document/d/1e59LPeAAzZZrK3avXBRx4A6q335ihOkQE9aKTMbWX2s/edit",
+    "calculus-iii-graph-project": "https://docs.google.com/document/d/19gi7R78yr-xJ-c6aFJx1ThaKxN9IUtaRmpg-Ix_-Wbs/edit",
+    "cabinator-senior-project": "https://docs.google.com/document/d/1o_0TAJiWkGwlCvKvS5W-oTLu6yuKPggN-ZIV2nX22z8/edit",
+    "ez-shop-llc-start-up": "https://docs.google.com/document/d/1yVoArVKTwt3jSeMlUsHA60woJ1RtDLSxbz839ygPJ_U/edit",
+    "driverjolt-llc-start-up": "https://docs.google.com/document/d/1cNYFGbWwGtgTAsCG4tJNPugvW-Sczv2lFiKA0Y1xsBE/edit",
+    "robot-dog": "https://docs.google.com/document/d/1PnNvEDeoKqt6NQEZzihQBEmIJlayb1Yx/edit",
+    "ursula": "https://docs.google.com/document/d/1A4Fxr7VrxBmbE6WsXJybWNwlXfLFUGvN/edit"
+  }
+}
