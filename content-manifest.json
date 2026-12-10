@@ -43,5 +43,9 @@
     "https://drive.google.com/drive/folders/1ragxPWE7yWr1dHZoKUbeTrtu-qlef4TD",
     "https://drive.google.com/drive/folders/1WACu6WvKhBSoYHEnYy0C8TZbDVloAwL4",
     "https://drive.google.com/drive/folders/1t-DqBBRn0kDahKTSaiaA_xHGdkb5TJ7Z"
-  ]
+  ],
+  "nest_media": {
+    "folder": "https://drive.google.com/drive/folders/1LluoMGDzP7FXN_Ncmlj65a5V1TwwR8jN",
+    "selection": "nest-media-selection.json"
+  }
 }

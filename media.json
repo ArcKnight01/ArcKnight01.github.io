@@ -286,28 +286,37 @@
   "nest": {
     "images": [
       {
-        "src": "assets/nest-prototype-configurations.webp",
-        "alt": "MiniCOBRA prototype configurations",
-        "caption": "MiniCOBRA hardware from the NEST proposal."
+        "src": "assets/nest-full-robot.webp",
+        "alt": "The assembled MiniCOBRA snake robot.",
+        "caption": "The assembled MiniCOBRA snake robot.",
+        "source": "https://drive.google.com/file/d/10ENj3QrURnYBCoMgMnwYgKeZeEkYQiTe/view?usp=drivesdk"
       },
       {
-        "src": "assets/nest-1.webp",
-        "alt": "nest project photograph"
+        "src": "assets/nest-team.webp",
+        "alt": "The NEST team during a robot build session.",
+        "caption": "The NEST team during a robot build session.",
+        "source": "https://drive.google.com/file/d/13VNebdmyJ1FOtYv35-PxeuBYdT75urEQ/view?usp=drivesdk"
       },
       {
-        "src": "assets/nest-prototype-modules.webp",
-        "alt": "MiniCOBRA prototype joint modules and wiring",
-        "caption": "Prototype joint modules and wiring."
+        "src": "assets/nest-sketch.webp",
+        "alt": "Early sketches for the robot\u2019s modular enclosures and joints.",
+        "caption": "Early sketches for the robot\u2019s modular enclosures and joints.",
+        "source": "https://drive.google.com/file/d/1tHMnRR7vhAYuQjJjXFuEaSynR47FlCOs/view?usp=drivesdk"
       },
       {
-        "src": "assets/nest-joint-assembly.webp",
-        "alt": "MiniCOBRA assembled joint modules",
-        "caption": "Assembled joint modules."
-      },
+        "src": "assets/nest-cad.webp",
+        "alt": "CAD model of the full MiniCOBRA assembly.",
+        "caption": "CAD model of the full MiniCOBRA assembly.",
+        "source": "https://drive.google.com/file/d/159zevrH9iRsXOB3ZkI3aZv6W2sTK5usw/view?usp=drivesdk"
+      }
+    ],
+    "videos": [
       {
-        "src": "assets/nest-design-prototyping.webp",
-        "alt": "MiniCOBRA module CAD and printed prototypes",
-        "caption": "From CAD to physical module prototypes."
+        "src": "assets/nest-working-demo.mp4",
+        "poster": "assets/nest-working-poster.webp",
+        "title": "MiniCOBRA locomotion demonstration",
+        "caption": "Bench demonstration of the MiniCOBRA robot in motion.",
+        "source": "https://drive.google.com/file/d/1x2e28i0q6xhQXSg9uHclQgO1kfy1vFXe/view?usp=drivesdk"
       }
     ],
     "links": []

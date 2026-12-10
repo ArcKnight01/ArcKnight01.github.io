@@ -173,5 +173,45 @@
     "asset": "assets/nest-prototype-configurations.webp",
     "alt": "MiniCOBRA prototype in closed-loop configurations, from the NEST proposal",
     "type": "Drive photograph or technical figure"
+  },
+  {
+    "asset": "assets/nest-team.webp",
+    "source": "https://drive.google.com/file/d/13VNebdmyJ1FOtYv35-PxeuBYdT75urEQ/view?usp=drivesdk",
+    "source_name": "NEST-team.jpg",
+    "original_album": "https://photos.app.goo.gl/kpzVmctmH7jt6HBJ7",
+    "album_media_id": "AF1QipNgOh30fRsbzHpu4F5uIocNmg28-_TN0Q2LmpHG",
+    "type": "NEST selected album media"
+  },
+  {
+    "asset": "assets/nest-sketch.webp",
+    "source": "https://drive.google.com/file/d/1tHMnRR7vhAYuQjJjXFuEaSynR47FlCOs/view?usp=drivesdk",
+    "source_name": "NEST-sketch.jpg",
+    "original_album": "https://photos.app.goo.gl/kpzVmctmH7jt6HBJ7",
+    "album_media_id": "AF1QipMuN9wW9RaPs_6JFeTUX5D92EVGaO0rJvaa5_7c",
+    "type": "NEST selected album media"
+  },
+  {
+    "asset": "assets/nest-cad.webp",
+    "source": "https://drive.google.com/file/d/159zevrH9iRsXOB3ZkI3aZv6W2sTK5usw/view?usp=drivesdk",
+    "source_name": "NEST-cad.jpg",
+    "original_album": "https://photos.app.goo.gl/kpzVmctmH7jt6HBJ7",
+    "album_media_id": "AF1QipNT-pIL49viTelUPtRtni3fzmGpc8ky3ghfJPVR",
+    "type": "NEST selected album media"
+  },
+  {
+    "asset": "assets/nest-full-robot.webp",
+    "source": "https://drive.google.com/file/d/10ENj3QrURnYBCoMgMnwYgKeZeEkYQiTe/view?usp=drivesdk",
+    "source_name": "NEST-full-robot.jpg",
+    "original_album": "https://photos.app.goo.gl/kpzVmctmH7jt6HBJ7",
+    "album_media_id": "AF1QipOrPZ-wlOXp-UkA0DWvfyTgwSLczTKoWX-T44vg",
+    "type": "NEST selected album media"
+  },
+  {
+    "asset": "assets/nest-working-demo.mp4",
+    "source": "https://drive.google.com/file/d/1x2e28i0q6xhQXSg9uHclQgO1kfy1vFXe/view?usp=drivesdk",
+    "source_name": "NEST-working-demo.mp4",
+    "original_album": "https://photos.app.goo.gl/kpzVmctmH7jt6HBJ7",
+    "album_media_id": "AF1QipO2oZcQd-pbxe3P_Mc7ZMifZuJ6EIbNiGEgnCcM",
+    "type": "NEST selected album media"
   }
 ]

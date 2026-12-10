@@ -1,0 +1,49 @@
+{
+  "album": "https://photos.app.goo.gl/kpzVmctmH7jt6HBJ7",
+  "files": [
+    {
+      "name": "team",
+      "id": "13VNebdmyJ1FOtYv35-PxeuBYdT75urEQ",
+      "url": "https://drive.google.com/file/d/13VNebdmyJ1FOtYv35-PxeuBYdT75urEQ/view?usp=drivesdk",
+      "file_name": "NEST-team.jpg",
+      "mime_type": "image/jpeg"
+    },
+    {
+      "name": "sketch",
+      "id": "1tHMnRR7vhAYuQjJjXFuEaSynR47FlCOs",
+      "url": "https://drive.google.com/file/d/1tHMnRR7vhAYuQjJjXFuEaSynR47FlCOs/view?usp=drivesdk",
+      "file_name": "NEST-sketch.jpg",
+      "mime_type": "image/jpeg"
+    },
+    {
+      "name": "cad",
+      "id": "159zevrH9iRsXOB3ZkI3aZv6W2sTK5usw",
+      "url": "https://drive.google.com/file/d/159zevrH9iRsXOB3ZkI3aZv6W2sTK5usw/view?usp=drivesdk",
+      "file_name": "NEST-cad.jpg",
+      "mime_type": "image/jpeg"
+    },
+    {
+      "name": "full-robot",
+      "id": "10ENj3QrURnYBCoMgMnwYgKeZeEkYQiTe",
+      "url": "https://drive.google.com/file/d/10ENj3QrURnYBCoMgMnwYgKeZeEkYQiTe/view?usp=drivesdk",
+      "file_name": "NEST-full-robot.jpg",
+      "mime_type": "image/jpeg"
+    },
+    {
+      "name": "working-demo",
+      "id": "1x2e28i0q6xhQXSg9uHclQgO1kfy1vFXe",
+      "url": "https://drive.google.com/file/d/1x2e28i0q6xhQXSg9uHclQgO1kfy1vFXe/view?usp=drivesdk",
+      "file_name": "NEST-working-demo.mp4",
+      "mime_type": "video/mp4"
+    }
+  ],
+  "presentation": {
+    "cover": "full-robot",
+    "gallery": [
+      "team",
+      "sketch",
+      "cad"
+    ],
+    "video": "working-demo"
+  }
+}
