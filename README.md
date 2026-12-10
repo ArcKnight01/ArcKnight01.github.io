@@ -1,6 +1,6 @@
 # Aidan Carrier — Robotics Portfolio
 
-A static recreation of aidanrc.com in black and red, with upright rectangular photographs and four page tabs: About, Projects, Experience, and Contact. The name links to Home. Experience remains a stub; a separate CV tab is deferred. The original dated résumé link remains on About.
+A static recreation of aidanrc.com in black and red, with upright rectangular photographs and four page tabs: About, Projects, Experience, and Contact. The name links to Home. Experience presents brief research, engineering, and leadership summaries; a separate CV tab is deferred. The original dated résumé link remains on About.
 
 Google Drive is the content master. The editorial document owns adapted copy, navigation decisions, and News. Original Website/Projects documents own the project narratives. The site publishes a manual snapshot, not a live Drive connection.
 
@@ -12,4 +12,4 @@ The site has a homepage, four main pages, and nineteen project pages. `content-m
 
 `site.css` and `site.js` implement presentation and browser-local interactions. The `recreate_site.py` generator in the Sites source checkout produces the HTML from the published project snapshot. Refresh copy from Drive before regenerating and publishing. Preserve stable project paths and earlier `#project=` links.
 
-Original project images were recovered from aidanrc.com. Husky Carbon photograph: Silicon Synapse Lab. UniBots competition photography: Cambridge University. Videos remain hosted by their original YouTube channels.
+Project images combine recovered aidanrc.com media with matched Maker Portfolio originals, NEST prototype photographs, Gazebo simulation, and RViz screenshots. `media-provenance.json` records their Drive sources and match evidence. Image hover effects preserve fixed rectangular frames and respect reduced-motion preferences. Husky Carbon photograph: Silicon Synapse Lab. UniBots competition photography: Cambridge University. Videos remain hosted by their original YouTube channels.

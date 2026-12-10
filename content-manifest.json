@@ -28,12 +28,20 @@
     "Home": "https://docs.google.com/document/d/1B8Fmmk2l0lU0d1cnUqar3jqfxWaWZELlVD1urhOa5I4/edit",
     "About": "https://docs.google.com/document/d/1SloTnwtPaC6_fIKLkBMllzWAlHdf3AfleE2eU5WDMHY/edit",
     "Contact": "https://docs.google.com/document/d/1tBcMPvgXJlW306m7OSBI1KuLEtcxjUj1dNh0QOa1nuo/edit",
-    "News and adapted copy": "https://docs.google.com/document/d/1R1VWFlhlfBuxeaFUQt1ecoOJzgFhYnLbXd-fOjZOgQ4/edit"
+    "News and adapted copy": "https://docs.google.com/document/d/1R1VWFlhlfBuxeaFUQt1ecoOJzgFhYnLbXd-fOjZOgQ4/edit",
+    "Experience": "https://docs.google.com/document/d/16ZScqL1_QM4Ke4sHagpL53TFxl327X7S-f2rlN35BOY/edit"
   },
   "navigation": [
     "About",
     "Projects",
     "Experience",
     "Contact"
+  ],
+  "careerReference": "https://docs.google.com/document/d/1rNCk4LJ3pUGfciwVVI8k_uJ1xNGainDqXeepvfDCOLk/edit",
+  "mediaSources": [
+    "https://drive.google.com/drive/folders/19LKqPJt5ZDfkX6ks79B8Qf6aLNFJ1Dsy",
+    "https://drive.google.com/drive/folders/1ragxPWE7yWr1dHZoKUbeTrtu-qlef4TD",
+    "https://drive.google.com/drive/folders/1WACu6WvKhBSoYHEnYy0C8TZbDVloAwL4",
+    "https://drive.google.com/drive/folders/1t-DqBBRn0kDahKTSaiaA_xHGdkb5TJ7Z"
   ]
 }

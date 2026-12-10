@@ -125,7 +125,7 @@
       "I created a Python ROS node that read keyboard input using the Python keyboard library, publishing to topics which controlled Husky's legged locomotion. Then I worked with ArduPilot and MavROS to achieve similar functionality while flying. With the help of my Master's student, I was able to integrate these two together, alongside working on achieving waypoint control.",
       "Subsequent work focused on perception and navigation for Husky, integrating a modified A* path planning algorithm with modified weights for legged locomotion and flying, working alongside a PhD student (Kevin Wu) converting the packages to ROS2 Humble in Ubuntu 22.04 Jammy. The idea was to take working code from another robot (multi-morphobot a.k.a. M4) which was part of another Master's student's thesis, which currently takes data from depth cameras from Realsense depth cameras, IMUs and finds an optimization path using a modified A* algorithm with different weights for flying, crawling, driving etc, and translate that to Husky Carbon.",
       "Image of Husky Carbon taken from Silicon Synapse website (linked below)",
-      "Unitree G1 — Behavior Cloning (In Progress) I am working on a Unitree G1 humanoid behavior-cloning project. The project is in progress. Task definition, dataset, learning method, and results will be added as the work develops."
+      "Unitree G1 — Behavior Cloning (In Progress) I am working on a Unitree G1 humanoid behavior-cloning project using OptiTrack motion capture, numerical inverse kinematics, C++, and MuJoCo visualisation. The project is in progress."
     ],
     "source": "1Hydi4nJ5ROmBkyV66At596hRVuF-OKRnZMT-n9M4_RI"
   },
@@ -145,9 +145,17 @@
       "Wiring Diagram",
       "I drew a wiring diagram for the robot to streamline the design process, in the future, I would have used an online editor to do so, but for the purposes of this project, this was enough.",
       "Images from the Competition (Credit: Cambridge University)",
-      "View our GitHub Repository, which doubles as a repo for both this project and another project that is currently in development."
+      "View our GitHub Repository, which doubles as a repo for both this project and another project that is currently in development.",
+      "Robot architecture",
+      "NU-Tron used a Raspberry Pi 4 running Python, a four-motor drivetrain, and a powered intake for collecting ping-pong balls. A PiCamera supported fiducial-marker recognition with AprilTags and OpenCV, while a BNO085 IMU supplied orientation information. We designed the chassis in Fusion 360."
     ],
-    "source": "1dGjd6sa80WisSREp3h-khTF6Il7iWnTkVhKQTP5HMMc"
+    "source": "1dGjd6sa80WisSREp3h-khTF6Il7iWnTkVhKQTP5HMMc",
+    "references": [
+      {
+        "title": "Maker Portfolio Technical Document 2024",
+        "url": "https://docs.google.com/document/d/1DwES2orfkR8y0wdNlnQ9GThUG7SLruNaAb1tpayPJ60/edit"
+      }
+    ]
   },
   {
     "id": "mit-bwsi-auv-challenge",
@@ -201,9 +209,17 @@
       "I led mini-C.O.B.R.A. CAD improvements and robot fabrication within Northeastern SEDS, in association with the Silicon Synapse Lab. The mini-cobra is a one-third-scale replica of C.O.B.R.A., built around eleven Dynamixel XC330 actuators with interchangeable geometry attachments. Circular, elliptical, and square profiles were investigated for sidewinding and tumbling.",
       "The project explored sinusoidal sidewinding control and tumbling transformations in Simscape and Gazebo.",
       "The broader research direction proposes a swarm of snake robots for lunar exploration. Planned components include a Space ROS networking and autonomy framework, direct lander and delay-tolerant mesh communication, collaborative mapping, reinforcement-learning autonomy, and a ground-operator dashboard. These describe the intended architecture, rather than a claim of a fully demonstrated swarm.",
-      "Team: Brandon Petersen, Eric Cao, Joao Luiz Godoy Pereira, Alexander Poulin, Matthew Marsicano, and Surya Sai Ramoju. Advisors: Professor Alireza Ramezani and Professor Peter Whitney."
+      "Team: Brandon Petersen, Eric Cao, Joao Luiz Godoy Pereira, Alexander Poulin, Matthew Marsicano, and Surya Sai Ramoju. Advisors: Professor Alireza Ramezani and Professor Peter Whitney.",
+      "MiniCOBRA hardware",
+      "The MiniCOBRA platform uses eleven Dynamixel XC330 actuator modules with interchangeable geometry attachments. Circular, elliptical, and square attachments were investigated for sidewinding and tumbling. The prototype includes a static mock latching mechanism; the larger swarm architecture remains a research direction."
     ],
-    "source": "1gcKNKcjGMgAi87YYEr1Gd4ixTjDvTugsVW30bEk5w6Y"
+    "source": "1gcKNKcjGMgAi87YYEr1Gd4ixTjDvTugsVW30bEk5w6Y",
+    "references": [
+      {
+        "title": "NEST proposal",
+        "url": "https://docs.google.com/document/d/1T8dt1aE1hJiqtJvN0qgVCh_Sj3MO5T81s-QddalJlDA/edit"
+      }
+    ]
   },
   {
     "id": "mit-bwsi-tainternship-build-a-cubesat",
@@ -295,9 +311,17 @@
       "More Images",
       "These are images I took of various stages of the ARM-adillo robot's development before settling on the final design.",
       "All Projects",
-      "AUV Sinkers Robot"
+      "AUV Sinkers Robot",
+      "Mechanism and iteration",
+      "Two Torque-nado DC motors drove the long arms that pushed the robot off the ground. Smaller servo-driven arms caught the robot and lowered it after the flip. Iteration focused on gearbox alignment and motor timing so that the two sides moved together."
     ],
-    "source": "1gYqKmcrRdTPsawlEhDs1DKkWMg7ns9oPybnVcPXBEVM"
+    "source": "1gYqKmcrRdTPsawlEhDs1DKkWMg7ns9oPybnVcPXBEVM",
+    "references": [
+      {
+        "title": "Maker Portfolio Technical Document 2024",
+        "url": "https://docs.google.com/document/d/1DwES2orfkR8y0wdNlnQ9GThUG7SLruNaAb1tpayPJ60/edit"
+      }
+    ]
   },
   {
     "id": "tilemap-sfml-project",

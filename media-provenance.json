@@ -1,0 +1,177 @@
+[
+  {
+    "source": "https://drive.google.com/file/d/1ZiLJHdVV-L4trpLbfS3KLlKsuk-ZeR5W/view",
+    "source_name": "NUTronBuilding.jpeg",
+    "asset": "assets/unibots-uk-2023-13.webp",
+    "match": "Visually matching photograph; perceptual difference 0 / 256 bits",
+    "type": "existing website photo"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1uAwqcjOqgmV6frq8nNZE_4fUbO80ttiT/view",
+    "source_name": "1.0 ARMadilloPrototype.jpeg",
+    "asset": "assets/arm-adillo-2.webp",
+    "match": "Visually matching photograph; perceptual difference 1 / 256 bits",
+    "type": "existing website photo"
+  },
+  {
+    "source": "https://drive.google.com/file/d/17ugKz-YA6K5So8MdD4FphoTjrJWd9Igp/view",
+    "source_name": "7.2 VEXCompetitionDay.jpg",
+    "asset": "assets/vex-robotics-9.webp",
+    "match": "Visually matching photograph; perceptual difference 0 / 256 bits",
+    "type": "existing website photo"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1OpGRf8iLNJU8ADxB5fHfxrTxLTI8JMw6/view",
+    "source_name": "8.0 NUTronWiringDiagram.jpg",
+    "asset": "assets/unibots-uk-2023-3.webp",
+    "match": "Visually matching photograph; perceptual difference 0 / 256 bits",
+    "type": "existing website photo"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1qjRrewjlAH00Lo-ZdAr3B6xs7xiK5ZS3/view",
+    "source_name": "9.1 ProjectArcturusRobotFinalizedDesign.jpg",
+    "asset": "assets/project-arcturus-personal-robot-0.webp",
+    "match": "Visually matching photograph; perceptual difference 2 / 256 bits",
+    "type": "existing website photo"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1ZYObnjNkcIWpGHe7Cm0hY3WVwP_7Y80K/view",
+    "source_name": "8.3 NUTronAbovePerspective.jpeg",
+    "asset": "assets/unibots-uk-2023-14.webp",
+    "match": "Visually matching photograph; perceptual difference 0 / 256 bits",
+    "type": "existing website photo"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1jpCOb0VzhqHF6hNxHxQMG4aSH5f_NFhR/view",
+    "source_name": "1.1 ARMadilloFinalVersion.jpeg",
+    "asset": "assets/arm-adillo-0.webp",
+    "match": "Visually matching photograph; perceptual difference 3 / 256 bits",
+    "type": "existing website photo"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1zcSiOmlJUXYGJfMnwpW4lbdx5HESTte6/view",
+    "source_name": "4.0 SailBoatElectronics.jpeg",
+    "asset": "assets/robosail-4.webp",
+    "match": "Visually matching photograph; perceptual difference 2 / 256 bits",
+    "type": "existing website photo"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1cMbkenU4NBUE7QBpjWNZgcRoQceMFyI1/view",
+    "source_name": "2.1 AUVModifiedPayloadCloseup.png",
+    "asset": "assets/maker-auv-payload.webp",
+    "alt": "Modified AUV payload: Raspberry Pi, camera, and electronics",
+    "match": "Same named subject as the website; additional or original source photograph",
+    "type": "portfolio source"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1Czk07Tv7PJ9QeNv4SMOH5TGcZblO4Pt3/view",
+    "source_name": "2.2 frame_3.jpg",
+    "asset": "assets/maker-auv-camera.webp",
+    "alt": "AUV camera frame showing the underwater buoy course",
+    "match": "Same named subject as the website; additional or original source photograph",
+    "type": "portfolio source"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1tBpEJCQXD391cIsNceRGyPoHKheZQMSX/view",
+    "source_name": "7.0 BuildingPhoebePicture.jpeg",
+    "asset": "assets/maker-building-phoebe.webp",
+    "alt": "Building the Phoebe VEX robot",
+    "match": "Same named subject as the website; additional or original source photograph",
+    "type": "portfolio source"
+  },
+  {
+    "source": "https://drive.google.com/file/d/14JtnXd9WGrD0RljpOMpz730GRL7yRtaz/view",
+    "source_name": "7.4 PhoebeIntakeSystemZoomed.jpeg",
+    "asset": "assets/maker-phoebe-intake.webp",
+    "alt": "Phoebe robot intake system",
+    "match": "Same named subject as the website; additional or original source photograph",
+    "type": "portfolio source"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1bl6fCoSGmujJKWo_PD3DpjCYrsdBEIt-/view",
+    "source_name": "7.3 PhoebeFullRobot.jpeg",
+    "asset": "assets/maker-phoebe-robot.webp",
+    "alt": "Phoebe VEX robot",
+    "match": "Same named subject as the website; additional or original source photograph",
+    "type": "portfolio source"
+  },
+  {
+    "source": "https://drive.google.com/file/d/11wry4PoDEaY41BGJF17pLuSpZ41-m8AS/view",
+    "source_name": "3.0 BWSICubeSat.jpeg",
+    "asset": "assets/maker-cubesat-flatsat.webp",
+    "alt": "BeaverWorks CubeSat FlatSat prototype",
+    "match": "Same named subject as the website; additional or original source photograph",
+    "type": "portfolio source"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1bw7O5qZx3scIunwSmc3te8L_F13uChMZ/view",
+    "source_name": "8.1 NUTronCADScreenshot.png",
+    "asset": "assets/maker-nutron-cad.webp",
+    "alt": "NU-Tron Fusion 360 CAD model",
+    "match": "Same named subject as the website; additional or original source photograph",
+    "type": "portfolio source"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1ZpfjICTid6gdGcWB0zYSNeBgFNNfJ41z/view",
+    "source_name": "8.2 NUTron.jpg",
+    "asset": "assets/maker-nutron-front.webp",
+    "alt": "NU-Tron competition robot",
+    "match": "Same named subject as the website; additional or original source photograph",
+    "type": "portfolio source"
+  },
+  {
+    "source": "https://drive.google.com/file/d/11XILJdLcPWWQAFxrHoqEQhJQLQZpA3wA/view",
+    "source_name": "20190126_093427 (1).jpg",
+    "asset": "assets/home-2.webp",
+    "match": "Matches the original website filename 20190126_093427.jpg and original byte size",
+    "type": "existing website photo"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1uwWVgYyMKEXQiiae_dtkvvL7nG_D3uQl/view",
+    "asset": "assets/go2-rviz-mapping.webp",
+    "alt": "RViz view of the Go2 and its elevation map",
+    "type": "Drive photograph or technical figure"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1Back71DK9psj1dRMP6sk2iHN6xJlJMfG/view",
+    "asset": "assets/go2-rviz-navigation.webp",
+    "alt": "RViz terrain map alongside camera and depth views",
+    "type": "Drive photograph or technical figure"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1Bryg1IKOHQdbHTIU9DM4jmrh0RUqtJ5S/view",
+    "asset": "assets/go2-rviz-terrain.webp",
+    "alt": "Go2 robot on a colour-coded terrain map in RViz",
+    "type": "Drive photograph or technical figure"
+  },
+  {
+    "source": "https://drive.google.com/file/d/11XIaeYZZWL-5IQssx2wJS4Q2oKvRwzym/view",
+    "asset": "assets/go2-gazebo-controller.webp",
+    "alt": "Go2 in a Gazebo simulation with scattered obstacles",
+    "type": "Gazebo video frame"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1vZ9MHLrjRZhZla6IM3llKCbuJoiVAiTA/view",
+    "asset": "assets/nest-prototype-modules.webp",
+    "alt": "MiniCOBRA prototype joint modules and wiring",
+    "type": "Drive photograph or technical figure"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1wpa0MRirIBV-u5GoX5XI0xAfEA0cbvvX/view",
+    "asset": "assets/nest-joint-assembly.webp",
+    "alt": "Assembled MiniCOBRA joint modules",
+    "type": "Drive photograph or technical figure"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1NvMs-XlNzIb-9OSe7gp4tlQE7TK0bDah/view",
+    "asset": "assets/nest-design-prototyping.webp",
+    "alt": "MiniCOBRA module prototypes beside their CAD design",
+    "type": "Drive photograph or technical figure"
+  },
+  {
+    "source": "https://docs.google.com/document/d/1T8dt1aE1hJiqtJvN0qgVCh_Sj3MO5T81s-QddalJlDA/edit",
+    "asset": "assets/nest-prototype-configurations.webp",
+    "alt": "MiniCOBRA prototype in closed-loop configurations, from the NEST proposal",
+    "type": "Drive photograph or technical figure"
+  }
+]

@@ -28,6 +28,10 @@
       {
         "src": "assets/projects-4.webp",
         "alt": "mit bwsi tainternship build a cubesat project photograph"
+      },
+      {
+        "src": "assets/maker-cubesat-flatsat.webp",
+        "alt": "CubeSat FlatSat prototype"
       }
     ],
     "links": []
@@ -77,6 +81,18 @@
       {
         "src": "assets/vex-robotics-10.webp",
         "alt": "Tower Takeover VEX robot design"
+      },
+      {
+        "src": "assets/maker-building-phoebe.webp",
+        "alt": "Building the Phoebe robot"
+      },
+      {
+        "src": "assets/maker-phoebe-intake.webp",
+        "alt": "Phoebe robot intake system"
+      },
+      {
+        "src": "assets/maker-phoebe-robot.webp",
+        "alt": "Phoebe VEX robot"
       }
     ],
     "links": [
@@ -149,6 +165,14 @@
       {
         "src": "assets/unibots-uk-2023-15.webp",
         "alt": "unibots uk 2023 project photograph"
+      },
+      {
+        "src": "assets/maker-nutron-cad.webp",
+        "alt": "NU-Tron Fusion 360 CAD model"
+      },
+      {
+        "src": "assets/maker-nutron-front.webp",
+        "alt": "NU-Tron competition robot"
       }
     ],
     "links": [
@@ -262,8 +286,28 @@
   "nest": {
     "images": [
       {
+        "src": "assets/nest-prototype-configurations.webp",
+        "alt": "MiniCOBRA prototype configurations",
+        "caption": "MiniCOBRA hardware from the NEST proposal."
+      },
+      {
         "src": "assets/nest-1.webp",
         "alt": "nest project photograph"
+      },
+      {
+        "src": "assets/nest-prototype-modules.webp",
+        "alt": "MiniCOBRA prototype joint modules and wiring",
+        "caption": "Prototype joint modules and wiring."
+      },
+      {
+        "src": "assets/nest-joint-assembly.webp",
+        "alt": "MiniCOBRA assembled joint modules",
+        "caption": "Assembled joint modules."
+      },
+      {
+        "src": "assets/nest-design-prototyping.webp",
+        "alt": "MiniCOBRA module CAD and printed prototypes",
+        "caption": "From CAD to physical module prototypes."
       }
     ],
     "links": []
@@ -314,6 +358,16 @@
       {
         "src": "assets/mit-bwsi-auv-challenge-11.webp",
         "alt": "mit bwsi auv challenge project photograph"
+      },
+      {
+        "src": "assets/maker-auv-payload.webp",
+        "alt": "AUV payload close-up",
+        "caption": "Raspberry Pi and camera payload from the Maker Portfolio."
+      },
+      {
+        "src": "assets/maker-auv-camera.webp",
+        "alt": "AUV camera view of the buoy course",
+        "caption": "Image captured by the AUV camera."
       }
     ],
     "links": [
@@ -382,6 +436,36 @@
       {
         "src": "assets/arm-adillo-2.webp",
         "alt": "arm adillo project photograph"
+      }
+    ],
+    "links": []
+  },
+  "go2-terrain-navigation": {
+    "images": [
+      {
+        "src": "assets/go2-rviz-mapping.webp",
+        "alt": "Go2 elevation mapping in RViz",
+        "caption": "RViz elevation-map visualisation. Simulation output; not a hardware result."
+      },
+      {
+        "src": "assets/go2-rviz-navigation.webp",
+        "alt": "RViz terrain map and camera views",
+        "caption": "RViz map, camera, and depth views."
+      },
+      {
+        "src": "assets/go2-rviz-terrain.webp",
+        "alt": "Go2 on an RViz terrain map",
+        "caption": "Terrain visualisation in RViz."
+      }
+    ],
+    "links": []
+  },
+  "nmpc-wbc-controller": {
+    "images": [
+      {
+        "src": "assets/go2-gazebo-controller.webp",
+        "alt": "Go2 controller simulation in Gazebo",
+        "caption": "Frame from the new_swing_many_boxes Gazebo recording. A simulation illustration, not proof of controller performance."
       }
     ],
     "links": []
