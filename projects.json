@@ -131,7 +131,7 @@
   },
   {
     "id": "unibots-uk-2023",
-    "title": "NU-Tron",
+    "title": "NULondon Robotics Club — UniBots UK 2023",
     "subtitle": "From a new club to first place",
     "category": "Robotics",
     "route": "unibots-uk-2023",
@@ -151,7 +151,7 @@
   },
   {
     "id": "mit-bwsi-auv-challenge",
-    "title": "Beneath the surface",
+    "title": "MIT BWSI AUV Challenge",
     "subtitle": "MIT BeaverWorks AUV Challenge",
     "category": "Robotics",
     "route": "mit-bwsi-auv-challenge",
@@ -207,7 +207,7 @@
   },
   {
     "id": "mit-bwsi-tainternship-build-a-cubesat",
-    "title": "Build-A-CubeSat",
+    "title": "MIT BWSI Build-A-CubeSat",
     "subtitle": "Teaching spacecraft to find their attitude",
     "category": "Aerospace",
     "route": "mit-bwsi-tainternship-build-a-cubesat",
@@ -314,7 +314,7 @@
   },
   {
     "id": "calculus-iii-graph-project",
-    "title": "Calculus in code",
+    "title": "Calculus III Graph Project",
     "subtitle": "Self-directed mathematics",
     "category": "Software",
     "route": "calculus-iii-graph-project",

@@ -23,5 +23,17 @@
     "driverjolt-llc-start-up": "https://docs.google.com/document/d/1cNYFGbWwGtgTAsCG4tJNPugvW-Sczv2lFiKA0Y1xsBE/edit",
     "robot-dog": "https://docs.google.com/document/d/1PnNvEDeoKqt6NQEZzihQBEmIJlayb1Yx/edit",
     "ursula": "https://docs.google.com/document/d/1A4Fxr7VrxBmbE6WsXJybWNwlXfLFUGvN/edit"
-  }
+  },
+  "pages": {
+    "Home": "https://docs.google.com/document/d/1B8Fmmk2l0lU0d1cnUqar3jqfxWaWZELlVD1urhOa5I4/edit",
+    "About": "https://docs.google.com/document/d/1SloTnwtPaC6_fIKLkBMllzWAlHdf3AfleE2eU5WDMHY/edit",
+    "Contact": "https://docs.google.com/document/d/1tBcMPvgXJlW306m7OSBI1KuLEtcxjUj1dNh0QOa1nuo/edit",
+    "News and adapted copy": "https://docs.google.com/document/d/1R1VWFlhlfBuxeaFUQt1ecoOJzgFhYnLbXd-fOjZOgQ4/edit"
+  },
+  "navigation": [
+    "About",
+    "Projects",
+    "Experience",
+    "Contact"
+  ]
 }
