@@ -29,8 +29,7 @@ window.addEventListener('scroll', () => {
     const scrollRange = document.documentElement.scrollHeight - innerHeight;
     document.querySelector('.reading-progress').style.width = `${scrollRange > 0 ? scrollY / scrollRange * 100 : 0}%`;
     const portrait = document.querySelector('.portrait-frame img');
-    if (!motionPaused && !reducedMotion.matches && innerWidth > 700 && scrollY < innerHeight) portrait.style.transform = `scale(1.05) translateY(${Math.min(scrollY * .06,45)}px)`;
-    else portrait.style.transform = '';
+    portrait.style.transform = '';
     scrollScheduled = false;
   });
 }, {passive:true});
