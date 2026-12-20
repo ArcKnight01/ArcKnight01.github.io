@@ -57,3 +57,58 @@ if (location.hash.startsWith('#project=')) {
   const id = decodeURIComponent(location.hash.slice(9));
   if (/^[a-z0-9-]+$/.test(id)) location.replace(`/${id}/`);
 }
+
+// Animate individual elements so long sections stay readable on small screens.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('.story > :is(h1,h2,p,.button), .shot, .chapter > .film, .pipeline h3, .pipeline p, .turn a, .project-copy .button').forEach(element => {
+    element.classList.add('arrive');
+    element.style.setProperty('--delay', element.previousElementSibling ? '75ms' : '0ms');
+    observer.observe(element);
+  });
+}
+
+const photos = [...document.querySelectorAll('.shot a')];
+if (photos.length && 'HTMLDialogElement' in window) {
+  const viewer = document.createElement('dialog');
+  viewer.className = 'viewer';
+  viewer.setAttribute('aria-label', 'Project photos');
+  viewer.innerHTML = `
+    <button aria-label="Close" autofocus>×</button>
+    <img alt="">
+    <div>
+      <p aria-live="polite"></p>
+      <button aria-label="Previous photo">←</button>
+      <button aria-label="Next photo">→</button>
+    </div>`;
+  document.body.append(viewer);
+  const [close, previous, next] = viewer.querySelectorAll('button');
+  const image = viewer.querySelector('img');
+  let current = 0;
+  function show(index) {
+    current = (index + photos.length) % photos.length;
+    const photo = photos[current];
+    image.src = photo.href;
+    image.alt = photo.querySelector('img').alt;
+    viewer.querySelector('p').textContent = `${current + 1} / ${photos.length} · ${image.alt}`;
+  }
+  photos.forEach((photo, index) => {
+    photo.setAttribute('aria-haspopup', 'dialog');
+    photo.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      show(index);
+      viewer.showModal();
+    });
+  });
+  previous.hidden = next.hidden = photos.length < 2;
+  previous.onclick = () => show(current - 1);
+  next.onclick = () => show(current + 1);
+  close.onclick = () => viewer.close();
+  viewer.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') previous.click();
+    if (event.key === 'ArrowRight') next.click();
+  });
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close();
+  });
+}
