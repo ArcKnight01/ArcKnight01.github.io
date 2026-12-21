@@ -1,75 +1,90 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>NMPC-WBC Legged Controller | Aidan Carrier</title><meta content="A path describes where a robot should go. It does not specify how a floating body and twelve actuated joints should coordinate contact forces, footholds, and joint torques. This project studies that connection for the Unitree Go2." name="description"/><meta content="#080808" name="theme-color"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e1252f'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='white'%3EAC%3C/text%3E%3C/svg%3E" rel="icon"/><link href="/site.css?v=stories-1" rel="stylesheet"/><script defer="" src="/site.js?v=stories-1"></script></head><body><a class="skip" href="#main">Skip to content</a>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>NMPC-WBC Legged Controller | Aidan Carrier</title><meta content="A path describes where a robot should go. It does not specify how a floating body and twelve actuated joints should coordinate contact forces, footholds, and joint torques. This project studies that connection for the Unitree Go2." name="description"/><meta content="#080808" name="theme-color"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e1252f'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='white'%3EAC%3C/text%3E%3C/svg%3E" rel="icon"/><link href="/site.css?v=fieldwork-2" rel="stylesheet"/><script defer="" src="/site.js?v=fieldwork-2"></script></head><body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <div class="header-inner"><a class="brand" href="/">Aidan Carrier</a><button aria-controls="navigation" aria-expanded="false" class="menu-toggle">Menu</button>
 <nav aria-label="Main navigation" id="navigation"><a href="/about/">About</a><a aria-current="page" href="/projects/">Projects</a><a href="/experience/">Experience</a><a href="/contact-us/">Contact</a><a class="github-link" href="https://github.com/ArcKnight01" rel="noopener noreferrer" target="_blank">GitHub</a></nav></div></header>
 <main id="main">
 <article class="case-study container"><a class="back-link" href="/projects/">All Projects</a>
-<section class="chapter paired opening">
+<section class="chapter opening paired">
 <div class="story">
-<p class="eyebrow">Robotics</p>
+<p class="eyebrow">EECE 5550 · Mobile Robotics</p>
 <h1>NMPC-WBC Legged Controller</h1>
-<p class="case-subtitle">EECE5550 — Mobile Robotics</p>
-<p class="status-label">In progress — controller integration and validation</p>
-<p class="project-media-caption">Frame from the new_swing_many_boxes Gazebo recording. A simulation illustration, not proof of controller performance.</p>
-<h2>The challenge</h2>
-<p>A path describes where a robot should go. It does not specify how a floating body and twelve actuated joints should coordinate contact forces, footholds, and joint torques. This project studies that connection for the Unitree Go2.</p></div>
-<figure class="shot"><a href="/assets/go2-gazebo-controller.webp"><img alt="NMPC-WBC Legged Controller project" fetchpriority="high" height="710" src="/assets/go2-gazebo-controller.webp" width="758"/><span aria-hidden="true">NMPC-WBC Legged Controller project</span></a></figure>
+<p>A waypoint tells the Go2 where to go. We had to decide which feet could support it, where to step next and how much torque to send to each joint. We tested our controller on a sixteen-waypoint loop over rough terrain in Gazebo.</p><a class="button" href="/assets/go2-control-report.pdf">Read final report</a><a class="button" href="#demos">Watch demos</a></div>
+<figure class="shot"><a href="/assets/go2-gazebo-controller.webp"><img fetchpriority="high" src="/assets/go2-gazebo-controller.webp" alt="Unitree Go2 · Gazebo simulation" width="758" height="710"><span aria-hidden="true">Unitree Go2 · Gazebo simulation</span></a></figure>
 </section>
-<section class="chapter">
+<section class="chapter wide">
+<div class="story"><dl class="metrics">
+<div><dt>Waypoints reached</dt><dd>16 of 16</dd></div>
+<div><dt>Mean loop time</dt><dd>99.3 s</dd></div>
+<div><dt>RMS cross-track error</dt><dd>0.41 m</dd></div></dl></div>
+</section>
+<section class="chapter paired">
 <div class="story">
-<h2>Team and contribution</h2>
-<p>A team project by Aidan Carrier, Andrew Schwebel, and Matt Geisel for EECE5550 Mobile Robotics at Northeastern University. My work connects the control formulation, system diagrams, equation references, modular ROS 2 interfaces, and integration with the companion terrain-aware navigation stack.</p></div>
+<h2>From a route to twelve joints</h2>
+<p>Andrew Schwebel, Matt Geisel and I built a hierarchical controller for the simulated Unitree Go2. My work connected the control equations, architecture diagrams and ROS 2 interfaces with the companion navigation stack.</p>
+<p>A contact-aided extended Kalman filter combined the IMU, joint kinematics and foot contacts. A planted foot gave the estimator a reference for how the body moved above it.</p></div>
+<figure class="shot"><a href="/assets/go2-system.webp"><img loading="lazy" src="/assets/go2-system.webp" alt="System architecture · navigation, estimation and control" width="2200" height="782"><span aria-hidden="true">System architecture · navigation, estimation and control</span></a></figure>
 </section>
-<section class="chapter">
+<section class="chapter paired">
 <div class="story">
-<h2>Estimate the robot state</h2>
-<p>A contact-aided estimator combines IMU measurements, joint kinematics, and foot-contact information to estimate the floating-base state. Position, orientation, velocity, and joint motion must be expressed with consistent frames and timestamps before they can support feedback control.</p></div>
+<h2>Choosing the next foothold</h2>
+<p>The gait schedule determined which feet were supporting the body and which were in swing. The foothold planner started with a nominal landing point and evaluated nearby terrain, penalizing edges and large mid-swing changes.</p>
+<p>A late change to the landing point could leave too little time for the foot to reach it. The swing reference and contact schedule had to agree with the controller’s timing.</p></div>
+<figure class="shot"><a href="/assets/go2-footholds.webp"><img loading="lazy" src="/assets/go2-footholds.webp" alt="Locomotion reference · gait, footholds and swing trajectories" width="2200" height="765"><span aria-hidden="true">Locomotion reference · gait, footholds and swing trajectories</span></a></figure>
 </section>
-<section class="chapter">
+<section class="chapter paired">
 <div class="story">
-<h2>Plan motion over a horizon</h2>
-<p>The nonlinear model predictive controller uses an optimal-control formulation to plan body motion and contact forces over a finite horizon. The design uses OCS2 and a centroidal model, with a gait schedule and foothold references providing contact structure.</p></div>
+<h2>Two control loops</h2>
+<p>At a nominal 100 Hz, our nonlinear model predictive controller used OCS2 to plan body motion and contact forces over the next 0.75 seconds. It applied the beginning of the plan, then solved again with a fresh estimate.</p>
+<p>At 200 Hz, the whole-body controller used Pinocchio dynamics and qpOASES to turn that plan into joint torques while respecting friction, contact and actuator limits.</p></div>
+<figure class="shot"><a href="/assets/go2-waypoints.webp"><img loading="lazy" src="/assets/go2-waypoints.webp" alt="Sixteen-waypoint loop · simulated and estimated trajectories" width="1442" height="1686"><span aria-hidden="true">Sixteen-waypoint loop · simulated and estimated trajectories</span></a></figure>
 </section>
-<section class="chapter">
+<section class="chapter paired">
 <div class="story">
-<h2>Turn a plan into whole-body motion</h2>
-<p>The quadratic-program whole-body controller coordinates desired body motion, stance contacts, and swing-foot tasks under robot dynamics and contact constraints. Friction limits, actuator limits, and contact scheduling connect the mathematical plan to feasible joint torques.</p></div>
+<h2>How far did the robot drift?</h2>
+<p>Our controller and the Legubiao baseline both reached all sixteen waypoints in the three runs used for each mean. Our mean loop time was 99.3 seconds versus 133.6 seconds for the baseline. RMS cross-track error went from 1.00 m to 0.41 m.</p>
+<p>The hybrid paired our locomotion reference with the baseline controller. It stalled in every run, averaging 2.67 waypoints. The report excludes two additional attempts from the means. Our robot fell after four waypoints in one, and the baseline stopped after three in the other.</p></div>
+<figure class="shot"><a href="/assets/go2-drift.webp"><img loading="lazy" src="/assets/go2-drift.webp" alt="Lateral drift and goals passed · three-run comparison" width="1792" height="1618"><span aria-hidden="true">Lateral drift and goals passed · three-run comparison</span></a></figure>
 </section>
-<section class="chapter">
+<section class="chapter paired">
 <div class="story">
-<h2>Connect the modules</h2>
-<p>State estimation, locomotion reference generation, NMPC, WBC, and the execution interface are separated into ROS 2 packages. The MPC publishes a policy for the WBC to sample at the measured-state time; the execution interface relays the resulting command to the robot-control layer.</p></div>
+<h2>When a stationary robot turns</h2>
+<p>Even at rest, the simulated gyro’s yaw-rate signal alternated sign every millisecond. A small bias accumulated into about one degree of heading drift per second. We fused FAST-LIO corrections into the estimator to reduce that drift.</p>
+<p>In a single diagnostic run, we supplied simulator ground truth for odometry and foothold heights. The loop took 92.4 seconds with 0.10 m RMS cross-track error. That run shows how much the controller depended on the quality of its inputs.</p></div>
+<figure class="shot"><a href="/assets/go2-yaw.webp"><img loading="lazy" src="/assets/go2-yaw.webp" alt="Estimated and simulated body yaw over the loop" width="1792" height="1163"><span aria-hidden="true">Estimated and simulated body yaw over the loop</span></a></figure>
 </section>
-<section class="chapter">
+<section class="chapter wide">
 <div class="story">
-<h2>Why the handoffs matter</h2>
-<p>A valid optimization result is only useful when the next module can interpret its timing, contact phase, and reference frame. Integration work therefore examines stale policies, planned versus measured contact, touchdown information, controller ownership, and safe behavior when a command is rejected.</p></div>
+<h2 id="demos">Simulation videos</h2>
+<div class="pipeline demos">
+<div>
+<div class="film">
+<div class="video-frame"><button type="button" class="video-poster" aria-label="Play Gazebo simulation" data-player><img loading="lazy" src="/assets/go2-gazebo-controller.webp" alt=""><span class="play-label">Play video</span></button><template><iframe title="Gazebo simulation" loading="lazy" src="https://www.youtube-nocookie.com/embed/nXRkz19xFPk" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></template></div><a href="https://www.youtube.com/watch?v=nXRkz19xFPk">Watch on YouTube</a></div>
+<h3>Gazebo simulation</h3>
+<p>Watch the Go2 adjust its steps as the terrain changes.</p></div>
+<div>
+<div class="film">
+<div class="video-frame"><button type="button" class="video-poster" aria-label="Play RViz visualization" data-player><img loading="lazy" src="/assets/go2-rviz-navigation.webp" alt=""><span class="play-label">Play video</span></button><template><iframe title="RViz visualization" loading="lazy" src="https://www.youtube-nocookie.com/embed/U1N4qltKPI4" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></template></div><a href="https://www.youtube.com/watch?v=U1N4qltKPI4">Watch on YouTube</a></div>
+<h3>RViz visualization</h3>
+<p>See the same controller from the perspective of the robot’s sensor and planning data.</p></div>
+<div>
+<div class="film">
+<div class="video-frame"><button type="button" class="video-poster" aria-label="Play Ground-truth comparison" data-player><img loading="lazy" src="/assets/go2-waypoints.webp" alt=""><span class="play-label">Play video</span></button><template><iframe title="Ground-truth comparison" loading="lazy" src="https://www.youtube-nocookie.com/embed/42eAqV6dmxg" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></template></div><a href="https://www.youtube.com/watch?v=42eAqV6dmxg">Watch on YouTube</a></div>
+<h3>Ground-truth comparison</h3>
+<p>Compare the estimated-state run with the simulator-assisted diagnostic.</p></div>
+<div>
+<div class="film">
+<div class="video-frame"><button type="button" class="video-poster" aria-label="Play Baseline comparison" data-player><img loading="lazy" src="/assets/go2-drift.webp" alt=""><span class="play-label">Play video</span></button><template><iframe title="Baseline comparison" loading="lazy" src="https://www.youtube-nocookie.com/embed/Q3RKv7Lc4uk" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></template></div><a href="https://www.youtube.com/watch?v=Q3RKv7Lc4uk">Watch on YouTube</a></div>
+<h3>Baseline comparison</h3>
+<p>Compare our controller with the Legubiao quadruped controller.</p></div></div></div>
 </section>
-<section class="chapter">
+<section class="chapter ">
 <div class="story">
-<h2>Current status</h2>
-<p>The controller and its integration are in active development. The workspace includes a third-party quadruped-control baseline as well as custom controller profiles. Documentation and component checks should not be read as proof that every profile is stable or validated on hardware.</p></div>
+<h2>Project resources</h2><a class="button" href="https://github.com/ArcKnight01/NMPC-WBC-legged-controller">Controller source</a><a class="button" href="https://gitlab.com/eece5554_rsn_project/EECE555x_Project_Diagrams">System diagrams</a><a class="button" href="https://gitlab.com/eece5554_rsn_project/traversability">Navigation source · GitLab access required</a>
+<h2>Companion project</h2><a class="button" href="/go2-terrain-navigation/">Go2 Terrain-Aware Navigation</a></div>
 </section>
-<section class="chapter">
-<div class="story">
-<h2>Tools and methods</h2>
-<p>ROS 2 Jazzy, OCS2, Pinocchio, qpOASES, nonlinear model predictive control, quadratic programming, contact-aided state estimation, and Gazebo simulation.</p></div>
-</section>
-<section class="chapter">
-<div class="story">
-<h2>Companion project</h2>
-<p>Go2 Terrain-Aware Navigation provides terrain representation, a planned path, and trajectory-following commands. These are distinct course projects that share a robot and carefully defined interfaces.</p></div>
-</section>
-<section class="chapter">
-<div class="story">
-<h2>Source repository</h2>
-<p><a href="https://github.com/ArcKnight01/NMPC-WBC-legged-controller" rel="noopener noreferrer" target="_blank">View source repository</a></p></div>
-</section>
-<div class="related-project">
-<p class="eyebrow">COMPANION PROJECT</p><a href="/go2-terrain-navigation/">Go2 Terrain-Aware Navigation</a></div>
-<nav aria-label="Project navigation" class="turn"><a class="button" href="/projects/">All Projects</a><a class="button" href="/silicon-synapse-lab/">Next · Silicon Synapse Lab →</a></nav>
+<nav aria-label="Project navigation" class="turn"><a class="button" href="/projects/">All Projects</a><a class="button" href="/silicon-synapse-lab/">Next · Silicon Synapse Lab</a></nav>
 </article>
 </main>
 <footer class="site-footer">

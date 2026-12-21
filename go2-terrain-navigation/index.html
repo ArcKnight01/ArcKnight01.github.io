@@ -1,71 +1,88 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Go2 Terrain-Aware Navigation | Aidan Carrier</title><meta content="A quadruped can step where a wheeled robot cannot, but it still needs to know which terrain supports a safe route. This project connects perception, terrain representation, path planning, and trajectory following for the Unitree Go2 EDU." name="description"/><meta content="#080808" name="theme-color"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e1252f'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='white'%3EAC%3C/text%3E%3C/svg%3E" rel="icon"/><link href="/site.css?v=stories-1" rel="stylesheet"/><script defer="" src="/site.js?v=stories-1"></script></head><body><a class="skip" href="#main">Skip to content</a>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Go2 Terrain-Aware Navigation | Aidan Carrier</title><meta content="A quadruped can step where a wheeled robot cannot, but it still needs to know which terrain supports a safe route. This project connects perception, terrain representation, path planning, and trajectory following for the Unitree Go2 EDU." name="description"/><meta content="#080808" name="theme-color"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e1252f'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='white'%3EAC%3C/text%3E%3C/svg%3E" rel="icon"/><link href="/site.css?v=fieldwork-2" rel="stylesheet"/><script defer="" src="/site.js?v=fieldwork-2"></script></head><body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <div class="header-inner"><a class="brand" href="/">Aidan Carrier</a><button aria-controls="navigation" aria-expanded="false" class="menu-toggle">Menu</button>
 <nav aria-label="Main navigation" id="navigation"><a href="/about/">About</a><a aria-current="page" href="/projects/">Projects</a><a href="/experience/">Experience</a><a href="/contact-us/">Contact</a><a class="github-link" href="https://github.com/ArcKnight01" rel="noopener noreferrer" target="_blank">GitHub</a></nav></div></header>
 <main id="main">
 <article class="case-study container"><a class="back-link" href="/projects/">All Projects</a>
-<section class="chapter paired opening">
+<section class="chapter opening paired">
 <div class="story">
-<p class="eyebrow">Robotics</p>
+<p class="eyebrow">EECE 5554 · Robot Sensing and Navigation</p>
 <h1>Go2 Terrain-Aware Navigation</h1>
-<p class="case-subtitle">EECE5554 — Robot Sensing and Navigation</p>
-<p class="status-label">In progress — simulation integration and validation</p>
-<p class="project-media-caption">Terrain visualisation in RViz.</p>
-<h2>The challenge</h2>
-<p>A quadruped can step where a wheeled robot cannot, but it still needs to know which terrain supports a safe route. This project connects perception, terrain representation, path planning, and trajectory following for the Unitree Go2 EDU.</p></div>
-<figure class="shot"><a href="/assets/go2-rviz-terrain.webp"><img alt="Go2 Terrain-Aware Navigation project" fetchpriority="high" height="706" src="/assets/go2-rviz-terrain.webp" width="1068"/><span aria-hidden="true">Go2 Terrain-Aware Navigation project</span></a></figure>
+<p>A ridge can look like a shortcut on a flat map. Could our quadruped find a route around it using only the terrain it could see? We tested two elevation mappers on the same six goals in Gazebo.</p><a class="button" href="/assets/go2-navigation-report.pdf">Read final report</a><a class="button" href="#demos">Watch demos</a></div>
+<figure class="shot"><a href="/assets/go2-rviz-navigation.webp"><img fetchpriority="high" src="/assets/go2-rviz-navigation.webp" alt="Gazebo and RViz · sensor views and the local terrain map" width="1800" height="1124"><span aria-hidden="true">Gazebo and RViz · sensor views and the local terrain map</span></a></figure>
 </section>
-<section class="chapter">
-<div class="story">
-<h2>What I am working on</h2>
-<p>As part of our EECE5554 team project, I am working on a modular ROS 2 stack that turns sensor observations into a traversability-aware route and commands for the locomotion controller. My design work connects architecture diagrams, equation references, algorithms, and package interfaces so that the implementation can be traced back to its mathematical assumptions.</p></div>
+<section class="chapter wide">
+<div class="story"><dl class="metrics">
+<div><dt>Mean goals reached</dt><dd>5.7 of 6</dd></div>
+<div><dt>Mean cross-track error</dt><dd>0.49 m</dd></div>
+<div><dt>Completed runs</dt><dd>2 of 3</dd></div></dl></div>
 </section>
 <section class="chapter paired">
 <div class="story">
-<h2>From points to terrain</h2>
-<p>The elevation-mapping pipeline transforms point clouds into a gravity-aligned map and maintains a rolling grid of terrain heights and uncertainty. Terrain geometry provides surface normals, slope, roughness, and step information. The workspace supports elevation_mapping_cupy and a separate custom mapping implementation; their runtime readiness and configuration differ.</p></div>
-<figure class="shot"><a href="/assets/go2-rviz-navigation.webp"><img alt="RViz terrain map and camera views" height="1124" loading="lazy" src="/assets/go2-rviz-navigation.webp" width="1800"/><span aria-hidden="true">RViz terrain map and camera views</span></a></figure>
+<h2>From a point cloud to a route</h2>
+<p>Corinne Belanger, William Chu, Jacob Sullivan and I built the navigation stack in ROS 2 Jazzy at Northeastern. My work connected the system diagrams and equations to the interfaces between the mapper, planner and follower.</p>
+<p>We used FAST-LIO to estimate the robot’s pose. The mapper combined that pose with simulated D435 depth and L1 lidar measurements to update a rolling grid of height, uncertainty and traversability.</p></div>
+<figure class="shot"><a href="/assets/go2-navigation-stack.webp"><img loading="lazy" src="/assets/go2-navigation-stack.webp" alt="EECE 5554 · navigation data flow" width="924" height="534"><span aria-hidden="true">EECE 5554 · navigation data flow</span></a></figure>
 </section>
-<section class="chapter">
+<section class="chapter paired">
 <div class="story">
-<h2>Planning around the robot</h2>
-<p>The traversability cost map accounts for terrain quality and the Go2 footprint. Heading-dependent costs let the planner distinguish approaching the same terrain from different directions. A* searches the grid and publishes a ROS 2 path, while unknown cells and disconnected known regions remain explicit planning constraints.</p></div>
+<h2>Can all four feet land?</h2>
+<p>A clear centerline can still leave a foot on a steep slope. We evaluated the four-foot footprint at each heading. A* weighed distance against terrain cost and rejected moves that put a foot on unsafe ground.</p>
+<p>The waypoint follower converted the path into forward speed and turning commands. Feedback corrected distance and heading errors while curvature feedforward helped the robot anticipate turns.</p></div>
+<figure class="shot"><a href="/assets/go2-rviz-mapping.webp"><img loading="lazy" src="/assets/go2-rviz-mapping.webp" alt="Planned waypoints overlaid on the elevation map in RViz" width="828" height="911"><span aria-hidden="true">Planned waypoints overlaid on the elevation map in RViz</span></a></figure>
 </section>
-<section class="chapter">
+<section class="chapter wide">
 <div class="story">
-<h2>From path to motion</h2>
-<p>The trajectory follower converts a path and measured robot pose into locomotion commands. The selected feedforward-plus-PD approach combines reference motion with position-error feedback, with curvature handling and predictive braking. The command then passes to the companion locomotion stack.</p></div>
+<h2>Why the maps led to different paths</h2>
+<p>We compared our C++/CUDA mapper with the CuPy baseline. The height errors were close, with RMS errors of 11.7 cm and 12.7 cm respectively. The bigger difference appeared when we asked where the robot could walk. Radial streaks in CuPy’s map left scattered low scores. The footprint test combined those cells into larger blocked regions.</p>
+<div class="plates">
+<figure class="shot"><a href="/assets/go2-traversability.webp"><img loading="lazy" src="/assets/go2-traversability.webp" alt="Traversability · custom mapper on the left, CuPy on the right" width="2200" height="1233"><span aria-hidden="true">Traversability · custom mapper on the left, CuPy on the right</span></a></figure>
+<figure class="shot"><a href="/assets/go2-footprint-cost.webp"><img loading="lazy" src="/assets/go2-footprint-cost.webp" alt="Footprint cost · blocked areas in red" width="2200" height="1233"><span aria-hidden="true">Footprint cost · blocked areas in red</span></a></figure></div></div>
 </section>
-<section class="chapter">
+<section class="chapter paired">
 <div class="story">
-<h2>The engineering lesson</h2>
-<p>A route can be geometrically valid while the complete robot still fails because of state-estimation error, frame ownership, controller handoff, or command timing. The project therefore treats estimation, mapping, planning, and execution as one connected system.</p></div>
+<h2>Six goals on rough ground</h2>
+<p>We ran each mapper three times with the same locomotion controller. Our mapper reached 5.7 goals on average and finished twice. CuPy averaged 2.7 goals and never completed the course. Mean cross-track error fell from 0.66 m to 0.49 m.</p>
+<p>The estimated paths looked closer to the route than the simulator’s recorded positions. On rough ground, localization drift could make a missed goal look like a successful approach.</p></div>
+<figure class="shot"><a href="/assets/go2-mapper-routes.webp"><img loading="lazy" src="/assets/go2-mapper-routes.webp" alt="Six-goal course · simulator and estimated routes by mapper" width="1442" height="1433"><span aria-hidden="true">Six-goal course · simulator and estimated routes by mapper</span></a></figure>
 </section>
-<section class="chapter">
+<section class="chapter paired">
 <div class="story">
-<h2>Current status</h2>
-<p>Development and integration testing are ongoing in Gazebo Harmonic with ROS 2 Jazzy. Individual component checks and baseline-controller runs do not establish reliable end-to-end performance of every custom profile. Robustness, controller handoff, state-estimation drift, and terrain calibration remain active validation work.</p></div>
+<h2>Taking the long way around</h2>
+<p>In an eleven-goal maze we varied the cost of crossing difficult terrain. Weights of 1, 10 and 20 produced averages of 5.7, 7.3 and 7.7 goals. The higher weights helped here, but the stairs and the second barrier still ended runs.</p>
+<p>The forward-facing sensors also left blind spots. A gap in the observed map could cut off a physically walkable path.</p></div>
+<figure class="shot"><a href="/assets/go2-maze.webp"><img loading="lazy" src="/assets/go2-maze.webp" alt="Maze paths for three traversability weights" width="1442" height="1581"><span aria-hidden="true">Maze paths for three traversability weights</span></a></figure>
 </section>
-<section class="chapter">
+<section class="chapter wide">
 <div class="story">
-<h2>Tools and methods</h2>
-<p>Unitree Go2 EDU, ROS 2 Jazzy, Gazebo Harmonic, CUDA, elevation_mapping_cupy, grid_map, A*, footprint-aware traversability, and feedforward-plus-PD trajectory following.</p></div>
+<h2>Inside the simulation</h2>
+<div class="plates">
+<figure class="shot"><a href="/assets/go2-simulator.webp"><img loading="lazy" src="/assets/go2-simulator.webp" alt="Gazebo · rough terrain and simulated sensor views" width="1320" height="1542"><span aria-hidden="true">Gazebo · rough terrain and simulated sensor views</span></a></figure>
+<figure class="shot"><a href="/assets/go2-depth.webp"><img loading="lazy" src="/assets/go2-depth.webp" alt="RViz · depth observations ahead of the Go2" width="1320" height="1542"><span aria-hidden="true">RViz · depth observations ahead of the Go2</span></a></figure></div></div>
 </section>
-<section class="chapter">
+<section class="chapter wide">
 <div class="story">
-<h2>Companion project</h2>
-<p>The NMPC-WBC Legged Controller is the separate EECE5550 project responsible for turning locomotion references into dynamically consistent robot motion.</p></div>
+<h2 id="demos">Simulation videos</h2>
+<div class="pipeline demos">
+<div>
+<div class="film">
+<div class="video-frame"><button type="button" class="video-poster" aria-label="Play RViz visualization" data-player><img loading="lazy" src="/assets/go2-rviz-navigation.webp" alt=""><span class="play-label">Play video</span></button><template><iframe title="RViz visualization" loading="lazy" src="https://www.youtube-nocookie.com/embed/U1N4qltKPI4" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></template></div><a href="https://www.youtube.com/watch?v=U1N4qltKPI4">Watch on YouTube</a></div>
+<h3>RViz visualization</h3>
+<p>See the same controller from the perspective of the robot’s sensor and planning data.</p></div>
+<div>
+<div class="film">
+<div class="video-frame"><button type="button" class="video-poster" aria-label="Play Gazebo simulation" data-player><img loading="lazy" src="/assets/go2-gazebo-controller.webp" alt=""><span class="play-label">Play video</span></button><template><iframe title="Gazebo simulation" loading="lazy" src="https://www.youtube-nocookie.com/embed/nXRkz19xFPk" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></template></div><a href="https://www.youtube.com/watch?v=nXRkz19xFPk">Watch on YouTube</a></div>
+<h3>Gazebo simulation</h3>
+<p>Watch the Go2 adjust its steps as the terrain changes.</p></div></div></div>
 </section>
-<section class="chapter">
+<section class="chapter ">
 <div class="story">
-<h2>Source repository</h2>
-<p><a href="https://gitlab.com/eece5554_rsn_project/traversability" rel="noopener noreferrer" target="_blank">View source repository</a></p></div>
+<h2>Project resources</h2><a class="button" href="https://github.com/ArcKnight01/NMPC-WBC-legged-controller">Controller source</a><a class="button" href="https://gitlab.com/eece5554_rsn_project/EECE555x_Project_Diagrams">System diagrams</a><a class="button" href="https://gitlab.com/eece5554_rsn_project/traversability">Navigation source · GitLab access required</a>
+<h2>Companion project</h2><a class="button" href="/nmpc-wbc-controller/">NMPC-WBC Legged Controller</a></div>
 </section>
-<div class="related-project">
-<p class="eyebrow">COMPANION PROJECT</p><a href="/nmpc-wbc-controller/">NMPC-WBC Legged Controller</a></div>
-<nav aria-label="Project navigation" class="turn"><a class="button" href="/projects/">All Projects</a><a class="button" href="/nmpc-wbc-controller/">Next · NMPC-WBC Legged Controller →</a></nav>
+<nav aria-label="Project navigation" class="turn"><a class="button" href="/projects/">All Projects</a><a class="button" href="/nmpc-wbc-controller/">Next · NMPC-WBC Legged Controller</a></nav>
 </article>
 </main>
 <footer class="site-footer">

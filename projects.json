@@ -5,50 +5,38 @@
     "subtitle": "EECE5554 — Robot Sensing and Navigation",
     "category": "Robotics",
     "route": null,
-    "summary": "A quadruped can step where a wheeled robot cannot, but it still needs to know which terrain supports a safe route. This project connects perception, terrain representation, path planning, and trajectory following for the Unitree Go2 EDU.",
+    "summary": "A ridge can look like a shortcut on a flat map. Could our quadruped find a route around it using only the terrain it could see? We tested two elevation mappers on the same six goals in Gazebo.",
     "sections": [
       {
-        "heading": "The challenge",
-        "text": "A quadruped can step where a wheeled robot cannot, but it still needs to know which terrain supports a safe route. This project connects perception, terrain representation, path planning, and trajectory following for the Unitree Go2 EDU."
+        "heading": "From a point cloud to a route",
+        "text": "Corinne Belanger, William Chu, Jacob Sullivan and I built the navigation stack in ROS 2 Jazzy at Northeastern. My work connected the system diagrams and equations to the interfaces between the mapper, planner and follower.\n\nWe used FAST-LIO to estimate the robot’s pose. The mapper combined that pose with simulated D435 depth and L1 lidar measurements to update a rolling grid of height, uncertainty and traversability."
       },
       {
-        "heading": "What I am working on",
-        "text": "As part of our EECE5554 team project, I am working on a modular ROS 2 stack that turns sensor observations into a traversability-aware route and commands for the locomotion controller. My design work connects architecture diagrams, equation references, algorithms, and package interfaces so that the implementation can be traced back to its mathematical assumptions."
+        "heading": "Can all four feet land?",
+        "text": "A clear centerline can still leave a foot on a steep slope. We evaluated the four-foot footprint at each heading. A* weighed distance against terrain cost and rejected moves that put a foot on unsafe ground.\n\nThe waypoint follower converted the path into forward speed and turning commands. Feedback corrected distance and heading errors while curvature feedforward helped the robot anticipate turns."
       },
       {
-        "heading": "From points to terrain",
-        "text": "The elevation-mapping pipeline transforms point clouds into a gravity-aligned map and maintains a rolling grid of terrain heights and uncertainty. Terrain geometry provides surface normals, slope, roughness, and step information. The workspace supports elevation_mapping_cupy and a separate custom mapping implementation; their runtime readiness and configuration differ."
+        "heading": "Why the maps led to different paths",
+        "text": "We compared our C++/CUDA mapper with the CuPy baseline. The height errors were close, with RMS errors of 11.7 cm and 12.7 cm respectively. The bigger difference appeared when we asked where the robot could walk. Radial streaks in CuPy’s map left scattered low scores. The footprint test combined those cells into larger blocked regions."
       },
       {
-        "heading": "Planning around the robot",
-        "text": "The traversability cost map accounts for terrain quality and the Go2 footprint. Heading-dependent costs let the planner distinguish approaching the same terrain from different directions. A* searches the grid and publishes a ROS 2 path, while unknown cells and disconnected known regions remain explicit planning constraints."
+        "heading": "Six goals on rough ground",
+        "text": "We ran each mapper three times with the same locomotion controller. Our mapper reached 5.7 goals on average and finished twice. CuPy averaged 2.7 goals and never completed the course. Mean cross-track error fell from 0.66 m to 0.49 m.\n\nThe estimated paths looked closer to the route than the simulator’s recorded positions. On rough ground, localization drift could make a missed goal look like a successful approach."
       },
       {
-        "heading": "From path to motion",
-        "text": "The trajectory follower converts a path and measured robot pose into locomotion commands. The selected feedforward-plus-PD approach combines reference motion with position-error feedback, with curvature handling and predictive braking. The command then passes to the companion locomotion stack."
+        "heading": "Taking the long way around",
+        "text": "In an eleven-goal maze we varied the cost of crossing difficult terrain. Weights of 1, 10 and 20 produced averages of 5.7, 7.3 and 7.7 goals. The higher weights helped here, but the stairs and the second barrier still ended runs.\n\nThe forward-facing sensors also left blind spots. A gap in the observed map could cut off a physically walkable path."
       },
       {
-        "heading": "The engineering lesson",
-        "text": "A route can be geometrically valid while the complete robot still fails because of state-estimation error, frame ownership, controller handoff, or command timing. The project therefore treats estimation, mapping, planning, and execution as one connected system."
+        "heading": "Simulation videos",
+        "text": "See the same controller from the perspective of the robot’s sensor and planning data.\n\nWatch the Go2 adjust its steps as the terrain changes."
       },
       {
-        "heading": "Current status",
-        "text": "Development and integration testing are ongoing in Gazebo Harmonic with ROS 2 Jazzy. Individual component checks and baseline-controller runs do not establish reliable end-to-end performance of every custom profile. Robustness, controller handoff, state-estimation drift, and terrain calibration remain active validation work."
-      },
-      {
-        "heading": "Tools and methods",
-        "text": "Unitree Go2 EDU, ROS 2 Jazzy, Gazebo Harmonic, CUDA, elevation_mapping_cupy, grid_map, A*, footprint-aware traversability, and feedforward-plus-PD trajectory following."
-      },
-      {
-        "heading": "Companion project",
-        "text": "The NMPC-WBC Legged Controller is the separate EECE5550 project responsible for turning locomotion references into dynamically consistent robot motion."
-      },
-      {
-        "heading": "Source repository",
-        "text": "https://gitlab.com/eece5554_rsn_project/traversability"
+        "heading": "Project resources",
+        "text": "/assets/go2-navigation-report.pdf\nhttps://www.youtube.com/watch?v=U1N4qltKPI4\nhttps://www.youtube.com/watch?v=nXRkz19xFPk\nhttps://github.com/ArcKnight01/NMPC-WBC-legged-controller\nhttps://gitlab.com/eece5554_rsn_project/EECE555x_Project_Diagrams\nhttps://gitlab.com/eece5554_rsn_project/traversability"
       }
     ],
-    "status": "In progress — simulation integration and validation",
+    "status": "Simulation results · final report available",
     "source": "1ueNmaHmDGOGfFTrhcG_1HjFRXvnQuxc0yvyb75FR5OE",
     "paragraphs": []
   },
@@ -58,54 +46,38 @@
     "subtitle": "EECE5550 — Mobile Robotics",
     "category": "Robotics",
     "route": null,
-    "summary": "A path describes where a robot should go. It does not specify how a floating body and twelve actuated joints should coordinate contact forces, footholds, and joint torques. This project studies that connection for the Unitree Go2.",
+    "summary": "A waypoint tells the Go2 where to go. We had to decide which feet could support it, where to step next and how much torque to send to each joint. We tested our controller on a sixteen-waypoint loop over rough terrain in Gazebo.",
     "sections": [
       {
-        "heading": "The challenge",
-        "text": "A path describes where a robot should go. It does not specify how a floating body and twelve actuated joints should coordinate contact forces, footholds, and joint torques. This project studies that connection for the Unitree Go2."
+        "heading": "From a route to twelve joints",
+        "text": "Andrew Schwebel, Matt Geisel and I built a hierarchical controller for the simulated Unitree Go2. My work connected the control equations, architecture diagrams and ROS 2 interfaces with the companion navigation stack.\n\nA contact-aided extended Kalman filter combined the IMU, joint kinematics and foot contacts. A planted foot gave the estimator a reference for how the body moved above it."
       },
       {
-        "heading": "Team and contribution",
-        "text": "A team project by Aidan Carrier, Andrew Schwebel, and Matt Geisel for EECE5550 Mobile Robotics at Northeastern University. My work connects the control formulation, system diagrams, equation references, modular ROS 2 interfaces, and integration with the companion terrain-aware navigation stack."
+        "heading": "Choosing the next foothold",
+        "text": "The gait schedule determined which feet were supporting the body and which were in swing. The foothold planner started with a nominal landing point and evaluated nearby terrain, penalizing edges and large mid-swing changes.\n\nA late change to the landing point could leave too little time for the foot to reach it. The swing reference and contact schedule had to agree with the controller’s timing."
       },
       {
-        "heading": "Estimate the robot state",
-        "text": "A contact-aided estimator combines IMU measurements, joint kinematics, and foot-contact information to estimate the floating-base state. Position, orientation, velocity, and joint motion must be expressed with consistent frames and timestamps before they can support feedback control."
+        "heading": "Two control loops",
+        "text": "At a nominal 100 Hz, our nonlinear model predictive controller used OCS2 to plan body motion and contact forces over the next 0.75 seconds. It applied the beginning of the plan, then solved again with a fresh estimate.\n\nAt 200 Hz, the whole-body controller used Pinocchio dynamics and qpOASES to turn that plan into joint torques while respecting friction, contact and actuator limits."
       },
       {
-        "heading": "Plan motion over a horizon",
-        "text": "The nonlinear model predictive controller uses an optimal-control formulation to plan body motion and contact forces over a finite horizon. The design uses OCS2 and a centroidal model, with a gait schedule and foothold references providing contact structure."
+        "heading": "How far did the robot drift?",
+        "text": "Our controller and the Legubiao baseline both reached all sixteen waypoints in the three runs used for each mean. Our mean loop time was 99.3 seconds versus 133.6 seconds for the baseline. RMS cross-track error went from 1.00 m to 0.41 m.\n\nThe hybrid paired our locomotion reference with the baseline controller. It stalled in every run, averaging 2.67 waypoints. The report excludes two additional attempts from the means. Our robot fell after four waypoints in one, and the baseline stopped after three in the other."
       },
       {
-        "heading": "Turn a plan into whole-body motion",
-        "text": "The quadratic-program whole-body controller coordinates desired body motion, stance contacts, and swing-foot tasks under robot dynamics and contact constraints. Friction limits, actuator limits, and contact scheduling connect the mathematical plan to feasible joint torques."
+        "heading": "When a stationary robot turns",
+        "text": "Even at rest, the simulated gyro’s yaw-rate signal alternated sign every millisecond. A small bias accumulated into about one degree of heading drift per second. We fused FAST-LIO corrections into the estimator to reduce that drift.\n\nIn a single diagnostic run, we supplied simulator ground truth for odometry and foothold heights. The loop took 92.4 seconds with 0.10 m RMS cross-track error. That run shows how much the controller depended on the quality of its inputs."
       },
       {
-        "heading": "Connect the modules",
-        "text": "State estimation, locomotion reference generation, NMPC, WBC, and the execution interface are separated into ROS 2 packages. The MPC publishes a policy for the WBC to sample at the measured-state time; the execution interface relays the resulting command to the robot-control layer."
+        "heading": "Simulation videos",
+        "text": "Watch the Go2 adjust its steps as the terrain changes.\n\nSee the same controller from the perspective of the robot’s sensor and planning data.\n\nCompare the estimated-state run with the simulator-assisted diagnostic.\n\nCompare our controller with the Legubiao quadruped controller."
       },
       {
-        "heading": "Why the handoffs matter",
-        "text": "A valid optimization result is only useful when the next module can interpret its timing, contact phase, and reference frame. Integration work therefore examines stale policies, planned versus measured contact, touchdown information, controller ownership, and safe behavior when a command is rejected."
-      },
-      {
-        "heading": "Current status",
-        "text": "The controller and its integration are in active development. The workspace includes a third-party quadruped-control baseline as well as custom controller profiles. Documentation and component checks should not be read as proof that every profile is stable or validated on hardware."
-      },
-      {
-        "heading": "Tools and methods",
-        "text": "ROS 2 Jazzy, OCS2, Pinocchio, qpOASES, nonlinear model predictive control, quadratic programming, contact-aided state estimation, and Gazebo simulation."
-      },
-      {
-        "heading": "Companion project",
-        "text": "Go2 Terrain-Aware Navigation provides terrain representation, a planned path, and trajectory-following commands. These are distinct course projects that share a robot and carefully defined interfaces."
-      },
-      {
-        "heading": "Source repository",
-        "text": "https://github.com/ArcKnight01/NMPC-WBC-legged-controller"
+        "heading": "Project resources",
+        "text": "/assets/go2-control-report.pdf\nhttps://www.youtube.com/watch?v=nXRkz19xFPk\nhttps://www.youtube.com/watch?v=U1N4qltKPI4\nhttps://www.youtube.com/watch?v=42eAqV6dmxg\nhttps://www.youtube.com/watch?v=Q3RKv7Lc4uk\nhttps://github.com/ArcKnight01/NMPC-WBC-legged-controller\nhttps://gitlab.com/eece5554_rsn_project/EECE555x_Project_Diagrams\nhttps://gitlab.com/eece5554_rsn_project/traversability"
       }
     ],
-    "status": "In progress — controller integration and validation",
+    "status": "Simulation results · final report available",
     "source": "1n7reXbOtpFC7t9wWFyd8bMAPhbjCHO4UP8tcXw5Pi5M",
     "paragraphs": []
   },

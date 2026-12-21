@@ -73,12 +73,12 @@ if (photos.length && 'HTMLDialogElement' in window) {
   viewer.className = 'viewer';
   viewer.setAttribute('aria-label', 'Project photos');
   viewer.innerHTML = `
-    <button aria-label="Close" autofocus>×</button>
+    <button aria-label="Close" autofocus>Close</button>
     <img alt="">
     <div>
       <p aria-live="polite"></p>
-      <button aria-label="Previous photo">←</button>
-      <button aria-label="Next photo">→</button>
+      <button aria-label="Previous photo">Previous</button>
+      <button aria-label="Next photo">Next</button>
     </div>`;
   document.body.append(viewer);
   const [close, previous, next] = viewer.querySelectorAll('button');
@@ -112,3 +112,25 @@ if (photos.length && 'HTMLDialogElement' in window) {
     if (event.target === viewer) viewer.close();
   });
 }
+
+// Keep source order while fitting photos of different heights into two columns.
+if ('ResizeObserver' in window) {
+  document.documentElement.classList.add('masonry');
+  const rows = new ResizeObserver(entries => {
+    for (const { target, contentRect } of entries) {
+      target.parentElement.style.setProperty('--rows', Math.ceil((contentRect.height + 16) / 4));
+    }
+  });
+  document.querySelectorAll('.competition .shot a').forEach(link => rows.observe(link));
+}
+
+// Load the YouTube player only when the visitor chooses a clip.
+document.querySelectorAll('[data-player]').forEach(button => {
+  button.addEventListener('click', () => {
+    const frame = button.nextElementSibling.content.querySelector('iframe').cloneNode();
+    frame.src += '?autoplay=1';
+    frame.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture';
+    button.replaceWith(frame);
+    frame.focus();
+  });
+});
