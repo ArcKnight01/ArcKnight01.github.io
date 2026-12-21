@@ -132,7 +132,7 @@ html:has(.viewer[open]) { overflow:hidden }
   font:500 13px/1.4 var(--body); padding:7px 12px; background:#09090be8;
   color:white; border:1px solid #ffffff55; transition:background .25s;
 }
-.shot a:is(:hover,:focus-visible)::after { background:#b81c25 }
+.shot a:is(:hover,:focus-visible)::after { background-color:#b81c25 }
 @media (hover:hover) { .shot span { padding-right:105px } }
 @media (hover:none) { .shot a::after { top:8px; right:8px; bottom:auto } }
 .viewer button:first-child { background:#111e }
@@ -143,8 +143,6 @@ html:has(.viewer[open]) { overflow:hidden }
 .screen .story { text-align:center }
 .screen .story p { max-width:62ch; margin-inline:auto }
 .nu-lead h1 { color:#ff5059 }
-.repo-logo img { max-height:180px; padding:22px; background:#fff }
-.repo-logo .shot { max-width:230px; justify-self:center }
 .spotlight, .underwater, .lab { isolation:isolate }
 .spotlight::before, .chapter.underwater::before, .chapter.lab::before {
   content:''; position:absolute; inset:0 calc(50% - 50vw); z-index:-1;
@@ -173,9 +171,6 @@ html:has(.viewer[open]) { overflow:hidden }
 @media(min-width:801px) {
   .chapter.paired.left > :last-child { grid-area:1/1 }
   .chapter.paired.right > :last-child { grid-area:1/2 }
-  .chapter.paired.overlap { grid-template-columns:55% 45%; gap:0 }
-  .overlap .story { padding:32px 0 32px 40px; margin-left:-40px; z-index:1; background:var(--background) }
-  .overlap .shot { padding-right:40px; background:#111 }
   .chapter.underwater .film { position:sticky; top:130px; align-self:start }
   .masonry .competition .plates { grid-auto-rows:4px; gap:0 14px; align-items:start }
   .masonry .competition .shot { grid-row:span var(--rows, 100) }
@@ -198,3 +193,102 @@ html:has(.viewer[open]) { overflow:hidden }
 .video-frame .video-poster img { width:100%; height:100%; object-fit:cover }
 .video-frame .video-poster:focus-visible { outline:2px solid white; outline-offset:4px }
 .lab .shot { max-width:760px; margin:auto }
+
+/* Local icons retain the surrounding control's contrast in each state. */
+:where(.button, .github-link, .footer-bottom a, .film > a, .viewer button, .play-label) {
+  --symbol:url('/assets/icons/arrow-right.svg');
+}
+:is(.button, .github-link, .footer-bottom a, .film > a, .viewer button, .play-label)::before {
+  display:inline-block; content:""; flex:none; width:1.12em; height:1.12em;
+  vertical-align:-.17em; margin-right:.55em; background-color:currentColor;
+  mask:var(--symbol) center / contain no-repeat;
+}
+.turn a:last-child, .project-copy .button { gap:0 }
+.button:where([href^="http"]) { --symbol:url('/assets/icons/box-arrow-up-right.svg') }
+.button[href="/projects/"] { --symbol:url('/assets/icons/grid.svg') }
+.button[href="/contact-us/"], button.button { --symbol:url('/assets/icons/send.svg') }
+.button[href$=".webp"] { --symbol:url('/assets/icons/images.svg') }
+.button[href*="docs.google.com"] { --symbol:url('/assets/icons/file-earmark-text.svg') }
+.button[href$=".pdf"] { --symbol:url('/assets/icons/file-earmark-pdf.svg') }
+.button[href="#demos"], .film > a, .play-label { --symbol:url('/assets/icons/play-circle.svg') }
+a[href^="https://github.com/"] { --symbol:url('/assets/nutron-github.webp') }
+a[href^="https://gitlab.com/"] { --symbol:url('/assets/icons/gitlab.svg') }
+a[href^="https://www.youtube.com/"], a[href^="https://youtu.be/"] { --symbol:url('/assets/icons/youtube.svg') }
+a[href^="https://www.instagram.com/"] { --symbol:url('/assets/icons/instagram.svg') }
+a[href^="https://www.linkedin.com/"] { --symbol:url('/assets/icons/linkedin.svg') }
+a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
+.viewer button:first-child { --symbol:url('/assets/icons/x-lg.svg') }
+.viewer button:nth-child(2) { --symbol:url('/assets/icons/arrow-left.svg') }
+.viewer button:last-child { --symbol:url('/assets/icons/arrow-right.svg') }
+.footer-bottom > div { flex-wrap:wrap; gap:12px 22px }
+.footer-bottom a { white-space:nowrap }
+.footer-bottom a::before, .github-link::before { width:1.3em; height:1.3em; vertical-align:-.25em }
+.shot a::after {
+  padding-left:32px;
+  background-image:url('/assets/icons/arrows-fullscreen.svg');
+  background-repeat:no-repeat; background-size:14px; background-position:10px center;
+}
+.shot a:is(:hover,:focus-visible)::after { background-color:#b81c25 }
+
+/* Code links follow the lead section, before the long-form project details. */
+.chapter.repository {
+  width:min(100%,820px); margin:auto; grid-template-columns:minmax(0,1fr) 160px;
+  gap:clamp(24px,8vw,120px); padding-block:clamp(32px,5vw,68px); border:0;
+}
+.repository .story > p:first-child { margin:0 }
+.repository .button, .story .button[href^="https://github.com"] {
+  border:2px solid #e32e39; color:#ff5962; background:transparent; border-radius:6px;
+}
+.repository .button:hover, .story .button[href^="https://github.com"]:hover {
+  color:white; background:#b61823;
+}
+.repo-mark img { width:100%; height:auto; transition:filter .3s,transform .3s }
+.repository:is(:hover,:focus-within) .repo-mark img { filter:brightness(2); transform:scale(1.035) }
+.samples { margin:22px 0 42px }
+.samples img { aspect-ratio:auto }
+.sponsors {
+  list-style:none; padding:0; margin:35px 0 0; display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px;
+}
+.sponsors li { display:grid; place-items:center; padding:18px; background:#050505; border:1px solid #29292d }
+.sponsors li:nth-child(n+6) { background:#fff }
+.sponsors img { width:100%; height:95px; object-fit:contain }
+@media (min-width:801px) {
+  .chapter.paired.edge-photo, .chapter.paired.overlap {
+    width:100vw; margin-left:calc(50% - 50vw); gap:0; padding-block:0;
+    grid-template-columns:repeat(100,minmax(0,1fr)); border-bottom:none;
+  }
+  .chapter.paired.edge-photo > .shot, .chapter.paired.overlap > .shot {
+    grid-area:1/1/2/56; padding:0; border:0; width:100%; background:transparent;
+  }
+  .chapter.paired.edge-photo > .shot { grid-column-end:51 }
+  .chapter.edge-photo .story, .chapter.overlap .story {
+    grid-area:1/44/2/101; margin:36px 0; padding:clamp(26px,3.6vw,72px);
+    padding-right:max(5vw,calc(50vw - 600px)); z-index:1; background:var(--background);
+  }
+  .chapter.edge-photo .story { grid-column-start:51; margin:0 }
+  .overlap .shot img, .edge-photo .shot img { max-height:none }
+  .overlap .shot a::after { right:auto; left:16px }
+  .overlap .shot span { padding:48px 25% 20px 118px }
+  .overlap .shot img { min-height:340px; object-fit:cover }
+  .overlap + .chapter { border-top:1px solid var(--line) }
+  .pool + .original-grid { position:relative; border-top:0 }
+  .pool + .original-grid::before { content:''; position:absolute; inset:0 calc(50% - 50vw) auto; height:18px; background:#dd181e }
+  .diagram .shot { background:white }
+  .original-grid .plates { grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(14px,2vw,28px) }
+}
+@media(max-width:800px) {
+  .chapter.repository { grid-template-columns:minmax(0,1fr) 18%; gap:12px }
+  .repository .button { margin-right:0 }
+  .sponsors { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .sponsors li { padding:12px }
+  .sponsors img { height:66px }
+  .chapter .plates { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px }
+  .plates .shot a::after { content:''; width:30px; height:30px; padding:0; background-position:center }
+  .chapter .plates .shot a span { font-size:12px; padding:10px; overflow-wrap:anywhere }
+  .chapter .plates .shot img { aspect-ratio:auto }
+  .plates .shot { align-self:center }
+}
+@media (prefers-reduced-motion:reduce) {
+  .repository:is(:hover,:focus-within) .repo-mark img { transform:none }
+}

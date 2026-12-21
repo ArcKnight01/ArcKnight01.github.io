@@ -13,3 +13,10 @@ The site has a homepage, four main pages, and nineteen project pages. `content-m
 `site.css` and `site.js` implement presentation and browser-local interactions. The `recreate_site.py` generator in the Sites source checkout produces the HTML from the published project snapshot. Refresh copy from Drive before regenerating and publishing. Preserve stable project paths and earlier `#project=` links.
 
 Project images combine recovered aidanrc.com media with matched Maker Portfolio originals, NEST prototype photographs, Gazebo simulation, and RViz screenshots. `media-provenance.json` records their Drive sources and match evidence. Image hover effects preserve fixed rectangular frames and respect reduced-motion preferences. Husky Carbon photograph: Silicon Synapse Lab. UniBots competition photography: Cambridge University. Videos remain hosted by their original YouTube channels.
+
+### Project gallery and icon sources
+
+- NU-Tron assembly and MiniCOBRA workshop photos come from the project folders in Google Drive. The NU-Tron vision examples come from [NURobotics-London-Robot](https://github.com/ArcKnight01/NURobotics-London-Robot), and the two buoy frames come from [Sinkers](https://github.com/22BobbyW/Sinkers).
+- Go2 estimation and control diagrams come from [NMPC-WBC-legged-controller](https://github.com/ArcKnight01/NMPC-WBC-legged-controller). The elevation and roughness comparisons come from the EECE555x_Project_Diagrams final report plots on GitLab.
+- The [Silicon Synapse Lab](https://siliconsynapse.sites.northeastern.edu/) lists eight lab sponsors. These credits apply to the lab as a whole.
+- GitHub buttons reuse the original NU-Tron mark. Other button icons come from [Bootstrap Icons](https://icons.getbootstrap.com/) under the [MIT license](assets/icons/LICENSE.txt).
