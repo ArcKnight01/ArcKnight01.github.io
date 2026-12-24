@@ -316,3 +316,8 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
   .consistent-project .opening.paired > .shot { grid-row:auto; margin:12px 0 0; }
   .consistent-project .opening.paired .story .button { align-self:stretch; }
 }
+
+/* Compact education entries use the established date-and-detail layout. */
+#education .news-list h3 { font-size:21px; font-weight:500; line-height:1.4; }
+#education .news-list p { margin-top:7px; line-height:1.65; }
+#education .news-list p:nth-of-type(2) { color:var(--muted); }
