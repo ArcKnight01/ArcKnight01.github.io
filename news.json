@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12",
+    "display": "December 2026",
+    "category": "Robotics research",
+    "title": "Terrain-aware locomotion and navigation on Unitree Go2",
+    "summary": "Completed two ROS 2 and Gazebo course projects on rough-terrain locomotion and perception-driven navigation. The final reports, simulation videos and results are available.",
+    "links": [
+      {
+        "label": "NMPC–WBC controller",
+        "href": "/nmpc-wbc-controller/"
+      },
+      {
+        "label": "Terrain-aware navigation",
+        "href": "/go2-terrain-navigation/"
+      }
+    ]
+  },
+  {
+    "date": "2026-09",
+    "display": "Fall 2026",
+    "category": "Education",
+    "title": "Started an M.S. in Robotics",
+    "summary": "Continuing my studies at Northeastern University, with a focus on legged robots, perception, estimation and control.",
+    "links": [
+      {
+        "label": "About my background",
+        "href": "/about/"
+      }
+    ]
+  },
+  {
+    "date": "2026-04",
+    "display": "April 2026",
+    "category": "Mechanical engineering",
+    "title": "Presented our mass-adjustable RC race car",
+    "summary": "Completed my mechanical engineering capstone: an instrumented RC car with adjustable mass distribution and track width for vehicle dynamics experiments.",
+    "links": [
+      {
+        "label": "Project and design reports",
+        "href": "/mass-adjustable-rc-race-car/"
+      }
+    ]
+  },
+  {
+    "date": "2023",
+    "display": "2023",
+    "category": "Team achievement",
+    "title": "Won UniBots UK at Cambridge",
+    "summary": "Our Northeastern University London Robotics Club team placed first at the UniBots UK competition hosted by the University of Cambridge.",
+    "links": [
+      {
+        "label": "NU-Tron project",
+        "href": "/unibots-uk-2023/"
+      },
+      {
+        "label": "Northeastern feature",
+        "href": "https://coe.northeastern.edu/news/how-do-you-start-a-robotics-club-from-scratch-northeastern-university-london-students-found-the-winning-formula/"
+      }
+    ]
+  }
+]
