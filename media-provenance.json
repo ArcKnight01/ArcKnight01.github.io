@@ -141,7 +141,7 @@
   {
     "source": "https://drive.google.com/file/d/1Bryg1IKOHQdbHTIU9DM4jmrh0RUqtJ5S/view",
     "asset": "assets/go2-rviz-terrain.webp",
-    "alt": "Go2 robot on a colour-coded terrain map in RViz",
+    "alt": "Go2 on the colour-coded rough-terrain course in Gazebo",
     "type": "Drive photograph or technical figure"
   },
   {
@@ -215,36 +215,36 @@
     "type": "NEST selected album media"
   },
   {
-    "source": "Google Drive \u00b7 IMG_3153.heic",
-    "source_name": "Google Drive \u00b7 IMG_3153.heic",
+    "source": "Google Drive · IMG_3153.heic",
+    "source_name": "Google Drive · IMG_3153.heic",
     "asset": "assets/rc-caps-hero.webp",
     "match": "Completed prototype at Capstone Day, with adjustable weight basket and calibration weights",
     "type": "original capstone media"
   },
   {
-    "source": "Google Drive \u00b7 IMG_2906.HEIC",
-    "source_name": "Google Drive \u00b7 IMG_2906.HEIC",
+    "source": "Google Drive · IMG_2906.HEIC",
+    "source_name": "Google Drive · IMG_2906.HEIC",
     "asset": "assets/rc-caps-rail.webp",
     "match": "Top view of the sliding mass-distribution rail and chassis",
     "type": "original capstone media"
   },
   {
-    "source": "Google Drive \u00b7 IMG_2907.HEIC",
-    "source_name": "Google Drive \u00b7 IMG_2907.HEIC",
+    "source": "Google Drive · IMG_2907.HEIC",
+    "source_name": "Google Drive · IMG_2907.HEIC",
     "asset": "assets/rc-caps-spacer.webp",
     "match": "Wheel-spacer and hub detail",
     "type": "original capstone media"
   },
   {
-    "source": "Google Photos \u00b7 Apr 14, 2026, 11:56:59 a.m.",
-    "source_name": "Google Photos \u00b7 Apr 14, 2026, 11:56:59 a.m.",
+    "source": "Google Photos · Apr 14, 2026, 11:56:59 a.m.",
+    "source_name": "Google Photos · Apr 14, 2026, 11:56:59 a.m.",
     "asset": "assets/rc-caps-chassis.webp",
     "match": "Underside of the prototype and original Traxxas chassis",
     "type": "original capstone media"
   },
   {
-    "source": "Google Photos \u00b7 Apr 14, 2026, 11:56:31 a.m.",
-    "source_name": "Google Photos \u00b7 Apr 14, 2026, 11:56:31 a.m.",
+    "source": "Google Photos · Apr 14, 2026, 11:56:31 a.m.",
+    "source_name": "Google Photos · Apr 14, 2026, 11:56:31 a.m.",
     "asset": "assets/rc-caps-side.webp",
     "match": "Side view of the integrated car at Capstone Day",
     "type": "original capstone media"
@@ -272,20 +272,20 @@
   },
   {
     "source": "https://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project",
-    "source_name": "GitHub \u00b7 circuit_image.png",
+    "source_name": "GitHub · circuit_image.png",
     "asset": "assets/rc-caps-circuit.webp",
     "match": "Circuit diagram from the public software repository",
     "type": "original capstone media"
   },
   {
-    "source": "Google Drive \u00b7 IMG_2918.MOV",
-    "source_name": "Google Drive \u00b7 IMG_2918.MOV",
+    "source": "Google Drive · IMG_2918.MOV",
+    "source_name": "Google Drive · IMG_2918.MOV",
     "asset": "assets/rc-caps-video-poster.webp",
     "match": "Frame of the car during an outdoor driving test",
     "type": "original capstone media"
   },
   {
-    "source": "Google Drive \u00b7 IMG_2918.MOV",
+    "source": "Google Drive · IMG_2918.MOV",
     "source_name": "IMG_2918.MOV",
     "asset": "assets/rc-caps-drive.mp4",
     "match": "Original outdoor driving video; audio and metadata removed",
@@ -296,5 +296,12 @@
     "source": "https://gitlab.com/eece5554_rsn_project/traversability/-/blob/devel/analysis/final/plots/mob_rough_waypoints/controller_comparison/F-MOB-ROUGH-EMC-WAYPOINT_trajectory_overlay_averaged_CUST-vs-HYBR-vs-BASE-vs-GT.png",
     "match": "Original trajectory plot retained; clipped legend replaced with concise labels verified against final_report_plots.py and mob_report.py. No data or chart geometry changed.",
     "type": "report figure, legend corrected"
+  },
+  {
+    "source": "https://drive.google.com/file/d/1Bryg1IKOHQdbHTIU9DM4jmrh0RUqtJ5S/view",
+    "asset": "assets/go2-gazebo-rough-terrain.webp",
+    "alt": "Go2 on the colour-coded rough-terrain course in Gazebo",
+    "type": "Drive photograph or technical figure",
+    "match": "Existing Gazebo crop reused as controller project cover; legacy RViz filename retained for compatibility."
   }
 ]

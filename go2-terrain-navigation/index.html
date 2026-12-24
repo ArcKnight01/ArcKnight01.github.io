@@ -11,7 +11,7 @@
 <p class="eyebrow">EECE 5554 · Robot Sensing and Navigation</p>
 <h1>Go2 Terrain-Aware Navigation</h1>
 <p>A ridge can look like a shortcut on a flat map. Could our quadruped find a route around it using only the terrain it could see? We tested two elevation mappers on the same six goals in Gazebo.</p><a class="button" href="/assets/go2-navigation-report.pdf">Read final report</a><a class="button" href="#demos">Watch demos</a><a class="button" href="https://gitlab.com/eece5554_rsn_project/traversability">Navigation source · GitLab</a></div>
-<figure class="shot"><a href="/assets/go2-rviz-navigation.webp"><img alt="RViz · camera, depth and local terrain map" fetchpriority="high" height="1124" src="/assets/go2-rviz-navigation.webp" width="1800"/><span aria-hidden="true">RViz · camera, depth and local terrain map</span></a></figure>
+<figure class="shot"><a href="/assets/go2-rviz-mapping.webp"><img alt="RViz · estimated elevation map and planned waypoints" fetchpriority="high" height="911" src="/assets/go2-rviz-mapping.webp" width="828"/><span aria-hidden="true">RViz · estimated elevation map and planned waypoints</span></a></figure>
 </section>
 <section class="chapter wide">
 <div class="story"><dl class="metrics">
@@ -31,7 +31,7 @@
 <h2>Can all four feet land?</h2>
 <p>A clear centerline can still leave a foot on a steep slope. We evaluated the four-foot footprint at each heading. A* weighed distance against terrain cost and rejected moves that put a foot on unsafe ground.</p>
 <p>The waypoint follower converted the path into forward speed and turning commands. Feedback corrected distance and heading errors while curvature feedforward helped the robot anticipate turns.</p></div>
-<figure class="shot"><a href="/assets/go2-rviz-mapping.webp"><img alt="Planned waypoints overlaid on the elevation map in RViz" height="911" loading="lazy" src="/assets/go2-rviz-mapping.webp" width="828"/><span aria-hidden="true">Planned waypoints overlaid on the elevation map in RViz</span></a></figure>
+<figure class="shot"><a href="/assets/go2-rviz-navigation.webp"><img alt="RViz · camera, depth and local terrain map" height="1124" loading="lazy" src="/assets/go2-rviz-navigation.webp" width="1800"/><span aria-hidden="true">RViz · camera, depth and local terrain map</span></a></figure>
 </section>
 <section class="chapter wide">
 <div class="story">
