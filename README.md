@@ -22,3 +22,9 @@ Project images combine recovered aidanrc.com media with matched Maker Portfolio 
 - GitHub buttons reuse the original NU-Tron mark. Other button icons come from [Bootstrap Icons](https://icons.getbootstrap.com/) under the [MIT license](assets/icons/LICENSE.txt).
 
 - Mass-Adjustable RC Race Car: original Capstone Day (April 14, 2026) and prototype photographs, driving footage from Drive, plus design review figures and engineering details from the [public capstone repository](https://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project).
+
+### Portfolio documents and public link handling
+
+- The RC final internal design review (25 pages) and technical document (61 pages) are image-optimized, text-preserving PDF copies of the public capstone repository at commit `bdfa19e57a48e7320bce7308dc545761116506e0`. The project page links to the original full-resolution documents as well.
+- The existing February 2025 résumé and NEST grant proposal are exact copies from their previous public `aidanrc.com` URLs; local hosting avoids a dependency on the previous website.
+- Restricted repositories are explicitly labelled; the unavailable Sinkers presentation is not linked. The replacement backup is not publicly shared.
