@@ -38,7 +38,21 @@
     ],
     "status": "Simulation results · final report available",
     "source": "1ueNmaHmDGOGfFTrhcG_1HjFRXvnQuxc0yvyb75FR5OE",
-    "paragraphs": []
+    "paragraphs": [],
+    "skills": [
+      "ROS 2",
+      "C++",
+      "CUDA",
+      "Python",
+      "Elevation mapping",
+      "Path planning",
+      "State estimation",
+      "Gazebo",
+      "Robotics",
+      "Sensor fusion",
+      "LiDAR",
+      "Trajectory tracking"
+    ]
   },
   {
     "id": "nmpc-wbc-controller",
@@ -79,7 +93,20 @@
     ],
     "status": "Simulation results · final report available",
     "source": "1n7reXbOtpFC7t9wWFyd8bMAPhbjCHO4UP8tcXw5Pi5M",
-    "paragraphs": []
+    "paragraphs": [],
+    "skills": [
+      "ROS 2",
+      "C++",
+      "Python",
+      "Model predictive control",
+      "Whole-body control",
+      "State estimation",
+      "Gazebo",
+      "Robotics",
+      "OCS2",
+      "Pinocchio",
+      "Sensor fusion"
+    ]
   },
   {
     "id": "mass-adjustable-rc-race-car",
@@ -112,7 +139,19 @@
     ],
     "status": "Completed prototype · April 2026",
     "source": "https://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project",
-    "paragraphs": []
+    "paragraphs": [],
+    "skills": [
+      "Python",
+      "Arduino",
+      "Raspberry Pi",
+      "State estimation",
+      "Vehicle dynamics",
+      "CAD",
+      "Prototyping",
+      "Data analysis",
+      "Sensor fusion",
+      "Embedded systems"
+    ]
   },
   {
     "id": "silicon-synapse-lab",
@@ -132,7 +171,21 @@
       "Image of Husky Carbon taken from Silicon Synapse website (linked below)",
       "Unitree G1 — Behavior Cloning (Exploratory research) During my undergraduate research at Silicon Synapse, I explored a humanoid motion-retargeting and behavior-cloning workflow for the Unitree G1. The project used OptiTrack motion capture, numerical inverse kinematics in C++, and MuJoCo visualisation. The motion-retargeting objective is to translate demonstrated human motion into configurations the humanoid can execute. Numerical inverse kinematics maps target positions and orientations to robot joint configurations while accounting for the differences between the human and robot kinematics. MuJoCo provides a way to inspect the resulting robot motion before considering hardware transfer. The broader objective was to use retargeted demonstrations as training data for an imitation-learning policy. Motion retargeting and visualisation are distinct from policy training; this project is described as exploratory, and I have not presented validated behavior-cloning results or a hardware demonstration."
     ],
-    "source": "1Hydi4nJ5ROmBkyV66At596hRVuF-OKRnZMT-n9M4_RI"
+    "source": "1Hydi4nJ5ROmBkyV66At596hRVuF-OKRnZMT-n9M4_RI",
+    "skills": [
+      "ROS",
+      "ROS 2",
+      "C++",
+      "Python",
+      "Gazebo",
+      "Model predictive control",
+      "Whole-body control",
+      "Inverse kinematics",
+      "Robotics",
+      "MuJoCo",
+      "Motion retargeting",
+      "Sensor fusion"
+    ]
   },
   {
     "id": "unibots-uk-2023",
@@ -160,6 +213,18 @@
         "title": "Maker Portfolio Technical Document 2024",
         "url": "https://docs.google.com/document/d/1DwES2orfkR8y0wdNlnQ9GThUG7SLruNaAb1tpayPJ60/edit"
       }
+    ],
+    "skills": [
+      "Python",
+      "Computer vision",
+      "CAD",
+      "Prototyping",
+      "Robotics",
+      "Leadership",
+      "Raspberry Pi",
+      "OpenCV",
+      "Fusion 360",
+      "Hardware integration"
     ]
   },
   {
@@ -200,7 +265,17 @@
       "The angles to the detected buoys were then used for the autonomy logic, determing the nearest pair of buoys and calculate the desired heading. This heading was used to determine the rudder command then passed to the Frontseat controller. While originally we programmed a PID controller to determine the rudder angle value sent, this resulted in turns that were too wide. Instead a simpler solution was more optimal, just adjusting the rudder angle to match with the exact heading wanted immediately, using a discretized heading adjustment strategy instead.",
       "This is a link to the github repository for our project."
     ],
-    "source": "1lV7L_acHW1bIY_3HpHqv4Pj1V_tIsi53Hdw0-H_Dvk4"
+    "source": "1lV7L_acHW1bIY_3HpHqv4Pj1V_tIsi53Hdw0-H_Dvk4",
+    "skills": [
+      "Python",
+      "Computer vision",
+      "Autonomous navigation",
+      "Robotics",
+      "Simulation",
+      "Raspberry Pi",
+      "OpenCV",
+      "Data analysis"
+    ]
   },
   {
     "id": "nest",
@@ -224,6 +299,16 @@
         "title": "NEST proposal",
         "url": "https://docs.google.com/document/d/1T8dt1aE1hJiqtJvN0qgVCh_Sj3MO5T81s-QddalJlDA/edit"
       }
+    ],
+    "skills": [
+      "CAD",
+      "Prototyping",
+      "3D printing",
+      "Robotics",
+      "Research",
+      "Leadership",
+      "Gazebo",
+      "Control systems"
     ]
   },
   {
@@ -239,7 +324,17 @@
       "My focus was the ADCS (attitude determination and control system) code, built so students could replicate it. I developed the IMU pipeline: fusing accelerometer and magnetometer data with the gyroscope, smoothing sensors with a moving average, a complementary filter blending gyro integration against accel/mag readings, tilt compensation, and hard-iron magnetometer calibration. The code -- magnetometer calibration, orientation estimation, precision checks -- lives in my GitHub across the CubeSat repos.",
       "I also built labs for a Raspberry Pi image-processing payload detecting harmful red algae blooms, and power-output analysis for orbital scenarios. During the course itself I helped students directly with coding, hardware integration, and design."
     ],
-    "source": "1mlmqG-cHW3YbUgFnKLlsIx2Eb8NTi5f7UDiE0bSsOUg"
+    "source": "1mlmqG-cHW3YbUgFnKLlsIx2Eb8NTi5f7UDiE0bSsOUg",
+    "skills": [
+      "Python",
+      "Raspberry Pi",
+      "Sensor fusion",
+      "Computer vision",
+      "CAD",
+      "Technical teaching",
+      "Hardware integration",
+      "IMU processing"
+    ]
   },
   {
     "id": "vex-robotics",
@@ -256,7 +351,14 @@
       "View our VEX V5 Code for the Phoebe Robot!",
       "Tower Takeover VEX robot design"
     ],
-    "source": "1ZFST4BIK85F_BkY2T1uUV5lUMfK1K8HtI8h9kKbac_A"
+    "source": "1ZFST4BIK85F_BkY2T1uUV5lUMfK1K8HtI8h9kKbac_A",
+    "skills": [
+      "Robotics",
+      "CAD",
+      "Prototyping",
+      "Programming",
+      "Leadership"
+    ]
   },
   {
     "id": "robosail",
@@ -272,7 +374,14 @@
       "I encountered a lot of problems, mechanically with the rc receiver not connecting or disconnecting, and had to solve the issue of attatching the wind vane optimally. to be secure yet not be obstructed by the sail. I really liked my progress with the robot, and the code I wrote for the robot to follow the wind.",
       "I unfortunately lost the code for this project. However, it was based on this repository:"
     ],
-    "source": "1rEVPhc6jKl5vzOA9VxUVbJJCu0PwOJlbCy-htRIxPCA"
+    "source": "1rEVPhc6jKl5vzOA9VxUVbJJCu0PwOJlbCy-htRIxPCA",
+    "skills": [
+      "Arduino",
+      "Embedded systems",
+      "Control systems",
+      "Autonomous navigation",
+      "Robotics"
+    ]
   },
   {
     "id": "project-arcturus-personal-robot",
@@ -287,7 +396,14 @@
       "The concept: a robot that visually locks onto a target and follows it. An OpenMV camera ran template matching against a bitmap of the letter \"A,\" computed the template's center in frame, and streamed the coordinates over UART to an Arduino Uno. The Arduino ran PID control on two motors to steer toward the target. The camera code -- finalProject.py, dated July 2019 -- is still in my GitHub, along with the letter template bitmaps.",
       "Years later, during my NUBound first year in London, I expanded the idea for a Cornerstone project: a two-axis servo swivel, Raspberry Pi camera on a Pi 4B, ultrasonic ranging sensors, and an L298N motor driver, adapted from my NULondon robotics code to follow the color red. It worked -- successful following test. That expansion grew into its own project: the Surveillance Robot."
     ],
-    "source": "1fzVyY66Hmqz2r9mMD9Igh2Ap84AjclCN35wluMpuurQ"
+    "source": "1fzVyY66Hmqz2r9mMD9Igh2Ap84AjclCN35wluMpuurQ",
+    "skills": [
+      "Python",
+      "Computer vision",
+      "Raspberry Pi",
+      "Embedded systems",
+      "Robotics"
+    ]
   },
   {
     "id": "nuwave",
@@ -301,7 +417,12 @@
       "I've been part of NUWave -- the NURobotics Club's MATE underwater robotics team -- since the start of my second year at Northeastern.",
       "My work has been mostly CAD: modeling a thruster, designing attachments, and developing an early gripper design for the ROV. The MATE competition tasks student teams with building remotely operated vehicles for underwater missions, and the manipulator and propulsion designs are where I put my mechanical engineering to work."
     ],
-    "source": "13P_U-UFiXj10RK04Ai57Sw9_ZhnJFgk5XwRPuR63Hmg"
+    "source": "13P_U-UFiXj10RK04Ai57Sw9_ZhnJFgk5XwRPuR63Hmg",
+    "skills": [
+      "CAD",
+      "Mechanical design",
+      "Robotics"
+    ]
   },
   {
     "id": "arm-adillo",
@@ -326,6 +447,13 @@
         "title": "Maker Portfolio Technical Document 2024",
         "url": "https://docs.google.com/document/d/1DwES2orfkR8y0wdNlnQ9GThUG7SLruNaAb1tpayPJ60/edit"
       }
+    ],
+    "skills": [
+      "Arduino",
+      "Mechanical design",
+      "Control systems",
+      "Prototyping",
+      "Robotics"
     ]
   },
   {
@@ -339,7 +467,13 @@
       "TileMap",
       "TileMap is a map creator I created originally for my EZ-Shop startup as a way to create a map of a grocery store, and have a user navigate through the halls. However, I got inspired to turn it into a map creator (such as for RPG games and such) and revamped it into an interesting and complex program. In this program, you are able to click on tiles to turn them into walls, make a maze or arena, save configurations, load previous configurations, and control a user in that map."
     ],
-    "source": "1e59LPeAAzZZrK3avXBRx4A6q335ihOkQE9aKTMbWX2s"
+    "source": "1e59LPeAAzZZrK3avXBRx4A6q335ihOkQE9aKTMbWX2s",
+    "skills": [
+      "C++",
+      "SFML",
+      "User interfaces",
+      "Software architecture"
+    ]
   },
   {
     "id": "calculus-iii-graph-project",
@@ -354,7 +488,12 @@
       "For my final project I did what the proposal promised: I wrote a graphing program that takes a multivariable formula -- say, z = kx^a * y^b -- and computes its partial derivatives with respect to x and y, plus the double integral. Math learned from lectures and problem sets, turned into code that visualizes the results.",
       "It was my first real taste of self-directed learning: proposing the curriculum, finding the resources, and building the capstone myself."
     ],
-    "source": "19gi7R78yr-xJ-c6aFJx1ThaKxN9IUtaRmpg-Ix_-Wbs"
+    "source": "19gi7R78yr-xJ-c6aFJx1ThaKxN9IUtaRmpg-Ix_-Wbs",
+    "skills": [
+      "Mathematics",
+      "Data visualization",
+      "Programming"
+    ]
   },
   {
     "id": "cabinator-senior-project",
@@ -367,7 +506,13 @@
       "Cabinator",
       "This was a project for my Robotics & Engineering IV class in my Senior year of High School. Unfortunately, the images taken of this project were corrupted, but it implemented an Arduino MEGA, old FRC steel and aluminium parts, four FRC motors, and two FRC motor controllers. However, the code can be found in the GitHub Repo linked to the button below."
     ],
-    "source": "1o_0TAJiWkGwlCvKvS5W-oTLu6yuKPggN-ZIV2nX22z8"
+    "source": "1o_0TAJiWkGwlCvKvS5W-oTLu6yuKPggN-ZIV2nX22z8",
+    "skills": [
+      "Arduino",
+      "Embedded systems",
+      "Motor control",
+      "Prototyping"
+    ]
   },
   {
     "id": "ez-shop-llc-start-up",
@@ -380,7 +525,13 @@
       "EZ-Shop",
       "Participated in a year-long entrepreneurship course and business plan competition: the New England Chinese Information Networking Association (NECINA) Youth Entrepreneurship Service (YES) business plan competition, hosted at ThermoFisher Scientific. While meeting biweekly, networking, listening to seminars from distinguished entrepreneurs, I worked with a six person team to create a start-up company from the ground up, and then compete against others in a business plan competition. We built a website, did market research, made a competitor matrix, and even worked on a demo! At the end, we presented our final business plan presentation to a panel of angel investors and judges. For this competition cycle, YES 14.0, which ran from September 2019 to May of 2020, our business, EZ-Shop, a grocery store mapping app service, won the 2nd Place award with an $800 prize! Although we were offered, to continue presenting our startup to Mass Challenge, due to COVID, and other circumstances, we discontinued the project and parted ways, but the idea has remained an inspiration for future projects, and I had continued it slightly in the MIT Blueprint Hackathon, developing an actual app for it. Also, the code for creating a map of the grocery store, from which an A* pathfinding algorithm would navigate through the isles, inspired my project TileMap, which is a map creator built in SFML and C++."
     ],
-    "source": "1yVoArVKTwt3jSeMlUsHA60woJ1RtDLSxbz839ygPJ_U"
+    "source": "1yVoArVKTwt3jSeMlUsHA60woJ1RtDLSxbz839ygPJ_U",
+    "skills": [
+      "Entrepreneurship",
+      "User interfaces",
+      "Software design",
+      "Market research"
+    ]
   },
   {
     "id": "driverjolt-llc-start-up",
@@ -393,7 +544,13 @@
       "Working with a six-person team in the NECINA Youth Entrepreneurship Service program, I helped develop a driver drowsiness-detection concept around smartwatch sensing and tactile alerts.",
       "We created a website, business plan, and demonstration. The concept explored using physiological measurements to estimate drowsiness and adjust a vibration alert. This was an entrepreneurship and prototype project."
     ],
-    "source": "1cNYFGbWwGtgTAsCG4tJNPugvW-Sczv2lFiKA0Y1xsBE"
+    "source": "1cNYFGbWwGtgTAsCG4tJNPugvW-Sczv2lFiKA0Y1xsBE",
+    "skills": [
+      "Entrepreneurship",
+      "Wearable sensing",
+      "Prototyping",
+      "Market research"
+    ]
   },
   {
     "id": "robot-dog",
@@ -405,7 +562,14 @@
     "paragraphs": [
       "I participated on the mechanical team of NURobotics’ Robot Dog project. My work included SolidWorks modeling, general mechanical design, and machining custom quadruped drive components."
     ],
-    "source": "1PnNvEDeoKqt6NQEZzihQBEmIJlayb1Yx"
+    "source": "1PnNvEDeoKqt6NQEZzihQBEmIJlayb1Yx",
+    "skills": [
+      "CAD",
+      "SolidWorks",
+      "Mechanical design",
+      "Machining",
+      "Robotics"
+    ]
   },
   {
     "id": "ursula",
@@ -417,6 +581,11 @@
     "paragraphs": [
       "I contributed to a 2024 NASA BIG Idea Challenge proposal for URSULA, a soft robotics application. The proposal was not selected, and the team did not proceed to the competition."
     ],
-    "source": "1A4Fxr7VrxBmbE6WsXJybWNwlXfLFUGvN"
+    "source": "1A4Fxr7VrxBmbE6WsXJybWNwlXfLFUGvN",
+    "skills": [
+      "Research",
+      "Soft robotics",
+      "Technical writing"
+    ]
   }
 ]
