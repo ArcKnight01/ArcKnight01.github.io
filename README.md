@@ -31,4 +31,4 @@ Project images combine recovered aidanrc.com media with matched Maker Portfolio 
 
 ### News
 
-`news.json` records the dated, source-backed milestones used in the homepage's latest-news section and the full About-page timeline. Keep both static HTML sections in sync when updating the published snapshot.
+`news.json` records the dated, source-backed milestones displayed in the About page’s compact News list below My Journey. Keep the static HTML list in sync when updating the published snapshot.
