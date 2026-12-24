@@ -391,7 +391,7 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
 /* Project demonstrations keep native video controls and captions visible. */
 .husky-video-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; width:100%; }
 .husky-video-grid .project-video { margin:0; align-self:start; }
-.husky-video-grid .project-video video { aspect-ratio:auto; max-height:65vh; object-fit:contain; }
+.husky-video-grid .project-video video { aspect-ratio:16/10; max-height:65vh; object-fit:contain; }
 .husky-video-grid .project-video figcaption strong { color:var(--text); font-weight:600; }
 .rmc-project .chapter:not(.paired) > .shot { width:min(100%,900px); margin:auto; }
 .rmc-project .film { width:min(100%,760px); margin:auto; }
