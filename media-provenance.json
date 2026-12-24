@@ -352,5 +352,12 @@
     "asset": "assets/husky-keyboard.mp4",
     "match": "Whole video, H.264 web conversion without audio",
     "type": "owner-approved project material"
+  },
+  {
+    "source": "https://www.aidanrc.com/uploads/b/b8a31b90-b278-11eb-81d5-8d4f6338253e/Cover_Letter_Current_Generic_2-17-2025_MTk0OD.pdf",
+    "source_name": "Cover_Letter_Current_Generic_2-17-2025_MTk0OD.pdf",
+    "asset": "assets/cover-letter-original-2025.pdf",
+    "match": "Original publicly hosted PDF downloaded byte-for-byte, one page",
+    "type": "legacy portfolio document"
   }
 ]

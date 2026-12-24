@@ -287,7 +287,11 @@
       "PiCamera",
       "9-DOF IMUs",
       "Technical writing"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "Northeastern University London UniBots UK Competition",
+      "description": "As founder and President of the Northeastern University London Robotics Club, as a team of four, we gathered funding, designed then built a robot called NU-Tron in Fusion360, programming it using Python, competed in an intercollegiate competition, UniBots UK, hosted by Cambridge University, placing 1st against 14 schools including Cambridge University and Kings College London."
+    }
   },
   {
     "id": "mit-bwsi-auv-challenge",
@@ -343,7 +347,11 @@
       "Matplotlib",
       "Linux",
       "Software architecture"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "MIT Lincoln Labs BeaverWorks Summer Institute AUV Challenge \"Sinkers\" Robot",
+      "description": "In a 4 week summer course at MIT Lincoln Labs BeaverWorks Summer Institute, my team and I programmed a modified AUV  Bluefin Sandshark to autonomously navigate a buoy fieldcourse using a Rasberry Pi 4B & Legacy PiCamera, utilizing OpenCV, Matplotlib, Pandas, Numpy and other Python libraries."
+    }
   },
   {
     "id": "nest",
@@ -380,7 +388,11 @@
       "Dynamixel",
       "Simscape",
       "Locomotion"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "SEDS Northeastern - NEST",
+      "description": "Co-leading a robotics club through the SEDS Northeastern umbrella organization, working on multi-agent collaboration of multiple snake \"mini-COBRA\" robots (miniature versions of the COBRA robot from Silicon Synapse Lab, which this club is affiliated with), designing the robot in SolidWorks, assembling the robot using 3D printed parts, as well as modelling the robots in ROS2 with Gazebo simulation."
+    }
   },
   {
     "id": "mit-bwsi-tainternship-build-a-cubesat",
@@ -408,7 +420,11 @@
       "OpenCV",
       "9-DOF IMUs",
       "Linux"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "MIT Lincoln Labs BeaverWorks Summer Institute 'Build A CubeSat\" Internship/TA-ship",
+      "description": "In the summer of 2022, I was a intern / teaching assistant for the MIT Lincoln Labs Beaverworks Summer Institute's 'Build-a-CubeSat' program.  Working under one of the best instructors ever, PhD Candidate Madeline Schroeder from the Space Propulsion Lab at MIT, I worked to help instruct and guide around twenty students in modeling, building, programming and testing their Rasberry Pi based Cubesats."
+    }
   },
   {
     "id": "vex-robotics",
@@ -432,7 +448,11 @@
       "Prototyping",
       "Programming",
       "Leadership"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "VEX Robotics",
+      "description": "I was a member and later the captain of my VEX Robotics Team, Bucs Robotics 2621A,  where we designed, built and programmed our robots, \"The Bucs Robot\" and \"Phoebe,\" for their respective VEX Competitions."
+    }
   },
   {
     "id": "robosail",
@@ -456,7 +476,11 @@
       "Autonomous navigation",
       "Robotics",
       "Sensor integration"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "RoboSail Autonomous Sailing Robot",
+      "description": "One my favorite projects, RoboSail was a project I worked on in my junior year of highschool for my Robotics & Engineering III Course. The idea was to take an RC-sailboat, (with an Arduino Mega, a RC reciever, a wind speed and wind direction sensor,  a winch to control the sail, and a simple servo to control the rudder) and make it able to autonomously sail on its own, so that it either is able adjust its sail on its own to be in the optimum direction based on the wind. I ran two programs on it, one where I controlled the robot remotely with a common rc controller used for model airplanes, where the sail adjusted to match the wind so that it went in the desired direction, or a fully autonomous program, where the robot 'followed the wind.'"
+    }
   },
   {
     "id": "project-arcturus-personal-robot",
@@ -480,7 +504,11 @@
       "Robotics",
       "OpenMV Camera",
       "Linux"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "Project Arcturus (Personal Robotics Project)",
+      "description": "This is a personal robotics project I started in my freshman year, and have continued to work on, even now, consisting of a Arduino UNO (Redboard), an OpenMV Camera programmed in Python communicating using UART, programmed to track a image template and follow it utilizing a PID controller."
+    }
   },
   {
     "id": "nuwave",
@@ -499,7 +527,11 @@
       "CAD",
       "Mechanical design",
       "Robotics"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "NURobotics Club - MATE",
+      "description": "Mechanical Team - this is a dud, will be updated soon!"
+    }
   },
   {
     "id": "arm-adillo",
@@ -532,7 +564,11 @@
       "Prototyping",
       "Robotics",
       "Motor control"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "ARM-adillo Backflipping Robot",
+      "description": "This is a robotics project I worked on in my senior year of highschool, where I tried and succeeded in a making a robot that could complete a backflip precisely, and accurately."
+    }
   },
   {
     "id": "tilemap-sfml-project",
@@ -610,7 +646,11 @@
       "User interfaces",
       "Software design",
       "Market research"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "EZ-Shop",
+      "description": "In my sophmore year of highschool, I attended the NECINA YES 14.0 Entrepreneurship course and buisness plan competition, where we (a team of 6) founded a real start up with the help of mentors, created a website, made a buisness plan, a demo product, and competed in a buisness plan competition hosted by judges and angel investors. Our product, the EZ-Shop Grocery Store Pathfinding App, mapped the quickest route through a grocery store, as well as determining personal ads to physical locations of products that the client may be interested in. Won second place in the buisness plan competition (including an $800 cash prize, as well as the Most Innovative award, alongside connecting with investors."
+    }
   },
   {
     "id": "driverjolt-llc-start-up",
@@ -629,7 +669,11 @@
       "Wearable sensing",
       "Prototyping",
       "Market research"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "DriverJolt",
+      "description": "In my junior year of highschool, I attended the NECINA YES 15.0 Entrepreneurship course and buisness plan competition, where we (a team of 6) founded a real start up with the help of mentors, created a website, made a buisness plan, a demo product, and competed in a buisness plan competition hosted by judges and angel investors. Our startup, which we are even now still working on, was called DriverJolt, an app for the apple watch, (and then) a physical watch demo product, which monitors the client's heartrate and other vital data to determine based on data when the user becomes drowsy and alert the user softly with a PID controlled vibration where the intensity \"Jolt Factor\" is proportional to the \"Driver Drowsiness Level\" of the user."
+    }
   },
   {
     "id": "robot-dog",
@@ -648,7 +692,11 @@
       "Mechanical design",
       "Machining",
       "Robotics"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "NURobotics Club - Robot Dog",
+      "description": "Was part of the Mechanical Team for the Robot Dog club as part of the NURobotics Umbrella organization, worked on Solidworks modelling,  overall designing, as well as machining for custom drives for the quadruped robot, along other tasks as they arose. \nthis is a dud, will be updated soon!"
+    }
   },
   {
     "id": "ursula",
@@ -665,6 +713,10 @@
       "Research",
       "Soft robotics",
       "Technical writing"
-    ]
+    ],
+    "original_site_listing": {
+      "title": "SEDS Northeastern - NASA Big Idea",
+      "description": "Worked on a submission for the NASA Big Idea challenge (2024) for a soft robotics application called URSULA. This was unfortunately not accepted, so we didn't proceed to the competition but the experience working on our initial design and submission was exciting!\nthis is a dud, will be updated soon!"
+    }
   }
 ]

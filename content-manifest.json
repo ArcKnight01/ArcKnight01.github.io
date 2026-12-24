@@ -85,5 +85,10 @@
         "/mit-bwsi-tainternship-build-a-cubesat/"
       ]
     }
+  },
+  "originalSiteSnapshot": {
+    "source": "https://www.aidanrc.com",
+    "path": "original-site-content.json",
+    "coverage": "Original published page text, project descriptions, and linked control labels and destinations for all 19 original routes."
   }
 }

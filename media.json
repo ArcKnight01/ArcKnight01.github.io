@@ -426,7 +426,12 @@
     "links": []
   },
   "driverjolt-llc-start-up": {
-    "images": [],
+    "images": [
+      {
+        "src": "assets/projects-8.webp",
+        "alt": "DriverJolt original project photograph"
+      }
+    ],
     "links": []
   },
   "contact-us": {
