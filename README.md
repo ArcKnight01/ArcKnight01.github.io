@@ -1,6 +1,6 @@
 # Aidan Carrier — Robotics Portfolio
 
-A static recreation of aidanrc.com in black and red, with upright rectangular photographs and four page tabs: About, Projects, Experience, and Contact. The name links to Home. Experience presents concise research, engineering, and leadership summaries; the six research and engineering entries link to dedicated detail pages. A separate CV tab is deferred. The original dated résumé link remains on About.
+A static recreation of aidanrc.com in black and red, with upright rectangular photographs and four page tabs: About, Projects, Experience, and Contact. The name links to Home. Experience presents concise research, engineering, and leadership summaries; the six research and engineering entries link to dedicated detail pages. A separate CV tab is deferred. The original résumé and cover letter remain on About, alongside current information.
 
 Google Drive is the content master. The editorial document owns adapted copy, navigation decisions, and News. Original Website/Projects documents own the project narratives. The site publishes a manual snapshot, not a live Drive connection.
 
@@ -8,7 +8,7 @@ Google Drive is the content master. The editorial document owns adapted copy, na
 - Editorial copy: https://docs.google.com/document/d/1R1VWFlhlfBuxeaFUQt1ecoOJzgFhYnLbXd-fOjZOgQ4/edit
 - News presentation reference: https://hojae-io.github.io/
 
-The site has a homepage, four main pages, twenty project pages, and six experience detail pages. `content-manifest.json` maps content to its Drive source. Static files publish from the root of main through GitHub Pages. The contact form opens a draft in the visitor’s mail app; it does not send messages from a server.
+The site has a homepage, four main pages, twenty-one project pages, and six experience detail pages. `content-manifest.json` maps content to its Drive source. Static files publish from the root of main through GitHub Pages. The contact form opens a draft in the visitor’s mail app; it does not send messages from a server.
 
 `site.css` and `site.js` implement presentation and browser-local interactions. The `recreate_site.py` generator in the Sites source checkout produces the HTML from the published project snapshot. Refresh copy from Drive before regenerating and publishing. Preserve stable project paths and earlier `#project=` links.
 
@@ -27,7 +27,7 @@ Project images combine recovered aidanrc.com media with matched Maker Portfolio 
 
 - The RC final internal design review (25 pages) and technical document (61 pages) are image-optimized, text-preserving PDF copies of the public capstone repository at commit `bdfa19e57a48e7320bce7308dc545761116506e0`. The project page links to the original full-resolution documents as well.
 - The existing February 2025 résumé and NEST grant proposal are exact copies from their previous public `aidanrc.com` URLs; local hosting avoids a dependency on the previous website.
-- Restricted repositories are explicitly labelled; the unavailable Sinkers presentation is not linked. The replacement backup is not publicly shared.
+- Restricted repositories are explicitly labelled; the original Sinkers presentation link is preserved with an access warning. The replacement backup is not publicly shared.
 
 ### News
 
@@ -42,3 +42,7 @@ The work-experience cards link to static pages under `experience/<role>/`. Publi
 Projects and Experience share the same skill vocabulary and clickable static tags. The listing filters use exact skill labels and, for Projects, can be combined with the existing category buttons. The selection is encoded in the URL for sharing and browser back/forward navigation. Add or update the matching tags in the listing and detail pages together; project skills are also recorded in `projects.json`. The filter derives its options from the rendered cards, not a second manually maintained option list.
 
 The skill vocabulary is aligned with the owner’s current CV; domain-specific control, navigation, estimation, kinematics and fabrication methods are represented as individual, evidence-backed tags rather than grouped categories. The ME5250 project page includes the two approved final reports and their original unlisted demonstration links. The Husky waypoint and keyboard-control simulation recordings are owner-approved, silent browser-compatible copies of the originals. The RMC source repository is intentionally omitted pending the owner's separation of the code.
+
+### Original-site preservation
+
+The source snapshot in `original-site-content.json` contains the original published copy and linked control destinations of all 19 aidanrc.com pages. Preserve the wording when revising or regenerating pages. Current descriptions and expanded research remain alongside original wording; text that reflects an older status is explicitly identified as historical. The 13 original project cards retain their original descriptions in accessible disclosures. The original cover letter is hosted locally as a historical document.

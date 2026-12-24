@@ -398,3 +398,22 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
 .rmc-project .video-poster img { object-fit:contain; background:#101010; }
 .rmc-project .project-visual img { object-fit:contain; }
 @media(max-width:800px) { .husky-video-grid { grid-template-columns:1fr; gap:18px; } }
+
+/* Preserve source wording without allowing older long-form descriptions to overwhelm the new layout. */
+.legacy-wording { padding-block:28px; }
+.legacy-wording .story { max-width:760px; }
+.legacy-wording h2, .legacy-wording .story h2 { font-size:clamp(20px,2vw,26px); margin:0 0 12px; }
+.original-copy { width:100%; min-width:0; margin:12px 0 18px; border:1px solid #3d3d44; background:#121215; }
+.original-copy summary { cursor:pointer; padding:12px 14px; color:#eeeef2; font-size:14px; line-height:1.5; }
+.original-copy summary:is(:hover,:focus-visible) { color:#ff8b91; }
+.original-copy summary:focus-visible { outline:2px solid #ff8088; outline-offset:2px; }
+.original-copy-body { padding:2px 14px 14px; overflow-wrap:anywhere; color:#d1d1d6; }
+.original-copy-body p { margin:12px 0; line-height:1.65; font-size:14px; }
+.original-copy-body h3 { margin:15px 0 7px; font-size:16px; line-height:1.45; }
+.original-copy .original-title, .legacy-wording .original-title { font-weight:650; color:#ececf0; }
+.original-note, .story .original-note { color:#aaaab3; font-size:13px; line-height:1.6; margin:0 0 14px; }
+.original-links { margin:8px 0; padding-left:22px; color:#d5d5db; }
+.original-links a { color:#ff8b91; text-decoration:underline; overflow-wrap:anywhere; }
+.legacy-link-list { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin:14px 0; }
+.project-copy > .original-copy { margin-top:0; }
+@media(max-width:720px){.legacy-wording { padding-block:22px; }.original-copy summary { min-height:44px; }.original-copy-body { padding-inline:11px; }}
