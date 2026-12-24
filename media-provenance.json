@@ -303,5 +303,54 @@
     "alt": "Go2 on the colour-coded rough-terrain course in Gazebo",
     "type": "Drive photograph or technical figure",
     "match": "Existing Gazebo crop reused as controller project cover; legacy RViz filename retained for compatibility."
+  },
+  {
+    "source": "Owner-approved coursework report",
+    "source_name": "RMC_Project_1.pdf",
+    "asset": "assets/rmc-project-1.pdf",
+    "match": "Final report, 4 pages; Project 1, March 19, 2026",
+    "type": "owner-approved project material"
+  },
+  {
+    "source": "Owner-approved coursework report",
+    "source_name": "RMC_Project_2.pdf",
+    "asset": "assets/rmc-project-2.pdf",
+    "match": "Final report, 27 pages; Project 2, April 22, 2026",
+    "type": "owner-approved project material"
+  },
+  {
+    "source": "RMC_Project_1.pdf",
+    "source_name": "Figure 1(c)",
+    "asset": "assets/rmc-gripper-prototype.webp",
+    "match": "Embedded original report photograph",
+    "type": "owner-approved project material"
+  },
+  {
+    "source": "RMC_Project_1.pdf",
+    "source_name": "Figure 1(a)",
+    "asset": "assets/rmc-gripper-cad.webp",
+    "match": "Embedded original report CAD open configuration",
+    "type": "owner-approved project material"
+  },
+  {
+    "source": "RMC_Project_2.pdf",
+    "source_name": "Figure 1",
+    "asset": "assets/rmc-ur5e-ik-results.webp",
+    "match": "Embedded original report plot",
+    "type": "owner-approved project material"
+  },
+  {
+    "source": "Owner-approved original recording",
+    "source_name": "Dec 6 Husky.mov",
+    "asset": "assets/husky-waypoints.mp4",
+    "match": "Whole video, H.264 web conversion without audio",
+    "type": "owner-approved project material"
+  },
+  {
+    "source": "Owner-confirmed original recording",
+    "source_name": "Media1.mp4",
+    "asset": "assets/husky-keyboard.mp4",
+    "match": "Whole video, H.264 web conversion without audio",
+    "type": "owner-approved project material"
   }
 ]

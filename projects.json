@@ -51,7 +51,12 @@
       "Robotics",
       "Sensor fusion",
       "LiDAR",
-      "Trajectory tracking"
+      "Trajectory tracking",
+      "CuPy",
+      "RViz",
+      "Linux",
+      "SLAM",
+      "FAST-LIO"
     ]
   },
   {
@@ -105,7 +110,14 @@
       "Robotics",
       "OCS2",
       "Pinocchio",
-      "Sensor fusion"
+      "Sensor fusion",
+      "RViz",
+      "Linux",
+      "Foothold planning",
+      "Trajectory tracking",
+      "Numerical optimization",
+      "qpOASES",
+      "Experimental testing"
     ]
   },
   {
@@ -150,7 +162,50 @@
       "Prototyping",
       "Data analysis",
       "Sensor fusion",
-      "Embedded systems"
+      "Embedded systems",
+      "9-DOF IMUs",
+      "Finite-element analysis",
+      "Experimental testing",
+      "3D printing"
+    ]
+  },
+  {
+    "id": "robotics-mechanics-control",
+    "title": "Robotics Mechanics & Control",
+    "subtitle": "ME5250 — Robotics Mechanics & Control · Spring 2026",
+    "category": "Robotics",
+    "route": null,
+    "summary": "Two ME5250 projects on closed-chain underactuated gripper mechanics and spatial UR5e robot-arm kinematics, from analytical derivations to fabrication and numerical simulation.",
+    "sections": [
+      {
+        "heading": "Project 1 · Underactuated gripper",
+        "text": "A 2-DOF five-bar linkage per finger inspired by the ROBOTIQ 2F and Proteus grippers. I modeled and 3D printed the linkage, derived the mobility and analytical forward kinematics, and plotted the reachable workspace in MATLAB. The printed demonstrator validates linkage geometry, not powered underactuation: the proposed gear coupling and torsional springs were not installed."
+      },
+      {
+        "heading": "Project 2 · UR5e spatial robot arm",
+        "text": "For the six-joint UR5e, I derived spatial forward kinematics using Denavit–Hartenberg parameters and homogeneous transforms, implemented iterative Newton inverse kinematics in Python using a Jacobian pseudoinverse, and evaluated pose error and convergence over a circular end-effector trajectory. I compared the analytical forward kinematics against MuJoCo and visualized the resulting joint motion."
+      },
+      {
+        "heading": "Project resources",
+        "text": "/assets/rmc-project-1.pdf\n/assets/rmc-project-2.pdf\nhttps://youtu.be/xp5XBaUbWEg\nhttps://youtu.be/Qbv0InoEb-Y"
+      }
+    ],
+    "status": "Completed coursework · Spring 2026",
+    "source": "Owner-provided ME5250 Project 1 and Project 2 final reports",
+    "paragraphs": [],
+    "skills": [
+      "MATLAB",
+      "Python",
+      "SolidWorks",
+      "CAD",
+      "3D printing",
+      "MuJoCo",
+      "Forward kinematics",
+      "Inverse kinematics",
+      "Robot kinematics",
+      "Numerical optimization",
+      "Prototyping",
+      "Data analysis"
     ]
   },
   {
@@ -184,7 +239,11 @@
       "Robotics",
       "MuJoCo",
       "Motion retargeting",
-      "Sensor fusion"
+      "Sensor fusion",
+      "Linux",
+      "Forward kinematics",
+      "Path planning",
+      "URDF"
     ]
   },
   {
@@ -224,7 +283,10 @@
       "Raspberry Pi",
       "OpenCV",
       "Fusion 360",
-      "Hardware integration"
+      "Hardware integration",
+      "PiCamera",
+      "9-DOF IMUs",
+      "Technical writing"
     ]
   },
   {
@@ -274,7 +336,13 @@
       "Simulation",
       "Raspberry Pi",
       "OpenCV",
-      "Data analysis"
+      "Data analysis",
+      "PiCamera",
+      "NumPy",
+      "Pandas",
+      "Matplotlib",
+      "Linux",
+      "Software architecture"
     ]
   },
   {
@@ -308,7 +376,10 @@
       "Research",
       "Leadership",
       "Gazebo",
-      "Control systems"
+      "Control systems",
+      "Dynamixel",
+      "Simscape",
+      "Locomotion"
     ]
   },
   {
@@ -333,7 +404,10 @@
       "CAD",
       "Technical teaching",
       "Hardware integration",
-      "IMU processing"
+      "IMU processing",
+      "OpenCV",
+      "9-DOF IMUs",
+      "Linux"
     ]
   },
   {
@@ -380,7 +454,8 @@
       "Embedded systems",
       "Control systems",
       "Autonomous navigation",
-      "Robotics"
+      "Robotics",
+      "Sensor integration"
     ]
   },
   {
@@ -402,7 +477,9 @@
       "Computer vision",
       "Raspberry Pi",
       "Embedded systems",
-      "Robotics"
+      "Robotics",
+      "OpenMV Camera",
+      "Linux"
     ]
   },
   {
@@ -453,7 +530,8 @@
       "Mechanical design",
       "Control systems",
       "Prototyping",
-      "Robotics"
+      "Robotics",
+      "Motor control"
     ]
   },
   {
@@ -511,7 +589,8 @@
       "Arduino",
       "Embedded systems",
       "Motor control",
-      "Prototyping"
+      "Prototyping",
+      "Mechanical design"
     ]
   },
   {
