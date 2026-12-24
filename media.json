@@ -192,7 +192,16 @@
         "alt": "silicon synapse lab project photograph"
       }
     ],
-    "links": []
+    "links": [
+      {
+        "title": "Husky Carbon waypoint demo",
+        "url": "/assets/husky-waypoints.mp4"
+      },
+      {
+        "title": "Husky Carbon keyboard control demo",
+        "url": "/assets/husky-keyboard.mp4"
+      }
+    ]
   },
   "robosail": {
     "images": [
@@ -541,6 +550,40 @@
       {
         "url": "https://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project",
         "label": "Software on GitHub"
+      }
+    ]
+  },
+  "robotics-mechanics-control": {
+    "images": [
+      {
+        "src": "assets/rmc-gripper-prototype.webp",
+        "alt": "3D printed gripper prototype"
+      },
+      {
+        "src": "assets/rmc-gripper-cad.webp",
+        "alt": "Gripper CAD open configuration"
+      },
+      {
+        "src": "assets/rmc-ur5e-ik-results.webp",
+        "alt": "UR5e numerical inverse kinematics plots"
+      }
+    ],
+    "links": [
+      {
+        "title": "Project 1 report",
+        "url": "/assets/rmc-project-1.pdf"
+      },
+      {
+        "title": "Project 2 report",
+        "url": "/assets/rmc-project-2.pdf"
+      },
+      {
+        "title": "Project 1 demo",
+        "url": "https://youtu.be/xp5XBaUbWEg"
+      },
+      {
+        "title": "Project 2 demo",
+        "url": "https://youtu.be/Qbv0InoEb-Y"
       }
     ]
   }
