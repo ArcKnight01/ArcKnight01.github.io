@@ -292,3 +292,27 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
 @media (prefers-reduced-motion:reduce) {
   .repository:is(:hover,:focus-within) .repo-mark img { transform:none }
 }
+
+/* Case-study figures: visible captions and uncropped technical plates on all devices. */
+.consistent-project .shot a { display:flex; flex-direction:column; height:100%; }
+.consistent-project .shot img { aspect-ratio:auto; max-height:none; object-fit:contain; }
+.consistent-project .shot a span {
+  position:static; display:block; opacity:1; transform:none; background:#151515;
+  padding:12px 104px 12px 14px; font-size:13px; line-height:1.5; min-height:46px;
+}
+.consistent-project .shot a::after { bottom:8px; top:auto; }
+.consistent-project .shot a:is(:hover,:focus-visible) img { transform:none; }
+.consistent-project .plates { align-items:start; gap:18px; }
+.consistent-project .plates .shot { align-self:stretch; }
+.consistent-project .plates .shot img { flex:1; }
+.rc-video { background:#151515; border:1px solid #ffffff20; }
+.rc-video video { display:block; width:100%; max-height:65vh; background:#080808; }
+.rc-video figcaption { padding:12px 14px; color:#d5d5db; font-size:13px; }
+@media(max-width:800px) {
+  .consistent-project .chapter .plates { grid-template-columns:1fr; gap:16px; }
+  .consistent-project .chapter .plates .shot a::after { content:'Enlarge'; width:auto; height:auto; padding:7px 12px 7px 32px; background-position:10px center; }
+  .consistent-project .chapter .plates .shot a span { padding:12px 104px 12px 14px; font-size:13px; }
+  .consistent-project .opening.paired .story { display:flex; flex-direction:column; gap:12px; }
+  .consistent-project .opening.paired > .shot { grid-row:auto; margin:12px 0 0; }
+  .consistent-project .opening.paired .story .button { align-self:stretch; }
+}

@@ -1,17 +1,17 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Go2 Terrain-Aware Navigation | Aidan Carrier</title><meta content="A quadruped can step where a wheeled robot cannot, but it still needs to know which terrain supports a safe route. This project connects perception, terrain representation, path planning, and trajectory following for the Unitree Go2 EDU." name="description"/><meta content="#080808" name="theme-color"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e1252f'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='white'%3EAC%3C/text%3E%3C/svg%3E" rel="icon"/><link href="/site.css?v=project-media-3" rel="stylesheet"/><script defer="" src="/site.js?v=project-media-3"></script></head><body><a class="skip" href="#main">Skip to content</a>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Go2 Terrain-Aware Navigation | Aidan Carrier</title><meta content="A quadruped can step where a wheeled robot cannot, but it still needs to know which terrain supports a safe route. This project connects perception, terrain representation, path planning, and trajectory following for the Unitree Go2 EDU." name="description"/><meta content="#080808" name="theme-color"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e1252f'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='white'%3EAC%3C/text%3E%3C/svg%3E" rel="icon"/><link href="/site.css?v=project-media-4" rel="stylesheet"/><script defer="" src="/site.js?v=project-media-4"></script></head><body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <div class="header-inner"><a class="brand" href="/">Aidan Carrier</a><button aria-controls="navigation" aria-expanded="false" class="menu-toggle">Menu</button>
 <nav aria-label="Main navigation" id="navigation"><a href="/about/">About</a><a aria-current="page" href="/projects/">Projects</a><a href="/experience/">Experience</a><a href="/contact-us/">Contact</a><a class="github-link" href="https://github.com/ArcKnight01" rel="noopener noreferrer" target="_blank">GitHub</a></nav></div></header>
 <main id="main">
-<article class="case-study container"><a class="back-link" href="/projects/">All Projects</a>
+<article class="case-study container consistent-project"><a class="back-link" href="/projects/">All Projects</a>
 <section class="chapter opening paired">
 <div class="story">
 <p class="eyebrow">EECE 5554 · Robot Sensing and Navigation</p>
 <h1>Go2 Terrain-Aware Navigation</h1>
-<p>A ridge can look like a shortcut on a flat map. Could our quadruped find a route around it using only the terrain it could see? We tested two elevation mappers on the same six goals in Gazebo.</p><a class="button" href="/assets/go2-navigation-report.pdf">Read final report</a><a class="button" href="#demos">Watch demos</a><a class="button" href="https://github.com/ArcKnight01/NMPC-WBC-legged-controller">Controller on GitHub</a></div>
-<figure class="shot"><a href="/assets/go2-rviz-navigation.webp"><img alt="Gazebo and RViz · sensor views and the local terrain map" fetchpriority="high" height="1124" src="/assets/go2-rviz-navigation.webp" width="1800"/><span aria-hidden="true">Gazebo and RViz · sensor views and the local terrain map</span></a></figure>
+<p>A ridge can look like a shortcut on a flat map. Could our quadruped find a route around it using only the terrain it could see? We tested two elevation mappers on the same six goals in Gazebo.</p><a class="button" href="/assets/go2-navigation-report.pdf">Read final report</a><a class="button" href="#demos">Watch demos</a><a class="button" href="https://gitlab.com/eece5554_rsn_project/traversability">Navigation source · GitLab</a></div>
+<figure class="shot"><a href="/assets/go2-rviz-navigation.webp"><img alt="RViz · camera, depth and local terrain map" fetchpriority="high" height="1124" src="/assets/go2-rviz-navigation.webp" width="1800"/><span aria-hidden="true">RViz · camera, depth and local terrain map</span></a></figure>
 </section>
 <section class="chapter wide">
 <div class="story"><dl class="metrics">
@@ -80,7 +80,7 @@
 <div class="story">
 <h2>Inside the simulation</h2>
 <div class="plates">
-<figure class="shot"><a href="/assets/go2-simulator.webp"><img alt="Gazebo · rough terrain and simulated sensor views" height="1542" loading="lazy" src="/assets/go2-simulator.webp" width="1320"/><span aria-hidden="true">Gazebo · rough terrain and simulated sensor views</span></a></figure>
+<figure class="shot"><a href="/assets/go2-simulator.webp"><img alt="Gazebo · rough terrain course" height="1542" loading="lazy" src="/assets/go2-simulator.webp" width="1320"/><span aria-hidden="true">Gazebo · rough terrain course</span></a></figure>
 <figure class="shot"><a href="/assets/go2-depth.webp"><img alt="RViz · depth observations ahead of the Go2" height="1542" loading="lazy" src="/assets/go2-depth.webp" width="1320"/><span aria-hidden="true">RViz · depth observations ahead of the Go2</span></a></figure>
 <figure class="shot"><a href="/assets/go2-elevation.webp"><img alt="Mean elevation · custom mapping and CuPy" height="1346" loading="lazy" src="/assets/go2-elevation.webp" width="2400"/><span aria-hidden="true">Mean elevation · custom mapping and CuPy</span></a></figure>
 <figure class="shot"><a href="/assets/go2-roughness.webp"><img alt="Mean terrain roughness · custom mapping and CuPy" height="1346" loading="lazy" src="/assets/go2-roughness.webp" width="2400"/><span aria-hidden="true">Mean terrain roughness · custom mapping and CuPy</span></a></figure></div></div>

@@ -213,5 +213,88 @@
     "original_album": "https://photos.app.goo.gl/kpzVmctmH7jt6HBJ7",
     "album_media_id": "AF1QipO2oZcQd-pbxe3P_Mc7ZMifZuJ6EIbNiGEgnCcM",
     "type": "NEST selected album media"
+  },
+  {
+    "source": "Google Drive \u00b7 IMG_3153.heic",
+    "source_name": "Google Drive \u00b7 IMG_3153.heic",
+    "asset": "assets/rc-caps-hero.webp",
+    "match": "Completed prototype at Capstone Day, with adjustable weight basket and calibration weights",
+    "type": "original capstone media"
+  },
+  {
+    "source": "Google Drive \u00b7 IMG_2906.HEIC",
+    "source_name": "Google Drive \u00b7 IMG_2906.HEIC",
+    "asset": "assets/rc-caps-rail.webp",
+    "match": "Top view of the sliding mass-distribution rail and chassis",
+    "type": "original capstone media"
+  },
+  {
+    "source": "Google Drive \u00b7 IMG_2907.HEIC",
+    "source_name": "Google Drive \u00b7 IMG_2907.HEIC",
+    "asset": "assets/rc-caps-spacer.webp",
+    "match": "Wheel-spacer and hub detail",
+    "type": "original capstone media"
+  },
+  {
+    "source": "Google Photos \u00b7 Apr 14, 2026, 11:56:59 a.m.",
+    "source_name": "Google Photos \u00b7 Apr 14, 2026, 11:56:59 a.m.",
+    "asset": "assets/rc-caps-chassis.webp",
+    "match": "Underside of the prototype and original Traxxas chassis",
+    "type": "original capstone media"
+  },
+  {
+    "source": "Google Photos \u00b7 Apr 14, 2026, 11:56:31 a.m.",
+    "source_name": "Google Photos \u00b7 Apr 14, 2026, 11:56:31 a.m.",
+    "asset": "assets/rc-caps-side.webp",
+    "match": "Side view of the integrated car at Capstone Day",
+    "type": "original capstone media"
+  },
+  {
+    "source": "https://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project",
+    "source_name": "Final Internal Design Review, Figure 8",
+    "asset": "assets/rc-caps-cad.webp",
+    "match": "CAD rendering of the final sliding rail and component enclosures",
+    "type": "original capstone media"
+  },
+  {
+    "source": "https://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project",
+    "source_name": "Final Internal Design Review, Figure 17",
+    "asset": "assets/rc-caps-electronics.webp",
+    "match": "Electronics test bed before vehicle integration",
+    "type": "original capstone media"
+  },
+  {
+    "source": "https://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project",
+    "source_name": "Final Internal Design Review, Figure 19",
+    "asset": "assets/rc-caps-plot.webp",
+    "match": "Recorded final-test-drive telemetry and estimated trajectory",
+    "type": "original capstone media"
+  },
+  {
+    "source": "https://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project",
+    "source_name": "GitHub \u00b7 circuit_image.png",
+    "asset": "assets/rc-caps-circuit.webp",
+    "match": "Circuit diagram from the public software repository",
+    "type": "original capstone media"
+  },
+  {
+    "source": "Google Drive \u00b7 IMG_2918.MOV",
+    "source_name": "Google Drive \u00b7 IMG_2918.MOV",
+    "asset": "assets/rc-caps-video-poster.webp",
+    "match": "Frame of the car during an outdoor driving test",
+    "type": "original capstone media"
+  },
+  {
+    "source": "Google Drive \u00b7 IMG_2918.MOV",
+    "source_name": "IMG_2918.MOV",
+    "asset": "assets/rc-caps-drive.mp4",
+    "match": "Original outdoor driving video; audio and metadata removed",
+    "type": "original capstone media"
+  },
+  {
+    "asset": "assets/go2-waypoints.webp",
+    "source": "https://gitlab.com/eece5554_rsn_project/traversability/-/blob/devel/analysis/final/plots/mob_rough_waypoints/controller_comparison/F-MOB-ROUGH-EMC-WAYPOINT_trajectory_overlay_averaged_CUST-vs-HYBR-vs-BASE-vs-GT.png",
+    "match": "Original trajectory plot retained; clipped legend replaced with concise labels verified against final_report_plots.py and mob_report.py. No data or chart geometry changed.",
+    "type": "report figure, legend corrected"
   }
 ]

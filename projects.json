@@ -58,7 +58,7 @@
       },
       {
         "heading": "Two control loops",
-        "text": "At a nominal 100 Hz, our nonlinear model predictive controller used OCS2 to plan body motion and contact forces over the next 0.75 seconds. It applied the beginning of the plan, then solved again with a fresh estimate.\n\nAt 200 Hz, the whole-body controller used Pinocchio dynamics and qpOASES to turn that plan into joint torques while respecting friction, contact and actuator limits."
+        "text": "Our nonlinear model predictive controller used OCS2 to plan body motion and contact forces over a 0.75-second horizon. The 100 Hz setting is the nominal update target, not the measured solve rate; the controller uses the current available policy between solves.\n\nAt 200 Hz, the whole-body controller used Pinocchio dynamics and qpOASES to turn that plan into joint torques while respecting friction, contact and actuator limits."
       },
       {
         "heading": "How far did the robot drift?",
@@ -79,6 +79,39 @@
     ],
     "status": "Simulation results · final report available",
     "source": "1n7reXbOtpFC7t9wWFyd8bMAPhbjCHO4UP8tcXw5Pi5M",
+    "paragraphs": []
+  },
+  {
+    "id": "mass-adjustable-rc-race-car",
+    "title": "Mass-Adjustable RC Race Car",
+    "subtitle": "MEIE4702 — Capstone II",
+    "category": "Robotics",
+    "route": null,
+    "summary": "How do center of gravity and track width affect a race car’s handling? For our Northeastern mechanical engineering capstone, Team 15 developed a configurable, instrumented Traxxas RC car as a teaching platform for ME 4690, Fundamentals of High-Performance Road Vehicle Dynamics.",
+    "sections": [
+      {
+        "heading": "Designing a configurable chassis",
+        "text": "Our design explored adjustable center of gravity, track width and wheelbase. The completed prototype used a two-axis sliding rail with interchangeable weight baskets for mass distribution, plus custom wheel spacers for track width. A telescoping wheelbase was investigated but was not part of the demonstrated minimum viable prototype.\n\nWe evaluated alternative mechanical designs using a Pugh matrix, iterated 3D-printed components after early mechanical failures and used finite-element analysis to assess the rail and spacer designs."
+      },
+      {
+        "heading": "Instrumenting the car",
+        "text": "My work focused on the onboard data-acquisition and state-estimation software. A Raspberry Pi 4B received acceleration and orientation from a BNO055 IMU; an Arduino Nano measured the steering receiver’s pulse width in parallel with the original servo signal. This retained manual RC control while recording steering input.\n\nThe optional GPS HAT provided position observations via GNSS. The electronics were tested individually before being integrated with the modified chassis."
+      },
+      {
+        "heading": "From measurements to motion",
+        "text": "I wrote Python software to calibrate and filter the IMU measurements, transform them to the appropriate frame and integrate acceleration and velocity using the measured time step. The runtime logs telemetry to CSV for plotting and 3D trajectory animation.\n\nI also implemented an experimental extended Kalman filter for GPS/IMU fusion. The final repository recommends the tested IMU-only dead-reckoning mode: consumer GNSS accuracy and residual acceleration bias made accurate absolute localization an unresolved limitation."
+      },
+      {
+        "heading": "Testing the final prototype",
+        "text": "The team compared the unmodified car with the integrated prototype, tested the mechanical parts and validated the instrumentation. The final drive recorded steering, attitude, acceleration and derived velocity and position for a selected mass and track configuration.\n\nThese records demonstrate the telemetry pipeline, not a validated high-accuracy localization solution. A larger series of controlled, repeated driving experiments would be needed to isolate vehicle-dynamics trends."
+      },
+      {
+        "heading": "Project resources",
+        "text": "https://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project\nhttps://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project/blob/main/Final%20Internal%20Design%20Review.docx.pdf\nhttps://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project/blob/main/Technical%20Document.md"
+      }
+    ],
+    "status": "Completed prototype · April 2026",
+    "source": "https://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project",
     "paragraphs": []
   },
   {

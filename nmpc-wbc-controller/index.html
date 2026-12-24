@@ -1,17 +1,17 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>NMPC-WBC Legged Controller | Aidan Carrier</title><meta content="A path describes where a robot should go. It does not specify how a floating body and twelve actuated joints should coordinate contact forces, footholds, and joint torques. This project studies that connection for the Unitree Go2." name="description"/><meta content="#080808" name="theme-color"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e1252f'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='white'%3EAC%3C/text%3E%3C/svg%3E" rel="icon"/><link href="/site.css?v=project-media-3" rel="stylesheet"/><script defer="" src="/site.js?v=project-media-3"></script></head><body><a class="skip" href="#main">Skip to content</a>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>NMPC-WBC Legged Controller | Aidan Carrier</title><meta content="A path describes where a robot should go. It does not specify how a floating body and twelve actuated joints should coordinate contact forces, footholds, and joint torques. This project studies that connection for the Unitree Go2." name="description"/><meta content="#080808" name="theme-color"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e1252f'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='white'%3EAC%3C/text%3E%3C/svg%3E" rel="icon"/><link href="/site.css?v=project-media-4" rel="stylesheet"/><script defer="" src="/site.js?v=project-media-4"></script></head><body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <div class="header-inner"><a class="brand" href="/">Aidan Carrier</a><button aria-controls="navigation" aria-expanded="false" class="menu-toggle">Menu</button>
 <nav aria-label="Main navigation" id="navigation"><a href="/about/">About</a><a aria-current="page" href="/projects/">Projects</a><a href="/experience/">Experience</a><a href="/contact-us/">Contact</a><a class="github-link" href="https://github.com/ArcKnight01" rel="noopener noreferrer" target="_blank">GitHub</a></nav></div></header>
 <main id="main">
-<article class="case-study container"><a class="back-link" href="/projects/">All Projects</a>
+<article class="case-study container consistent-project"><a class="back-link" href="/projects/">All Projects</a>
 <section class="chapter opening paired">
 <div class="story">
 <p class="eyebrow">EECE 5550 · Mobile Robotics</p>
 <h1>NMPC-WBC Legged Controller</h1>
 <p>A waypoint tells the Go2 where to go. We had to decide which feet could support it, where to step next and how much torque to send to each joint. We tested our controller on a sixteen-waypoint loop over rough terrain in Gazebo.</p><a class="button" href="/assets/go2-control-report.pdf">Read final report</a><a class="button" href="#demos">Watch demos</a><a class="button" href="https://github.com/ArcKnight01/NMPC-WBC-legged-controller">Controller on GitHub</a></div>
-<figure class="shot"><a href="/assets/go2-gazebo-controller.webp"><img alt="Unitree Go2 · Gazebo simulation" fetchpriority="high" height="710" src="/assets/go2-gazebo-controller.webp" width="758"/><span aria-hidden="true">Unitree Go2 · Gazebo simulation</span></a></figure>
+<figure class="shot"><a href="/assets/go2-gazebo-controller.webp"><img alt="Unitree Go2 · Gazebo stepping demonstration" fetchpriority="high" height="710" src="/assets/go2-gazebo-controller.webp" width="758"/><span aria-hidden="true">Unitree Go2 · Gazebo stepping demonstration</span></a></figure>
 </section>
 <section class="chapter wide">
 <div class="story"><dl class="metrics">
@@ -36,9 +36,9 @@
 <section class="chapter paired">
 <div class="story">
 <h2>Two control loops</h2>
-<p>At a nominal 100 Hz, our nonlinear model predictive controller used OCS2 to plan body motion and contact forces over the next 0.75 seconds. It applied the beginning of the plan, then solved again with a fresh estimate.</p>
+<p>Our nonlinear model predictive controller used OCS2 to plan body motion and contact forces over a 0.75-second horizon. The 100 Hz setting is the nominal update target, not the measured solve rate; the controller uses the current available policy between solves.</p>
 <p>At 200 Hz, the whole-body controller used Pinocchio dynamics and qpOASES to turn that plan into joint torques while respecting friction, contact and actuator limits.</p></div>
-<figure class="shot"><a href="/assets/go2-waypoints.webp"><img alt="Sixteen-waypoint loop · simulated and estimated trajectories" height="1686" loading="lazy" src="/assets/go2-waypoints.webp" width="1442"/><span aria-hidden="true">Sixteen-waypoint loop · simulated and estimated trajectories</span></a></figure>
+<figure class="shot"><a href="/assets/go2-waypoints.webp"><img alt="Sixteen-waypoint loop · simulated and estimated trajectories" height="1610" loading="lazy" src="/assets/go2-waypoints.webp" width="1442"/><span aria-hidden="true">Sixteen-waypoint loop · simulated and estimated trajectories</span></a></figure>
 </section>
 <section class="chapter paired">
 <div class="story">
@@ -87,7 +87,7 @@
 <section class="chapter wide original-grid"><div class="story"><h2>Control diagrams</h2><div class="plates">
 <figure class="shot"><a href="/assets/go2-estimator.webp"><img alt="Contact-aided state estimator" height="1276" loading="lazy" src="/assets/go2-estimator.webp" width="2400"/><span aria-hidden="true">Contact-aided state estimator</span></a></figure>
 <figure class="shot"><a href="/assets/go2-wbc.webp"><img alt="Whole-body controller and joint commands" height="1411" loading="lazy" src="/assets/go2-wbc.webp" width="2400"/><span aria-hidden="true">Whole-body controller and joint commands</span></a></figure></div></div>
-</section><nav aria-label="Project navigation" class="turn"><a class="button" href="/projects/">All Projects</a><a class="button" href="/silicon-synapse-lab/">Next · Silicon Synapse Lab</a></nav>
+</section><nav aria-label="Project navigation" class="turn"><a class="button" href="/projects/">All Projects</a><a class="button" href="/mass-adjustable-rc-race-car/">Next · Mass-Adjustable RC Race Car</a></nav>
 </article>
 </main>
 <footer class="site-footer">

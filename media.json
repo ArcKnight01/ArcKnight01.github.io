@@ -478,5 +478,65 @@
       }
     ],
     "links": []
+  },
+  "mass-adjustable-rc-race-car": {
+    "images": [
+      {
+        "src": "assets/rc-caps-hero.webp",
+        "alt": "Completed prototype at Capstone Day, with adjustable weight basket and calibration weights",
+        "caption": "Completed prototype at Capstone Day, with adjustable weight basket and calibration weights"
+      },
+      {
+        "src": "assets/rc-caps-rail.webp",
+        "alt": "Top view of the sliding mass-distribution rail and chassis",
+        "caption": "Top view of the sliding mass-distribution rail and chassis"
+      },
+      {
+        "src": "assets/rc-caps-spacer.webp",
+        "alt": "Wheel-spacer and hub detail",
+        "caption": "Wheel-spacer and hub detail"
+      },
+      {
+        "src": "assets/rc-caps-chassis.webp",
+        "alt": "Underside of the prototype and original Traxxas chassis",
+        "caption": "Underside of the prototype and original Traxxas chassis"
+      },
+      {
+        "src": "assets/rc-caps-side.webp",
+        "alt": "Side view of the integrated car at Capstone Day",
+        "caption": "Side view of the integrated car at Capstone Day"
+      },
+      {
+        "src": "assets/rc-caps-cad.webp",
+        "alt": "CAD rendering of the final sliding rail and component enclosures",
+        "caption": "CAD rendering of the final sliding rail and component enclosures"
+      },
+      {
+        "src": "assets/rc-caps-electronics.webp",
+        "alt": "Electronics test bed before vehicle integration",
+        "caption": "Electronics test bed before vehicle integration"
+      },
+      {
+        "src": "assets/rc-caps-plot.webp",
+        "alt": "Recorded final-test-drive telemetry and estimated trajectory",
+        "caption": "Recorded final-test-drive telemetry and estimated trajectory"
+      },
+      {
+        "src": "assets/rc-caps-circuit.webp",
+        "alt": "Circuit diagram from the public software repository",
+        "caption": "Circuit diagram from the public software repository"
+      },
+      {
+        "src": "assets/rc-caps-video-poster.webp",
+        "alt": "Frame of the car during an outdoor driving test",
+        "caption": "Frame of the car during an outdoor driving test"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project",
+        "label": "Software on GitHub"
+      }
+    ]
   }
 }
