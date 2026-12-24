@@ -28,3 +28,7 @@ Project images combine recovered aidanrc.com media with matched Maker Portfolio 
 - The RC final internal design review (25 pages) and technical document (61 pages) are image-optimized, text-preserving PDF copies of the public capstone repository at commit `bdfa19e57a48e7320bce7308dc545761116506e0`. The project page links to the original full-resolution documents as well.
 - The existing February 2025 résumé and NEST grant proposal are exact copies from their previous public `aidanrc.com` URLs; local hosting avoids a dependency on the previous website.
 - Restricted repositories are explicitly labelled; the unavailable Sinkers presentation is not linked. The replacement backup is not publicly shared.
+
+### News
+
+`news.json` records the dated, source-backed milestones used in the homepage's latest-news section and the full About-page timeline. Keep both static HTML sections in sync when updating the published snapshot.
