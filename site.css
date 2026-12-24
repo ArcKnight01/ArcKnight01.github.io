@@ -101,10 +101,10 @@ html:has(.viewer[open]) { overflow:hidden }
  .plates { grid-template-columns:1fr }
 }
 @media(prefers-reduced-motion:no-preference) {
- .js .arrive.visible { animation:enter .8s cubic-bezier(.19,1,.22,1) both; animation-delay:var(--delay,0ms) }
+ .js .arrive.visible { animation:enter .35s ease-out both; animation-delay:var(--delay,0ms) }
  .viewer[open] { animation:enter .3s ease-out }
  .button:hover { animation:signal .24s ease-out }
- @keyframes enter { from {opacity:0; transform:translateY(22px); clip-path:inset(0 0 12%)} to {opacity:1; transform:none; clip-path:inset(-6px)} }
+ @keyframes enter { from {opacity:.72; transform:translateY(8px)} to {opacity:1; transform:none} }
  @keyframes signal { 35% { text-shadow:-2px 0 #55defd,2px 0 #f14 } 75% { text-shadow:1px 0 #55defd,-1px 0 #f14 } }
 }
 @media(prefers-reduced-motion:reduce) {
@@ -344,3 +344,46 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
 .experience-skills li{border:1px solid #ffffff24;background:#ffffff04;padding:7px 12px;color:#c5c5ce;font-size:14px;line-height:1.5}
 .experience-case-bottom{border-top:1px solid #ffffff16;padding-top:30px;margin-top:5px}
 @media(max-width:720px){.experience-case{padding-block:34px 52px}.experience-case-header{padding:22px 0 28px}.experience-case-role{font-size:18px}.experience-case-meta{gap:6px 14px}.experience-case-meta span+span{border:0;padding:0}.experience-case-intro{font-size:16px;margin-top:18px!important}.experience-chapter{padding:24px 0}.experience-chapter h2{font-size:22px}.experience-open{min-height:44px}.experience-actions{gap:12px 16px}}
+
+
+/* Shared skill tags and filters: compact, legible, and keyboard-accessible. */
+.skill-tags { list-style:none; display:flex; flex-wrap:wrap; gap:7px; padding:0; margin:0 0 18px; max-width:100%; }
+.skill-tags li { display:flex; min-width:0; max-width:100%; }
+.skill-tags a, .story .skill-tags a:not(.button) {
+  display:inline-flex; align-items:center; padding:5px 10px; min-height:28px;
+  background:#161619; border:1px solid #414147; color:#d7d7dd; text-decoration:none;
+  font:500 12px/1.4 var(--body); overflow-wrap:anywhere; transition:border-color .2s,background .2s,color .2s;
+}
+.skill-tags a:is(:hover,:focus-visible,.selected), .story .skill-tags a:is(:hover,:focus-visible,.selected):not(.button) {
+  color:#fff; background:#41171c; border-color:#ec6972;
+}
+.detail-skill-tags { margin:19px 0 24px; }
+.experience-detail .skill-tags { margin:13px 0 0; }
+.experience-chapter .skill-tags { margin-bottom:0; }
+#project-list .project-copy .skill-tags { margin-bottom:22px; }
+.skill-filter {
+  border:1px solid #34343a; padding:16px 20px; margin:0 0 20px; background:#101013;
+}
+.skill-filter-controls { display:flex; align-items:center; flex-wrap:wrap; gap:12px 16px; }
+.skill-filter-controls label { font-size:14px; font-weight:600; color:#e1e1e5; }
+.skill-filter-controls select {
+  min-width:0; width:min(270px,100%); min-height:44px; padding:8px 11px;
+  background:#1c1c20; color:var(--text); border:1px solid #55555c; border-radius:0; font:500 14px/1.5 var(--body);
+}
+.skill-filter-controls select:focus-visible, .skill-clear:focus-visible { outline:2px solid #ff6b72; outline-offset:3px; }
+.skill-clear { min-height:44px; padding:8px 12px; color:#e5e5e9; border:1px solid #55555c; background:transparent; font-size:13px; }
+.skill-clear:hover { color:white; border-color:#ec6972; }
+.skill-filter-status { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:7px 20px; margin-top:12px!important; font-size:13px; color:var(--muted); }
+.skill-filter-status a { color:#fc858b; text-decoration:underline; text-underline-offset:3px; }
+.skill-empty { margin:32px 0 55px; color:var(--muted); }
+.js .reveal:focus-within { opacity:1; transform:none; }
+@media(max-width:720px) {
+  .skill-filter { padding:14px 14px; }
+  .skill-filter-controls { gap:8px 10px; }
+  .skill-filter-controls label { width:100%; }
+  .skill-filter-controls select { flex:1 1 150px; width:100%; }
+  .skill-filter-status { align-items:flex-start; }
+  .skill-tags a, .story .skill-tags a:not(.button) { min-height:34px; padding:6px 10px; }
+  .detail-skill-tags { margin:6px 0 8px; }
+  .filter-bar button { min-height:44px; }
+}

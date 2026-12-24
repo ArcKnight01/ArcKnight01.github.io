@@ -19,19 +19,110 @@ const observer = new IntersectionObserver(entries => entries.forEach(entry => {
   }
 }), { threshold: .07 });
 document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+document.addEventListener('focusin', event => {
+  event.target.closest('.reveal')?.classList.add('visible');
+  event.target.closest('.arrive')?.classList.add('visible');
+});
 document.getElementById('year').textContent = new Date().getFullYear();
-document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {
-  document.querySelectorAll('[data-filter]').forEach(other => {
-    other.classList.toggle('active', other === button);
-    other.setAttribute('aria-pressed', String(other === button));
+// Shared skill filter: skills are static, accessible links on each card.
+const skillFilter = document.querySelector('[data-skill-filter]');
+if (skillFilter) {
+  const kind = skillFilter.dataset.skillFilter;
+  const selector = kind === 'projects' ? '#project-list .project-row' : '.experience-row';
+  const rows = [...document.querySelectorAll(selector)];
+  const select = skillFilter.querySelector('select');
+  const clear = skillFilter.querySelector('.skill-clear');
+  const count = skillFilter.querySelector('#skill-count');
+  const cross = skillFilter.querySelector('[data-skill-cross]');
+  const empty = document.querySelector('.skill-empty');
+  const categories = [...document.querySelectorAll('[data-filter]')];
+  const groups = [...document.querySelectorAll('.experience-group')];
+  const skillsByRow = new Map(rows.map(row => [row, [...row.querySelectorAll('[data-skill]')].map(tag => tag.dataset.skill)]));
+  const skills = [...new Set([...skillsByRow.values()].flat())].sort((a, b) => a.localeCompare(b));
+  for (const skill of skills) select.add(new Option(skill, skill));
+  let category = 'All';
+
+  function render() {
+    let visible = 0;
+    for (const row of rows) {
+      const matchesCategory = category === 'All' || row.dataset.category === category;
+      const matchesSkill = !select.value || skillsByRow.get(row).includes(select.value);
+      row.hidden = !(matchesCategory && matchesSkill);
+      if (!row.hidden) { visible++; row.classList.add('visible'); }
+      for (const tag of row.querySelectorAll('[data-skill]')) {
+        const selected = tag.dataset.skill === select.value;
+        tag.classList.toggle('selected', selected);
+        if (selected) tag.setAttribute('aria-current', 'true');
+        else tag.removeAttribute('aria-current');
+      }
+    }
+    for (const button of categories) {
+      const selected = button.dataset.filter === category;
+      button.classList.toggle('active', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    }
+    for (const group of groups) group.hidden = !group.querySelector('.experience-row:not([hidden])');
+    const noun = kind === 'projects' ? 'projects' : 'experience entries';
+    count.textContent = visible + ' of ' + rows.length + ' ' + noun + ' shown';
+    empty.hidden = visible !== 0;
+    clear.hidden = !select.value && category === 'All';
+    const other = kind === 'projects' ? 'experience' : 'projects';
+    const target = new URL('/' + other + '/', location.origin);
+    if (select.value) target.searchParams.set('skill', select.value);
+    cross.href = target.pathname + target.search;
+    cross.textContent = select.value ? 'Browse ' + other + ' with this skill' : 'Browse ' + other;
+  }
+
+  function readUrl() {
+    const params = new URLSearchParams(location.search);
+    const skill = params.get('skill') || '';
+    // Allow a cross-list link to show zero matches for a skill absent from this list.
+    for (const option of [...select.options]) if (option.dataset.external) option.remove();
+    if (skill && !skills.includes(skill)) {
+      const option = new Option(skill, skill);
+      option.dataset.external = 'true';
+      select.add(option);
+    }
+    select.value = skill;
+    category = categories.some(button => button.dataset.filter === params.get('category')) ? params.get('category') : 'All';
+    render();
+  }
+
+  function applyFilters() {
+    const url = new URL(location.href);
+    if (select.value) url.searchParams.set('skill', select.value);
+    else url.searchParams.delete('skill');
+    if (category === 'All') url.searchParams.delete('category');
+    else url.searchParams.set('category', category);
+    if (url.href !== location.href) history.pushState(null, '', url);
+    render();
+  }
+
+  for (const button of categories) button.addEventListener('click', () => {
+    category = button.dataset.filter;
+    applyFilters();
   });
-  let count = 0;
-  document.querySelectorAll('#project-list .project-row').forEach(row => {
-    row.hidden = button.dataset.filter !== 'All' && row.dataset.category !== button.dataset.filter;
-    if (!row.hidden) { count++; row.classList.add('visible'); }
+  select.addEventListener('change', applyFilters);
+  clear.addEventListener('click', () => {
+    select.value = '';
+    category = 'All';
+    applyFilters();
+    select.focus();
   });
-  document.getElementById('project-count').textContent = `${count} projects shown`;
-}));
+  for (const row of rows) for (const tag of row.querySelectorAll('[data-skill]')) {
+    tag.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      select.value = tag.dataset.skill;
+      applyFilters();
+      select.focus({preventScroll: true});
+      skillFilter.scrollIntoView({block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+    });
+  }
+  window.addEventListener('popstate', readUrl);
+  readUrl();
+  skillFilter.hidden = false;
+}
 document.querySelectorAll('[data-video]').forEach(button => button.addEventListener('click', () => {
   const iframe = document.createElement('iframe');
   iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(button.dataset.video)}?autoplay=1`;

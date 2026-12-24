@@ -36,3 +36,7 @@ Project images combine recovered aidanrc.com media with matched Maker Portfolio 
 ### Experience details
 
 The work-experience cards link to static pages under `experience/<role>/`. Public descriptions are based on the owner-approved résumé information; restricted work is summarized without implementation details. The two AutonomUS internships are separate pages, and the project pages for Silicon Synapse and BWSI remain linked.
+
+### Skills and filtering
+
+Projects and Experience share the same skill vocabulary and clickable static tags. The listing filters use exact skill labels and, for Projects, can be combined with the existing category buttons. The selection is encoded in the URL for sharing and browser back/forward navigation. Add or update the matching tags in the listing and detail pages together; project skills are also recorded in `projects.json`. The filter derives its options from the rendered cards, not a second manually maintained option list.
