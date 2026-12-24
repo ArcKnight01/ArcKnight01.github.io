@@ -48,5 +48,41 @@
   "nest_media": {
     "folder": "https://drive.google.com/drive/folders/1LluoMGDzP7FXN_Ncmlj65a5V1TwwR8jN",
     "selection": "nest-media-selection.json"
+  },
+  "experiencePages": {
+    "silicon-synapse-lab": {
+      "path": "/experience/silicon-synapse-lab/",
+      "source": "Owner-approved Resume Information (public-safe summary)",
+      "relatedProjects": [
+        "/silicon-synapse-lab/"
+      ]
+    },
+    "s1-industries": {
+      "path": "/experience/s1-industries/",
+      "source": "Owner-approved Resume Information (public-safe summary)",
+      "relatedProjects": []
+    },
+    "spacex": {
+      "path": "/experience/spacex/",
+      "source": "Owner-approved Resume Information (public-safe summary)",
+      "relatedProjects": []
+    },
+    "autonomus-software": {
+      "path": "/experience/autonomus-software/",
+      "source": "Owner-approved Resume Information (public-safe summary)",
+      "relatedProjects": []
+    },
+    "autonomus-mechanical": {
+      "path": "/experience/autonomus-mechanical/",
+      "source": "Owner-approved Resume Information (public-safe summary)",
+      "relatedProjects": []
+    },
+    "mit-bwsi": {
+      "path": "/experience/mit-bwsi/",
+      "source": "Owner-approved Resume Information (public-safe summary)",
+      "relatedProjects": [
+        "/mit-bwsi-tainternship-build-a-cubesat/"
+      ]
+    }
   }
 }
