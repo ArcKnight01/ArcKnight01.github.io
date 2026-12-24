@@ -2,9 +2,7 @@
   {
     "date": "2026-12",
     "display": "December 2026",
-    "category": "Robotics research",
-    "title": "Terrain-aware locomotion and navigation on Unitree Go2",
-    "summary": "Completed two ROS 2 and Gazebo course projects on rough-terrain locomotion and perception-driven navigation. The final reports, simulation videos and results are available.",
+    "text": "Completed two Unitree Go2 projects in ROS 2 and Gazebo: terrain-aware locomotion and navigation. Final reports, results and videos are available.",
     "links": [
       {
         "label": "NMPC–WBC controller",
@@ -17,45 +15,98 @@
     ]
   },
   {
-    "date": "2026-09",
-    "display": "Fall 2026",
-    "category": "Education",
-    "title": "Started an M.S. in Robotics",
-    "summary": "Continuing my studies at Northeastern University, with a focus on legged robots, perception, estimation and control.",
+    "date": "2026-10",
+    "display": "October 2026",
+    "text": "Became the lead of NEST, a Northeastern SEDS project developing miniature snake robots for locomotion and cooperative exploration.",
     "links": [
       {
-        "label": "About my background",
-        "href": "/about/"
+        "label": "NEST",
+        "href": "/nest/"
       }
     ]
   },
   {
+    "date": "2026-09",
+    "display": "September 2026",
+    "text": "Started my M.S. in Robotics (EECE) at Northeastern University, focusing on legged locomotion, perception and control."
+  },
+  {
     "date": "2026-04",
     "display": "April 2026",
-    "category": "Mechanical engineering",
-    "title": "Presented our mass-adjustable RC race car",
-    "summary": "Completed my mechanical engineering capstone: an instrumented RC car with adjustable mass distribution and track width for vehicle dynamics experiments.",
+    "text": "Graduated cum laude from Northeastern University with a B.S. in Mechanical Engineering and a minor in Robotics. Presented our mass-adjustable RC race car capstone.",
     "links": [
       {
-        "label": "Project and design reports",
+        "label": "Capstone project",
         "href": "/mass-adjustable-rc-race-car/"
       }
     ]
   },
   {
+    "date": "2025-08",
+    "display": "August 2025",
+    "text": "Started my engineering internship at S1 Industries, working on machine vision, stereo reconstruction and GPU programming."
+  },
+  {
+    "date": "2024-08",
+    "display": "August 2024",
+    "text": "Joined SpaceX as a Falcon Recovery Ops-Dev intern in Cape Canaveral, working on robotics perception, camera integration and ROS development."
+  },
+  {
+    "date": "2024-05",
+    "display": "May 2024",
+    "text": "Returned to AutonomUS Medical Technologies as a software engineering intern, developing a dashboard for ultrasound annotation workflows."
+  },
+  {
+    "date": "2024",
+    "display": "2024",
+    "text": "Co-founded NEST and became its mechanical lead, working on bio-inspired robotic platforms.",
+    "links": [
+      {
+        "label": "NEST",
+        "href": "/nest/"
+      }
+    ]
+  },
+  {
+    "date": "2023-07",
+    "display": "July 2023",
+    "text": "Joined Northeastern’s Silicon Synapse Lab as an undergraduate research assistant, exploring multimodal legged locomotion, control and simulation.",
+    "links": [
+      {
+        "label": "Research project",
+        "href": "/silicon-synapse-lab/"
+      }
+    ]
+  },
+  {
+    "date": "2023-06",
+    "display": "June 2023",
+    "text": "Started my mechanical engineering internship at AutonomUS Medical Technologies, developing and testing surgical-robot prototypes."
+  },
+  {
     "date": "2023",
     "display": "2023",
-    "category": "Team achievement",
-    "title": "Won UniBots UK at Cambridge",
-    "summary": "Our Northeastern University London Robotics Club team placed first at the UniBots UK competition hosted by the University of Cambridge.",
+    "text": "Our Northeastern University London Robotics Club team won UniBots UK at the University of Cambridge.",
     "links": [
       {
         "label": "NU-Tron project",
         "href": "/unibots-uk-2023/"
-      },
+      }
+    ]
+  },
+  {
+    "date": "2022-09",
+    "display": "September 2022",
+    "text": "Started my undergraduate studies at Northeastern University through the NUBound program in London."
+  },
+  {
+    "date": "2022-06",
+    "display": "June 2022",
+    "text": "Joined MIT BeaverWorks Summer Institute as a teaching assistant and intern for Build-A-CubeSat.",
+    "links": [
       {
-        "label": "Northeastern feature",
-        "href": "https://coe.northeastern.edu/news/how-do-you-start-a-robotics-club-from-scratch-northeastern-university-london-students-found-the-winning-formula/"
+        "label": "Build-A-CubeSat",
+        "href": "/mit-bwsi-tainternship-build-a-cubesat/"
       }
     ]
   }
