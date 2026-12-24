@@ -299,8 +299,8 @@
       },
       {
         "src": "assets/nest-sketch.webp",
-        "alt": "Early sketches for the robot\u2019s modular enclosures and joints.",
-        "caption": "Early sketches for the robot\u2019s modular enclosures and joints.",
+        "alt": "Early sketches for the robot’s modular enclosures and joints.",
+        "caption": "Early sketches for the robot’s modular enclosures and joints.",
         "source": "https://drive.google.com/file/d/1tHMnRR7vhAYuQjJjXFuEaSynR47FlCOs/view?usp=drivesdk"
       },
       {
@@ -462,15 +462,20 @@
         "caption": "RViz map, camera, and depth views."
       },
       {
-        "src": "assets/go2-rviz-terrain.webp",
-        "alt": "Go2 on an RViz terrain map",
-        "caption": "Terrain visualisation in RViz."
+        "src": "assets/go2-gazebo-rough-terrain.webp",
+        "alt": "Go2 on the rough-terrain course in Gazebo",
+        "caption": "Gazebo terrain-course simulation (not RViz)."
       }
     ],
     "links": []
   },
   "nmpc-wbc-controller": {
     "images": [
+      {
+        "src": "assets/go2-gazebo-rough-terrain.webp",
+        "alt": "Unitree Go2 on the rough-terrain course in Gazebo",
+        "caption": "Gazebo simulation of the rough-terrain course."
+      },
       {
         "src": "assets/go2-gazebo-controller.webp",
         "alt": "Go2 controller simulation in Gazebo",
