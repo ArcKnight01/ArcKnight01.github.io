@@ -50,4 +50,4 @@ The source snapshot in `original-site-content.json` contains the original publis
 - Current editable source: https://drive.google.com/drive/folders/1vLVT0kc3M7XAY_2uknKsQGdQEvKPjvtn
 - Original immutable archive: https://drive.google.com/drive/folders/1GABbfBhz_T6fZcrpAsKHCJV1HWodMzGI
 
-- Silicon Synapse project split: `/silicon-synapse-lab/` retains Husky Carbon content and demonstration files; `/unitree-g1-motion-retargeting/` contains the ongoing G1 project. The former `#g1-behavior-cloning` anchor links to the new page. The G1 status SVG is a typographic project-status graphic, not a research screenshot. G1-specific skills are separate from Husky's, and Python IK is correctly identified.
+- Silicon Synapse project split: `/silicon-synapse-lab/` retains Husky Carbon content and demonstration files; `/unitree-g1-motion-retargeting/` contains the ongoing G1 project. The former `#g1-behavior-cloning` anchor links to the new page. The G1 project is text-only until the owner provides appropriate project media. G1-specific skills are separate from Husky's, and Python IK is correctly identified.
