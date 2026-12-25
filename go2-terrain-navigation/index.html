@@ -21,9 +21,9 @@
 </section>
 <section class="chapter paired">
 <div class="story">
-<h2>From a point cloud to a route</h2>
-<p>Corinne Belanger, William Chu, Jacob Sullivan and I built the navigation stack in ROS 2 Jazzy at Northeastern. My work connected the system diagrams and equations to the interfaces between the mapper, planner and follower.</p>
-<p>We used FAST-LIO to estimate the robot’s pose. The mapper combined that pose with simulated D435 depth and L1 lidar measurements to update a rolling grid of height, uncertainty and traversability.</p></div>
+<h2>Probabilistic elevation mapping and system architecture</h2>
+<p>Corinne Belanger, William Chu, Jacob Sullivan and I developed the navigation stack in ROS 2 Jazzy at Northeastern. My work encompassed software architecture, mathematical formulation, development and integration of the elevation mapper, traversability costmap, A* path planner and trajectory follower, alongside the companion locomotion controller.</p>
+<p>Using the estimated robot pose and point clouds from the simulated Intel RealSense D435 and Unitree L1 LiDAR, our custom mapper transformed observations into a gravity-aligned rolling elevation grid. A per-cell Kalman filtering approach fused height measurements and their uncertainties, while derived terrain geometry and traversability layers informed navigation. FAST-LIO provided LiDAR-inertial odometry to support state estimation and mapping.</p></div>
 <figure class="shot"><a href="/assets/go2-navigation-stack.webp"><img alt="EECE 5554 · navigation data flow" height="534" loading="lazy" src="/assets/go2-navigation-stack.webp" width="924"/><span aria-hidden="true">EECE 5554 · navigation data flow</span></a></figure>
 </section>
 <section class="chapter paired">
