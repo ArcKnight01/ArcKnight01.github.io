@@ -2,7 +2,7 @@
   {
     "date": "2026-12",
     "display": "December 2026",
-    "text": "Completed two Unitree Go2 projects in ROS 2 and Gazebo: terrain-aware locomotion and navigation. Final reports, results and videos are available.",
+    "text": "Completed my first semester of the M.S. in Robotics, including two interconnected Unitree Go2 projects in ROS 2 and Gazebo: terrain-aware locomotion and navigation. Final reports, results and videos are available.",
     "links": [
       {
         "label": "NMPC–WBC controller",
@@ -31,6 +31,17 @@
     "text": "Started my M.S. in Robotics (EECE) at Northeastern University, focusing on legged locomotion, perception and control."
   },
   {
+    "date": "2026-05",
+    "display": "May 2026",
+    "text": "Concluded my undergraduate research at the Silicon Synapse Lab after nearly three years of work on multimodal legged robotics, perception and control.",
+    "links": [
+      {
+        "label": "Silicon Synapse Lab experience",
+        "href": "/experience/silicon-synapse-lab/"
+      }
+    ]
+  },
+  {
     "date": "2026-04",
     "display": "April 2026",
     "text": "Graduated cum laude from Northeastern University with a B.S. in Mechanical Engineering. Presented our mass-adjustable RC race car capstone.",
@@ -38,6 +49,17 @@
       {
         "label": "Capstone project",
         "href": "/mass-adjustable-rc-race-car/"
+      }
+    ]
+  },
+  {
+    "date": "2025-12",
+    "display": "December 2025",
+    "text": "Completed my engineering internship at S1 Industries, working on machine vision and spatial perception for the Apple Vision Pro.",
+    "links": [
+      {
+        "label": "S1 Industries experience",
+        "href": "/experience/s1-industries/"
       }
     ]
   },
@@ -84,13 +106,17 @@
     "text": "Started my mechanical engineering internship at AutonomUS Medical Technologies, developing and testing surgical-robot prototypes."
   },
   {
-    "date": "2023",
-    "display": "2023",
-    "text": "Our Northeastern University London Robotics Club team won UniBots UK at the University of Cambridge.",
+    "date": "2023-03",
+    "display": "March 2023",
+    "text": "Our Northeastern University London Robotics Club team won first place at UniBots UK at the University of Cambridge on March 25.",
     "links": [
       {
         "label": "NU-Tron project",
         "href": "/unibots-uk-2023/"
+      },
+      {
+        "label": "Northeastern article",
+        "href": "https://coe.northeastern.edu/news/how-do-you-start-a-robotics-club-from-scratch-northeastern-university-london-students-found-the-winning-formula/"
       }
     ]
   },
