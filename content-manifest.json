@@ -1,6 +1,6 @@
 {
   "contentAuthority": "Google Drive",
-  "publishingMode": "manual snapshot; refresh from Drive before publishing",
+  "publishingMode": "manual snapshot; black current copy is published, red original comparison is reference only",
   "editorialDocument": "https://docs.google.com/document/d/1R1VWFlhlfBuxeaFUQt1ecoOJzgFhYnLbXd-fOjZOgQ4/edit",
   "websiteFolder": "https://drive.google.com/drive/folders/1-Qe85g-5R8Hw7f57jlKhct5KyjDfAwDz",
   "projects": {
@@ -90,5 +90,7 @@
     "source": "https://www.aidanrc.com",
     "path": "original-site-content.json",
     "coverage": "Original published page text, project descriptions, and linked control labels and destinations for all 19 original routes."
-  }
+  },
+  "currentSourceOfTruth": "https://drive.google.com/drive/folders/1vLVT0kc3M7XAY_2uknKsQGdQEvKPjvtn",
+  "originalArchive": "https://drive.google.com/drive/folders/1GABbfBhz_T6fZcrpAsKHCJV1HWodMzGI"
 }
