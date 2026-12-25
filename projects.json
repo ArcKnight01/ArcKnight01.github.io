@@ -16,16 +16,16 @@
         "text": "The traversability costmap evaluated terrain geometry and the Go2's four-foot footprint at different headings, rejecting candidate configurations that would place a foot on unsafe terrain. Our traversability-aware A* planner balanced geometric path length against terrain cost through a configurable traversability weight, allowing the robot to favor more traversable detours over shorter but rougher routes.\n\nA trajectory follower converted the planned path into velocity commands for the locomotion controller, combining feedback on position and heading errors with feedforward terms to anticipate the reference trajectory and its turns."
       },
       {
-        "heading": "Why the maps led to different paths",
-        "text": "We compared our C++/CUDA mapper with the CuPy baseline. The height errors were close, with RMS errors of 11.7 cm and 12.7 cm respectively. The bigger difference appeared when we asked where the robot could walk. Radial streaks in CuPy’s map left scattered low scores. The footprint test combined those cells into larger blocked regions."
+        "heading": "Elevation mapping and traversability comparison",
+        "text": "Our custom C++/CUDA mapper achieved an RMS elevation error of 11.7 cm compared with 12.7 cm for the CuPy baseline. Despite the relatively similar elevation errors, CuPy exhibited radial mapping artifacts that produced scattered low traversability scores. The footprint-based costmap propagated these into larger blocked regions, affecting navigation."
       },
       {
-        "heading": "Six goals on rough ground",
-        "text": "We ran each mapper three times with the same locomotion controller. Our mapper reached 5.7 goals on average and finished twice. CuPy averaged 2.7 goals and never completed the course. Mean cross-track error fell from 0.66 m to 0.49 m.\n\nThe estimated paths looked closer to the route than the simulator’s recorded positions. On rough ground, localization drift could make a missed goal look like a successful approach."
+        "heading": "Six-goal rough-terrain course",
+        "text": "Each mapper was evaluated over three runs using the same locomotion controller. The custom mapper reached 5.7 of six goals on average and completed two runs, while CuPy averaged 2.7 goals and did not complete the course. Mean cross-track error decreased from 0.66 m to 0.49 m. Simulator ground truth allowed us to distinguish actual tracking error from errors in the estimated trajectory, highlighting the effects of localization drift."
       },
       {
-        "heading": "Taking the long way around",
-        "text": "In an eleven-goal maze we varied the cost of crossing difficult terrain. Weights of 1, 10 and 20 produced averages of 5.7, 7.3 and 7.7 goals. The higher weights helped here, but the stairs and the second barrier still ended runs.\n\nThe forward-facing sensors also left blind spots. A gap in the observed map could cut off a physically walkable path."
+        "heading": "Traversability-weight sensitivity",
+        "text": "On the eleven-goal maze, traversability weights of 1, 10 and 20 resulted in means of 5.7, 7.3 and 7.7 goals reached respectively. Higher weights improved navigation on this course, although stairs and the second barrier continued to limit completion. Sensor blind spots and unobserved cells could also prevent the planner from finding physically traversable routes."
       },
       {
         "heading": "Simulation videos",
