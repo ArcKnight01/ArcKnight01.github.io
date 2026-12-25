@@ -395,6 +395,8 @@
       "Robot design and vision",
       "Images from the Competition (Credit: Cambridge University)",
       "Additional build photographs",
+      "Testing NU-Tron — 25 March 2023",
+      "Two recordings of NU-Tron testing, including an obstacle-detection demonstration.",
       "Related project: Cornerstone Surveillance Robot",
       "I later adapted software from the NU-London Robotics Club robot for my Cornerstone Surveillance Robot."
     ],
@@ -411,6 +413,14 @@
       {
         "title": "Cornerstone Surveillance Robot",
         "url": "/cornerstone-surveillance-robot/"
+      },
+      {
+        "title": "NU-Tron testing — Obstacle detection",
+        "url": "https://youtu.be/TRsQoE6oycI"
+      },
+      {
+        "title": "NU-Tron testing",
+        "url": "https://youtu.be/dzBps6GsdH8"
       }
     ],
     "skills": [

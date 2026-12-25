@@ -173,10 +173,22 @@
       {
         "src": "assets/maker-nutron-front.webp",
         "alt": "NU-Tron competition robot"
+      },
+      {
+        "src": "assets/nutron-testing-2023.jpg",
+        "alt": "NU-Tron beside a marked test area"
       }
     ],
     "links": [
-      "https://github.com/ArcKnight01/NURobotics-London-Robot"
+      "https://github.com/ArcKnight01/NURobotics-London-Robot",
+      {
+        "title": "NU-Tron testing — Obstacle detection",
+        "url": "https://youtu.be/TRsQoE6oycI"
+      },
+      {
+        "title": "NU-Tron testing",
+        "url": "https://youtu.be/dzBps6GsdH8"
+      }
     ]
   },
   "tilemap-sfml-project": {

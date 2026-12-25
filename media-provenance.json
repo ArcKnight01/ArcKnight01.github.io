@@ -443,5 +443,12 @@
     "asset": "assets/arcturus-lettertemplate.png",
     "match": "Lossless PNG conversion; all 67 × 67 pixels verified identical",
     "type": "browser-compatible project asset"
+  },
+  {
+    "source": "Owner-provided NU-Tron project photograph (25 December 2026 portfolio review)",
+    "source_name": "IMG_0164.jpg",
+    "asset": "assets/nutron-testing-2023.jpg",
+    "match": "JPEG rendering of owner-supplied photograph, 1536 × 1152; no EXIF metadata in published rendition",
+    "type": "owner-provided project photograph"
   }
 ]
