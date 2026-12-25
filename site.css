@@ -428,3 +428,8 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
 .project-description-body {padding:0 14px 14px;overflow-wrap:anywhere;color:#d1d1d6}
 .project-description-body p,#project-list .project-copy .project-description-body p {font-size:15px;line-height:1.7;margin:10px 0 0}
 .project-description-body p+p {margin-top:14px}
+
+/* Curated preview tags: retain complete tag markup for searching. */
+.preview-skill-tags:not(.skills-expanded) > li:nth-child(n+6):not(.skill-more){display:none}
+.skill-more-button{appearance:none;background:transparent;border:1px solid #ffffff24;color:var(--muted,#b6b6be);font:inherit;font-size:12px;min-height:30px;min-width:34px;padding:5px 9px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.skill-more-button:is(:hover,:focus-visible){border-color:#e1252f;color:#e1252f}
