@@ -528,7 +528,7 @@
     "paragraphs": [
       "What is NEST?",
       "I initially co-led NEST with fellow student and undergraduate researcher Brandon Petersen, taking responsibility for mechanical development. In October 2026, I became the lead of the project.",
-      "NEST is a robotics club and research project within Northeastern’s SEDS (Students for Exploration and Development of Space) umbrella organisation, associated with Professor Alireza Ramezani’s Silicon Synapse Lab at the Institute for Experiential Robotics. The lab focuses on multimodal and biomimetic robotics. NEST explores multi-agent collaboration using miniature C.O.B.R.A. (Crater Observing Bio-inspired Rolling Articulator) snake robots. An original project objective was to produce a publication and present at ROSCon in Copenhagen, Denmark; this is a research objective, not a claim of an accepted publication or presentation.",
+      "NEST is a robotics club and research project within Northeastern’s SEDS (Students for the Exploration and Development of Space) umbrella organization, affiliated with Professor Alireza Ramezani’s Silicon Synapse Lab at the Institute for Experiential Robotics. The lab focuses on multimodal and biomimetic robotics. NEST explores multi-agent collaboration using miniature C.O.B.R.A. (Crater Observing Bio-inspired Rolling Articulator) snake robots. One of our original research objectives was to develop work suitable for publication and presentation at ROSCon in Copenhagen, Denmark.",
       "What is a \"mini\" C.O.B.R.A.?",
       "We developed a miniature version of the larger C.O.B.R.A. robot in Silicon Synapse Lab’s research platform collection. A lower-cost, smaller testbed allows us to investigate novel ideas more efficiently before potentially transferring them to the larger robot.",
       "(Image taken from Silicon Synapse Lab website: https://siliconsynapse.sites.northeastern.edu/)",
@@ -833,7 +833,7 @@
       },
       {
         "title": "Surveillance Robot demonstration (stationary)",
-        "url": "https://youtu.be/ik-gc6CL-H0"
+        "url": "https://youtu.be/Qah_iZN8As8"
       },
       {
         "title": "Surveillance Robot demonstration (moving, slow motion)",
