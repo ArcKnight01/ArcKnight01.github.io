@@ -154,7 +154,7 @@
     "subtitle": "MEIE4702 — Capstone II",
     "category": "Robotics",
     "route": null,
-    "summary": "How do center of gravity and track width affect a race car’s handling? For our Northeastern mechanical engineering capstone, Team 15 developed a configurable, instrumented Traxxas RC car as a teaching platform for ME 4690, Fundamentals of High-Performance Road Vehicle Dynamics.",
+    "summary": "For our Northeastern Mechanical Engineering Capstone, Team 15 designed and developed a mass-adjustable, instrumented RC race car to investigate and visualize vehicle load transfer and its effects on handling. The platform used a modified Traxxas chassis with adjustable center of mass and track width, with an adjustable wheelbase explored during the design phase. It was intended as a teaching platform for ME 4690, Fundamentals of High-Performance Road Vehicle Dynamics.",
     "sections": [
       {
         "heading": "Designing a configurable chassis",
@@ -197,7 +197,7 @@
       "3D printing"
     ],
     "preview_description": [
-      "How do center of gravity and track width affect a race car’s handling? For our Northeastern mechanical engineering capstone, Team 15 developed a configurable, instrumented Traxxas RC car as a teaching platform for ME 4690, Fundamentals of High-Performance Road Vehicle Dynamics.",
+      "For our Northeastern Mechanical Engineering Capstone, Team 15 designed and developed a mass-adjustable, instrumented RC race car to investigate and visualize vehicle load transfer and its effects on handling. The platform used a modified Traxxas chassis with adjustable center of mass and track width, with an adjustable wheelbase explored during the design phase. It was intended as a teaching platform for ME 4690, Fundamentals of High-Performance Road Vehicle Dynamics.",
       "Our design explored adjustable center of gravity, track width and wheelbase. The completed prototype used a two-axis sliding rail with interchangeable weight baskets for mass distribution, plus custom wheel spacers for track width. A telescoping wheelbase was investigated but was not part of the demonstrated minimum viable prototype.",
       "My work focused on the onboard data-acquisition and state-estimation software. A Raspberry Pi 4B received acceleration and orientation from a BNO055 IMU; an Arduino Nano measured the steering receiver’s pulse width in parallel with the original servo signal. This retained manual RC control while recording steering input."
     ],
