@@ -434,6 +434,6 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
 .skill-more-button{appearance:none;background:transparent;border:1px solid #ffffff24;color:var(--muted,#b6b6be);font:inherit;font-size:12px;min-height:30px;min-width:34px;padding:5px 9px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
 .skill-more-button:is(:hover,:focus-visible){border-color:#e1252f;color:#e1252f}
 
-/* Text-only research project cards deliberately omit unapproved placeholder imagery. */
-#project-list .project-row.text-only:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
-#project-list .project-row.text-only .project-copy { max-width: 900px; }
+
+/* Preserve the full owner-provided G1 motion-retargeting visualization. */
+.project-visual img[src*="g1-motion-retargeting"] { object-fit: contain; background: #16161a; }

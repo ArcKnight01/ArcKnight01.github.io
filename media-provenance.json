@@ -359,5 +359,12 @@
     "asset": "assets/cover-letter-original-2025.pdf",
     "match": "Original publicly hosted PDF downloaded byte-for-byte, one page",
     "type": "legacy portfolio document"
+  },
+  {
+    "source": "Owner-supplied JPEG (25 December 2026) approved for public project cover/detail",
+    "source_name": "IMG_6178.jpeg",
+    "asset": "assets/g1-motion-retargeting.jpeg",
+    "match": "Exact original uploaded JPEG, no transformation",
+    "type": "Unitree G1 motion-retargeting visualization"
   }
 ]
