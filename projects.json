@@ -64,7 +64,14 @@
       "We used FAST-LIO to estimate the robot’s pose. The mapper combined that pose with simulated D435 depth and L1 lidar measurements to update a rolling grid of height, uncertainty and traversability.",
       "A clear centerline can still leave a foot on a steep slope. We evaluated the four-foot footprint at each heading. A* weighed distance against terrain cost and rejected moves that put a foot on unsafe ground."
     ],
-    "preview_description_source": "current detailed project description (new project)"
+    "preview_description_source": "current detailed project description (new project)",
+    "preview_skills": [
+      "Elevation mapping",
+      "Path planning",
+      "State estimation",
+      "CUDA",
+      "ROS 2"
+    ]
   },
   {
     "id": "nmpc-wbc-controller",
@@ -132,7 +139,14 @@
       "A contact-aided extended Kalman filter combined the IMU, joint kinematics and foot contacts. A planted foot gave the estimator a reference for how the body moved above it.",
       "The gait schedule determined which feet were supporting the body and which were in swing. The foothold planner started with a nominal landing point and evaluated nearby terrain, penalizing edges and large mid-swing changes."
     ],
-    "preview_description_source": "current detailed project description (new project)"
+    "preview_description_source": "current detailed project description (new project)",
+    "preview_skills": [
+      "Model predictive control",
+      "Whole-body control",
+      "State estimation",
+      "Foothold planning",
+      "OCS2"
+    ]
   },
   {
     "id": "mass-adjustable-rc-race-car",
@@ -187,7 +201,14 @@
       "Our design explored adjustable center of gravity, track width and wheelbase. The completed prototype used a two-axis sliding rail with interchangeable weight baskets for mass distribution, plus custom wheel spacers for track width. A telescoping wheelbase was investigated but was not part of the demonstrated minimum viable prototype.",
       "My work focused on the onboard data-acquisition and state-estimation software. A Raspberry Pi 4B received acceleration and orientation from a BNO055 IMU; an Arduino Nano measured the steering receiver’s pulse width in parallel with the original servo signal. This retained manual RC control while recording steering input."
     ],
-    "preview_description_source": "current detailed project description (new project)"
+    "preview_description_source": "current detailed project description (new project)",
+    "preview_skills": [
+      "Vehicle dynamics",
+      "Sensor fusion",
+      "CAD",
+      "Embedded systems",
+      "Experimental testing"
+    ]
   },
   {
     "id": "robotics-mechanics-control",
@@ -232,7 +253,14 @@
       "A 2-DOF five-bar linkage per finger inspired by the ROBOTIQ 2F and Proteus grippers. I modeled and 3D printed the linkage, derived the mobility and analytical forward kinematics, and plotted the reachable workspace in MATLAB. The printed demonstrator validates linkage geometry, not powered underactuation: the proposed gear coupling and torsional springs were not installed.",
       "For the six-joint UR5e, I derived spatial forward kinematics using Denavit–Hartenberg parameters and homogeneous transforms, implemented iterative Newton inverse kinematics in Python using a Jacobian pseudoinverse, and evaluated pose error and convergence over a circular end-effector trajectory. I compared the analytical forward kinematics against MuJoCo and visualized the resulting joint motion."
     ],
-    "preview_description_source": "current detailed project description (new project)"
+    "preview_description_source": "current detailed project description (new project)",
+    "preview_skills": [
+      "Robot kinematics",
+      "Forward kinematics",
+      "Inverse kinematics",
+      "SolidWorks",
+      "MuJoCo"
+    ]
   },
   {
     "id": "silicon-synapse-lab",
@@ -291,7 +319,14 @@
       "My subsequent independent perception and navigation work focused on integrating a modified A* path planner with different costs for legged locomotion and flight. I worked alongside Ph.D. student Kevin Wu to convert the packages to ROS 2 Humble on Ubuntu 22.04 Jammy, drawing on ROS 2 migration experience from my SpaceX internship. The intended starting point was existing code from the Multi-Morphobot (M4), developed as part of another graduate student’s thesis, combining Intel RealSense depth-camera and IMU data to optimise paths across flying, crawling and driving modes. The objective was to adapt that approach to Husky Carbon.",
       "During my undergraduate research at Silicon Synapse, I explored a humanoid motion-retargeting and behavior-cloning workflow for the Unitree G1. The project used OptiTrack motion capture, numerical inverse kinematics in C++, and MuJoCo visualisation."
     ],
-    "preview_description_source": "original detail page (updated status, navigation and G1 expansion)"
+    "preview_description_source": "original detail page (updated status, navigation and G1 expansion)",
+    "preview_skills": [
+      "Model predictive control",
+      "Whole-body control",
+      "Motion retargeting",
+      "Inverse kinematics",
+      "ROS 2"
+    ]
   },
   {
     "id": "unibots-uk-2023",
@@ -346,7 +381,14 @@
     "preview_description": [
       "As founder and President of the Northeastern University London Robotics Club, as a team of four, we gathered funding, designed then built a robot called NU-Tron in Fusion360, programming it using Python, competed in an intercollegiate competition, UniBots UK, hosted by Cambridge University, placing 1st against 14 schools including Cambridge University and Kings College London."
     ],
-    "preview_description_source": "original listing (verbatim)"
+    "preview_description_source": "original listing (verbatim)",
+    "preview_skills": [
+      "Computer vision",
+      "Python",
+      "Fusion 360",
+      "Raspberry Pi",
+      "Leadership"
+    ]
   },
   {
     "id": "mit-bwsi-auv-challenge",
@@ -412,7 +454,14 @@
     "preview_description": [
       "In a 4 week summer course at MIT Lincoln Labs BeaverWorks Summer Institute, my team and I programmed a modified AUV  Bluefin Sandshark to autonomously navigate a buoy fieldcourse using a Rasberry Pi 4B & Legacy PiCamera, utilizing OpenCV, Matplotlib, Pandas, Numpy and other Python libraries."
     ],
-    "preview_description_source": "original listing (verbatim)"
+    "preview_description_source": "original listing (verbatim)",
+    "preview_skills": [
+      "Autonomous navigation",
+      "Computer vision",
+      "Python",
+      "OpenCV",
+      "Raspberry Pi"
+    ]
   },
   {
     "id": "nest",
@@ -466,7 +515,14 @@
     "preview_description": [
       "I initially co-led a robotics club through the SEDS Northeastern umbrella organization, working on multi-agent collaboration of multiple snake \"mini-COBRA\" robots (miniature versions of the COBRA robot from Silicon Synapse Lab, which this club is affiliated with), designing the robot in SolidWorks, assembling the robot using 3D printed parts, as well as modelling the robots in ROS2 with Gazebo simulation. In October 2026, I became the lead of NEST."
     ],
-    "preview_description_source": "original listing (updated role and tense)"
+    "preview_description_source": "original listing (updated role and tense)",
+    "preview_skills": [
+      "Locomotion",
+      "CAD",
+      "Dynamixel",
+      "Prototyping",
+      "Leadership"
+    ]
   },
   {
     "id": "mit-bwsi-tainternship-build-a-cubesat",
@@ -506,7 +562,14 @@
     "preview_description": [
       "In the summer of 2022, I was a intern / teaching assistant for the MIT Lincoln Labs Beaverworks Summer Institute's 'Build-a-CubeSat' program.  Working under one of the best instructors ever, PhD Candidate Madeleine Schroeder from the Space Propulsion Lab at MIT, I worked to help instruct and guide around twenty students in modeling, building, programming and testing their Rasberry Pi based Cubesats."
     ],
-    "preview_description_source": "original listing (name spelling aligned with detailed page)"
+    "preview_description_source": "original listing (name spelling aligned with detailed page)",
+    "preview_skills": [
+      "Technical teaching",
+      "Python",
+      "Raspberry Pi",
+      "Sensor fusion",
+      "Hardware integration"
+    ]
   },
   {
     "id": "vex-robotics",
@@ -547,7 +610,14 @@
     "preview_description": [
       "I was a member and later the captain of my VEX Robotics Team, Bucs Robotics 2621A,  where we designed, built and programmed our robots, \"The Bucs Robot\" and \"Phoebe,\" for their respective VEX Competitions."
     ],
-    "preview_description_source": "original listing (verbatim)"
+    "preview_description_source": "original listing (verbatim)",
+    "preview_skills": [
+      "Robotics",
+      "CAD",
+      "Prototyping",
+      "Programming",
+      "Leadership"
+    ]
   },
   {
     "id": "robosail",
@@ -579,7 +649,14 @@
     "preview_description": [
       "One my favorite projects, RoboSail was a project I worked on in my junior year of highschool for my Robotics & Engineering III Course. The idea was to take an RC-sailboat, (with an Arduino Mega, a RC reciever, a wind speed and wind direction sensor,  a winch to control the sail, and a simple servo to control the rudder) and make it able to autonomously sail on its own, so that it either is able adjust its sail on its own to be in the optimum direction based on the wind. I ran two programs on it, one where I controlled the robot remotely with a common rc controller used for model airplanes, where the sail adjusted to match the wind so that it went in the desired direction, or a fully autonomous program, where the robot 'followed the wind.'"
     ],
-    "preview_description_source": "original listing (verbatim)"
+    "preview_description_source": "original listing (verbatim)",
+    "preview_skills": [
+      "Autonomous navigation",
+      "Control systems",
+      "Arduino",
+      "Embedded systems",
+      "Sensor integration"
+    ]
   },
   {
     "id": "project-arcturus-personal-robot",
@@ -614,7 +691,14 @@
     "preview_description": [
       "This is a personal robotics project I started in my freshman year, consisting of a Arduino UNO (Redboard), an OpenMV Camera programmed in Python communicating using UART, programmed to track a image template and follow it utilizing a PID controller. The later Raspberry Pi version became the Surveillance Robot project, adapted from the NU-London robotics code."
     ],
-    "preview_description_source": "original listing (updated status and added version distinction)"
+    "preview_description_source": "original listing (updated status and added version distinction)",
+    "preview_skills": [
+      "Computer vision",
+      "OpenMV Camera",
+      "Embedded systems",
+      "Python",
+      "Raspberry Pi"
+    ]
   },
   {
     "id": "nuwave",
@@ -645,7 +729,12 @@
       "In my first semester of second year, I worked on a smaller side-project for this, creating a simpler ROV from scratch, working on waterproofing the motors, wiring and soldering them, and 3D printing parts to create a robot that can collect objects underwater.",
       "My work focused on CAD: modelling a thruster, designing attachments and developing an early gripper design. The MATE competition tasks student teams with building remotely operated vehicles for underwater missions; the manipulator and propulsion designs were where I put my mechanical engineering to work."
     ],
-    "preview_description_source": "current detailed page (original listing was a stub)"
+    "preview_description_source": "current detailed page (original listing was a stub)",
+    "preview_skills": [
+      "CAD",
+      "Mechanical design",
+      "Robotics"
+    ]
   },
   {
     "id": "arm-adillo",
@@ -690,7 +779,14 @@
     "preview_description": [
       "This is a robotics project I worked on in my senior year of highschool, where I tried and succeeded in a making a robot that could complete a backflip precisely, and accurately."
     ],
-    "preview_description_source": "original listing (verbatim)"
+    "preview_description_source": "original listing (verbatim)",
+    "preview_skills": [
+      "Mechanical design",
+      "Motor control",
+      "Control systems",
+      "Arduino",
+      "Prototyping"
+    ]
   },
   {
     "id": "tilemap-sfml-project",
@@ -713,7 +809,13 @@
     "preview_description": [
       "TileMap is a map creator I created originally for my EZ-Shop startup as a way to create a map of a grocery store, and have a user navigate through the halls. However, I got inspired to turn it into a map creator (such as for RPG games and such) and revamped it into an interesting and complex program. In this program, you are able to click on tiles to turn them into walls, make a maze or arena, save configurations, load previous configurations, and control a user in that map."
     ],
-    "preview_description_source": "original detail page (verbatim)"
+    "preview_description_source": "original detail page (verbatim)",
+    "preview_skills": [
+      "C++",
+      "SFML",
+      "User interfaces",
+      "Software architecture"
+    ]
   },
   {
     "id": "calculus-iii-graph-project",
@@ -737,7 +839,12 @@
     "preview_description": [
       "This is a small project I worked on in my senior year of Highschool as part of my Calculus III self-study class, where I proposed a curriculum, and learned material on my own for a class that was not offered at my school. This was my final project to demonstrate my knowledge."
     ],
-    "preview_description_source": "original detail page (verbatim)"
+    "preview_description_source": "original detail page (verbatim)",
+    "preview_skills": [
+      "Mathematics",
+      "Data visualization",
+      "Programming"
+    ]
   },
   {
     "id": "cabinator-senior-project",
@@ -761,7 +868,14 @@
     "preview_description": [
       "This was a project for my Robotics & Engineering IV class in my Senior year of High School. Unfortunately, the images taken of this project were corrupted, but it implemented an Arduino MEGA, old FRC steel and aluminium parts, four FRC motors, and two FRC motor controllers. The GitHub repository is private and is linked from the project page for authorized collaborators."
     ],
-    "preview_description_source": "original detail page (updated access status)"
+    "preview_description_source": "original detail page (updated access status)",
+    "preview_skills": [
+      "Arduino",
+      "Embedded systems",
+      "Motor control",
+      "Prototyping",
+      "Mechanical design"
+    ]
   },
   {
     "id": "ez-shop-llc-start-up",
@@ -790,7 +904,13 @@
     "preview_description": [
       "In my sophmore year of highschool, I attended the NECINA YES 14.0 Entrepreneurship course and buisness plan competition, where we (a team of 6) founded a real start up with the help of mentors, created a website, made a buisness plan, a demo product, and competed in a buisness plan competition hosted by judges and angel investors. Our product, the EZ-Shop Grocery Store Pathfinding App, mapped the quickest route through a grocery store, as well as determining personal ads to physical locations of products that the client may be interested in. Won second place in the buisness plan competition (including an $800 cash prize, as well as the Most Innovative award, alongside connecting with investors."
     ],
-    "preview_description_source": "original listing (verbatim)"
+    "preview_description_source": "original listing (verbatim)",
+    "preview_skills": [
+      "Entrepreneurship",
+      "User interfaces",
+      "Software design",
+      "Market research"
+    ]
   },
   {
     "id": "driverjolt-llc-start-up",
@@ -821,7 +941,13 @@
     "preview_description": [
       "In high school, I attended the NECINA YES 15.0 Entrepreneurship course and buisness plan competition, where we (a team of 6) founded a real start up with the help of mentors, created a website, made a buisness plan, a demo product, and competed in a buisness plan competition hosted by judges and angel investors. Our startup was called DriverJolt, an app for the apple watch, (and then) a physical watch demo product, which was intended to monitor the client's heartrate and other vital data to determine based on data when the user becomes drowsy and alert the user softly with a PID controlled vibration where the intensity \"Jolt Factor\" is proportional to the \"Driver Drowsiness Level\" of the user. The concept was demonstrated as a prototype, not a medically validated diagnostic device."
     ],
-    "preview_description_source": "original listing (removed ambiguous year and obsolete active status; prototype qualification)"
+    "preview_description_source": "original listing (removed ambiguous year and obsolete active status; prototype qualification)",
+    "preview_skills": [
+      "Entrepreneurship",
+      "Wearable sensing",
+      "Prototyping",
+      "Market research"
+    ]
   },
   {
     "id": "robot-dog",
@@ -851,7 +977,14 @@
     "preview_description": [
       "Was part of the Mechanical Team for the Robot Dog club as part of the NURobotics Umbrella organization, worked on Solidworks modelling,  overall designing, as well as machining for custom drives for the quadruped robot, along other tasks as they arose."
     ],
-    "preview_description_source": "original listing (placeholder removed)"
+    "preview_description_source": "original listing (placeholder removed)",
+    "preview_skills": [
+      "CAD",
+      "SolidWorks",
+      "Mechanical design",
+      "Machining",
+      "Robotics"
+    ]
   },
   {
     "id": "ursula",
@@ -879,6 +1012,11 @@
     "preview_description": [
       "Worked on a submission for the NASA Big Idea challenge (2024) for a soft robotics application called URSULA. This was unfortunately not accepted, so we didn't proceed to the competition but the experience working on our initial design and submission was exciting!"
     ],
-    "preview_description_source": "original listing (placeholder removed)"
+    "preview_description_source": "original listing (placeholder removed)",
+    "preview_skills": [
+      "Research",
+      "Soft robotics",
+      "Technical writing"
+    ]
   }
 ]

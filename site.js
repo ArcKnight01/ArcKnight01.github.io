@@ -24,6 +24,17 @@ document.addEventListener('focusin', event => {
   event.target.closest('.arrive')?.classList.add('visible');
 });
 document.getElementById('year').textContent = new Date().getFullYear();
+// Expand/collapse preview chips independently of the full skill filter.
+for (const button of document.querySelectorAll('.skill-more-button')) {
+  const list = button.closest('.preview-skill-tags');
+  const moreCount = Number(button.dataset.moreCount);
+  button.addEventListener('click', () => {
+    const expanded = list.classList.toggle('skills-expanded');
+    button.setAttribute('aria-expanded', String(expanded));
+    button.setAttribute('aria-label', expanded ? 'Show fewer skills' : 'Show ' + moreCount + ' more skills');
+    button.textContent = expanded ? '−' : '+' + moreCount;
+  });
+}
 // Shared skill filter: skills are static, accessible links on each card.
 const skillFilter = document.querySelector('[data-skill-filter]');
 if (skillFilter) {
