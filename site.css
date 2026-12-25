@@ -417,3 +417,14 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
 .legacy-link-list { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin:14px 0; }
 .project-copy > .original-copy { margin-top:0; }
 @media(max-width:720px){.legacy-wording { padding-block:22px; }.original-copy summary { min-height:44px; }.original-copy-body { padding-inline:11px; }}
+
+/* Full project descriptions: native disclosures work with keyboard, touch and without JavaScript. */
+.project-description {width:100%;min-width:0;margin:0 0 20px;border:1px solid #3d3d44;background:#121215}
+.project-description summary {cursor:pointer;padding:10px 14px;min-height:44px;color:#eeeef2;font-size:14px;font-weight:500;line-height:1.6;touch-action:manipulation}
+.project-description summary:hover,.project-description summary:focus-visible {color:#ff8b91}
+.project-description summary:focus-visible {outline:2px solid #ff8088;outline-offset:3px}
+.project-description .description-close,.project-description[open] .description-open {display:none}
+.project-description[open] .description-close {display:inline}
+.project-description-body {padding:0 14px 14px;overflow-wrap:anywhere;color:#d1d1d6}
+.project-description-body p,#project-list .project-copy .project-description-body p {font-size:15px;line-height:1.7;margin:10px 0 0}
+.project-description-body p+p {margin-top:14px}
