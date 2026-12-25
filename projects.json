@@ -264,8 +264,8 @@
   },
   {
     "id": "silicon-synapse-lab",
-    "title": "Silicon Synapse Lab",
-    "subtitle": "Husky Carbon + G1 behavior cloning",
+    "title": "Husky Carbon — Multimodal Locomotion and Navigation",
+    "subtitle": "Silicon Synapse Lab · multimodal legged locomotion and flight",
     "category": "Research",
     "route": "silicon-synapse-lab",
     "summary": "Simulation, control, and navigation for a biomimetic robot that walks and flies.",
@@ -283,13 +283,8 @@
       "Two Gazebo recordings of multimodal locomotion, showing ground motion and transitions into aerial motion.",
       "Related public Go2 projects",
       "My graduate work on the Unitree Go2 builds on the locomotion, control and terrain-aware navigation themes I explored with Husky Carbon. These are separate, later course projects with public demonstrations, engineering documentation and results.",
-      "Unitree G1 — Behavior Cloning",
-      "Exploratory research",
-      "During my undergraduate research at Silicon Synapse, I explored a humanoid motion-retargeting and behavior-cloning workflow for the Unitree G1. The project used OptiTrack motion capture, numerical inverse kinematics in C++, and MuJoCo visualisation.",
-      "Motion capture and retargeting",
-      "The motion-retargeting objective is to translate demonstrated human motion into configurations the humanoid can execute. Numerical inverse kinematics maps target positions and orientations to robot joint configurations while accounting for the differences between the human and robot kinematics. MuJoCo provides a way to inspect the resulting robot motion before considering hardware transfer.",
-      "From demonstrations to imitation learning",
-      "The broader objective was to use retargeted demonstrations as training data for an imitation-learning policy. Motion retargeting and visualisation are distinct from policy training; this project is described as exploratory, and I have not presented validated behavior-cloning results or a hardware demonstration.",
+      "Related project: Unitree G1",
+      "My ongoing humanoid motion-retargeting and behavior-cloning work now has its own project page.",
       "Silicon Synapse Lab sponsors",
       "Listed by the Silicon Synapse Lab at Northeastern University."
     ],
@@ -304,8 +299,6 @@
       "Whole-body control",
       "Inverse kinematics",
       "Robotics",
-      "MuJoCo",
-      "Motion retargeting",
       "Sensor fusion",
       "Linux",
       "Forward kinematics",
@@ -316,16 +309,64 @@
       "From July 2023 to May 2026, I had the privilege of working on a multi-modal quadrupedal legged robot, \"Husky Carbon\", in Professor Alireza Ramezani's research laboratory.",
       "Husky is a \"robot dog\" capable of WBC legged ground locomotion and flying capability utilizing ArduPilot (QuadCopter) in Gazebo 11 simulation using the Robot Operating System (ROS Noetic) in Ubuntu Focal 20.04 LTS.",
       "Alongside a Master's student (Frank Laubach), I worked on implementing model predictive control (MPC control), adapting an existing WBC  legged controller, and ArduPilot to achieve simulated multimodal control of a URDF model following OCS2 convention.",
-      "My subsequent independent perception and navigation work focused on integrating a modified A* path planner with different costs for legged locomotion and flight. I worked alongside Ph.D. student Kevin Wu to convert the packages to ROS 2 Humble on Ubuntu 22.04 Jammy, drawing on ROS 2 migration experience from my SpaceX internship. The intended starting point was existing code from the Multi-Morphobot (M4), developed as part of another graduate student’s thesis, combining Intel RealSense depth-camera and IMU data to optimise paths across flying, crawling and driving modes. The objective was to adapt that approach to Husky Carbon.",
-      "During my undergraduate research at Silicon Synapse, I explored a humanoid motion-retargeting and behavior-cloning workflow for the Unitree G1. The project used OptiTrack motion capture, numerical inverse kinematics in C++, and MuJoCo visualisation."
+      "My subsequent independent perception and navigation work focused on integrating a modified A* path planner with different costs for legged locomotion and flight. I worked alongside Ph.D. student Kevin Wu to convert the packages to ROS 2 Humble on Ubuntu 22.04 Jammy, drawing on ROS 2 migration experience from my SpaceX internship. The intended starting point was existing code from the Multi-Morphobot (M4), developed as part of another graduate student’s thesis, combining Intel RealSense depth-camera and IMU data to optimise paths across flying, crawling and driving modes. The objective was to adapt that approach to Husky Carbon."
     ],
-    "preview_description_source": "original detail page (updated status, navigation and G1 expansion)",
+    "preview_description_source": "Original Husky Carbon project text; G1 moved to separate page",
     "preview_skills": [
       "Model predictive control",
       "Whole-body control",
+      "ROS 2",
+      "Gazebo",
+      "Path planning"
+    ]
+  },
+  {
+    "id": "unitree-g1-motion-retargeting",
+    "title": "Unitree G1 — Motion Retargeting and Behavior Cloning",
+    "subtitle": "OptiTrack, GMR, Python IK and MJLab · In Progress",
+    "category": "Research",
+    "route": "unitree-g1-motion-retargeting",
+    "summary": "Motion retargeting and behavior cloning for the Unitree G1 humanoid. Completed GMR and Python numerical inverse kinematics; currently exploring MJLab. In progress.",
+    "sections": [
+      {
+        "heading": "Motion capture and retargeting",
+        "text": "The motion-retargeting objective is to translate demonstrated human motion into configurations the humanoid can execute. Numerical inverse kinematics maps target positions and orientations to robot joint configurations while accounting for the differences between the human and robot kinematics. MuJoCo provides a way to inspect the resulting robot motion before considering hardware transfer."
+      },
+      {
+        "heading": "From demonstrations to imitation learning",
+        "text": "The broader objective is to use retargeted demonstrations as training data for an imitation-learning policy. Motion retargeting and visualization are distinct from policy training. I have begun exploring MJLab; I have not yet presented validated behavior-cloning results or a hardware demonstration."
+      }
+    ],
+    "paragraphs": [
+      "I began working on a behavior-cloning project for the Unitree G1 humanoid, utilizing human motion captured with OptiTrack as reference data. I completed the General Motion Retargeting (GMR) workflow and my numerical inverse kinematics implementation in Python, using MuJoCo to visualize the retargeted motions. I have since begun exploring MJLab for training reinforcement learning policies to track these reference motions. The project remains in progress, with a graduate student in Professor Seth Hutchinson's lab serving as my point of contact. I plan to share the completed work with Professor Alireza Ramezani, as agreed with him."
+    ],
+    "status": "In Progress",
+    "source": "Owner-approved Silicon Synapse experience copy and preceding combined project page",
+    "skills": [
       "Motion retargeting",
       "Inverse kinematics",
-      "ROS 2"
+      "Python",
+      "MuJoCo",
+      "OptiTrack",
+      "GMR",
+      "MJLab",
+      "Behavior cloning",
+      "Forward kinematics",
+      "Robotics",
+      "Linux"
+    ],
+    "preview_description": [
+      "I began working on a behavior-cloning project for the Unitree G1 humanoid, utilizing human motion captured with OptiTrack as reference data. I completed the General Motion Retargeting (GMR) workflow and my numerical inverse kinematics implementation in Python, using MuJoCo to visualize the retargeted motions. I have since begun exploring MJLab for training reinforcement learning policies to track these reference motions. The project remains in progress, with a graduate student in Professor Seth Hutchinson's lab serving as my point of contact. I plan to share the completed work with Professor Alireza Ramezani, as agreed with him.",
+      "The motion-retargeting objective is to translate demonstrated human motion into configurations the humanoid can execute. Numerical inverse kinematics maps target positions and orientations to robot joint configurations while accounting for the differences between the human and robot kinematics. MuJoCo provides a way to inspect the resulting robot motion before considering hardware transfer.",
+      "The broader objective is to use retargeted demonstrations as training data for an imitation-learning policy. Motion retargeting and visualization are distinct from policy training. I have begun exploring MJLab; I have not yet presented validated behavior-cloning results or a hardware demonstration."
+    ],
+    "preview_description_source": "Owner-approved experience and combined project copy; Python IK correction; current project in progress",
+    "preview_skills": [
+      "Motion retargeting",
+      "Inverse kinematics",
+      "Python",
+      "MuJoCo",
+      "OptiTrack"
     ]
   },
   {
