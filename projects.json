@@ -1032,9 +1032,9 @@
       "Programming"
     ],
     "preview_description": [
-      "This is a small project I worked on in my senior year of Highschool as part of my Calculus III self-study class, where I proposed a curriculum, and learned material on my own for a class that was not offered at my school. This was my final project to demonstrate my knowledge."
+      "This is a small project I worked on in my senior year of high school as part of my Calculus III self-study class, where I proposed a curriculum and learned material on my own for a class that was not offered at my school. This was my final project to demonstrate my knowledge."
     ],
-    "preview_description_source": "original detail page (verbatim)",
+    "preview_description_source": "Owner-approved proofreading of original detail page",
     "preview_skills": [
       "Mathematics",
       "Data visualization",
@@ -1061,9 +1061,9 @@
       "Mechanical design"
     ],
     "preview_description": [
-      "This was a project for my Robotics & Engineering IV class in my Senior year of High School. Unfortunately, the images taken of this project were corrupted, but it implemented an Arduino MEGA, old FRC steel and aluminium parts, four FRC motors, and two FRC motor controllers. The GitHub repository is private and is linked from the project page for authorized collaborators."
+      "This was a project for my Robotics & Engineering IV class in my Senior year of High School. Unfortunately, the images taken of this project were corrupted, but it implemented an Arduino MEGA, old FRC steel and aluminium parts, four FRC motors, and two FRC motor controllers. However, the code can be found in the GitHub Repo linked to the button below."
     ],
-    "preview_description_source": "original detail page (updated access status)",
+    "preview_description_source": "Original detail page (repository now public)",
     "preview_skills": [
       "Arduino",
       "Embedded systems",
