@@ -2,7 +2,7 @@
 
 A static recreation of aidanrc.com in black and red, with upright rectangular photographs and four page tabs: About, Projects, Experience, and Contact. The name links to Home. Experience presents concise research, engineering, and leadership summaries; the six research and engineering entries link to dedicated detail pages. A separate CV tab is deferred. The original résumé and cover letter remain on About, alongside current information.
 
-Google Drive is the content master. The editorial document owns adapted copy, navigation decisions, and News. Original Website/Projects documents own the project narratives. The site publishes a manual snapshot, not a live Drive connection.
+Google Drive is the content master. The Website/new annotated Google Docs own the current page copy. The Website/original archive preserves original wording, links, screenshots and layout. The older editorial and project documents remain historical sources. The site publishes a manual snapshot, not a live Drive connection.
 
 - Website folder: https://drive.google.com/drive/folders/1-Qe85g-5R8Hw7f57jlKhct5KyjDfAwDz
 - Editorial copy: https://docs.google.com/document/d/1R1VWFlhlfBuxeaFUQt1ecoOJzgFhYnLbXd-fOjZOgQ4/edit
@@ -45,4 +45,7 @@ The skill vocabulary is aligned with the owner’s current CV; domain-specific c
 
 ### Original-site preservation
 
-The source snapshot in `original-site-content.json` contains the original published copy and linked control destinations of all 19 aidanrc.com pages. Preserve the wording when revising or regenerating pages. Current descriptions and expanded research remain alongside original wording; text that reflects an older status is explicitly identified as historical. The 13 original project cards retain their original descriptions in accessible disclosures. The original cover letter is hosted locally as a historical document.
+The source snapshot in `original-site-content.json` contains the original published copy and linked control destinations of all 19 aidanrc.com pages. The public pages integrate substantive original information into current copy, without duplicate historical wording sections or placeholder “dud” descriptions. The original wording is preserved verbatim in the Drive original archive and red comparison text next to current black text in the new source-of-truth documents. Keep all existing links and media; retain obsolete or conflicting claims only in the historical comparison rather than presenting them as current. The 2025 cover letter remains accessible from About.
+
+- Current editable source: https://drive.google.com/drive/folders/1vLVT0kc3M7XAY_2uknKsQGdQEvKPjvtn
+- Original immutable archive: https://drive.google.com/drive/folders/1GABbfBhz_T6fZcrpAsKHCJV1HWodMzGI
