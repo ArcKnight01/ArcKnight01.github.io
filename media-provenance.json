@@ -499,5 +499,12 @@
     "asset": "assets/astar-rugged-weighted.png",
     "match": "Actual local SFML application window captured on 25 December 2026; 1244 × 1040",
     "type": "local application screenshot"
+  },
+  {
+    "source": "Owner-provided NUWave ROV photograph (25 December 2026 portfolio review)",
+    "source_name": "IMG_2942.jpg",
+    "asset": "assets/nuwave-actual-rov.jpg",
+    "match": "Owner-provided photograph, 1152 × 1536 JPEG rendition, no EXIF metadata",
+    "type": "owner-provided project photograph"
   }
 ]
