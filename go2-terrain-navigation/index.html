@@ -28,9 +28,9 @@
 </section>
 <section class="chapter paired">
 <div class="story">
-<h2>Can all four feet land?</h2>
-<p>A clear centerline can still leave a foot on a steep slope. We evaluated the four-foot footprint at each heading. A* weighed distance against terrain cost and rejected moves that put a foot on unsafe ground.</p>
-<p>The waypoint follower converted the path into forward speed and turning commands. Feedback corrected distance and heading errors while curvature feedforward helped the robot anticipate turns.</p></div>
+<h2>Traversability-aware path planning and trajectory tracking</h2>
+<p>The traversability costmap evaluated terrain geometry and the Go2's four-foot footprint at different headings, rejecting candidate configurations that would place a foot on unsafe terrain. Our traversability-aware A* planner balanced geometric path length against terrain cost through a configurable traversability weight, allowing the robot to favor more traversable detours over shorter but rougher routes.</p>
+<p>A trajectory follower converted the planned path into velocity commands for the locomotion controller, combining feedback on position and heading errors with feedforward terms to anticipate the reference trajectory and its turns.</p></div>
 <figure class="shot"><a href="/assets/go2-rviz-navigation.webp"><img alt="RViz · camera, depth and local terrain map" height="1124" loading="lazy" src="/assets/go2-rviz-navigation.webp" width="1800"/><span aria-hidden="true">RViz · camera, depth and local terrain map</span></a></figure>
 </section>
 <section class="chapter wide">
