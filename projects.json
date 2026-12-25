@@ -1009,6 +1009,10 @@
       {
         "title": "Go2 Terrain-Aware Navigation",
         "url": "/go2-terrain-navigation/"
+      },
+      {
+        "title": "EZ-Shop",
+        "url": "/ez-shop-llc-start-up/"
       }
     ]
   },
@@ -1083,7 +1087,9 @@
       "Entrepreneurship",
       "EZ-Shop",
       "Finding a better way through the aisles",
-      "Participated in a year-long entrepreneurship course and business plan competition: the New England Chinese Information Networking Association (NECINA) Youth Entrepreneurship Service (YES) business plan competition, hosted at ThermoFisher Scientific. While meeting biweekly, networking, listening to seminars from distinguished entrepreneurs, I worked with a six person team to create a start-up company from the ground up, and then compete against others in a business plan competition. We built a website, did market research, made a competitor matrix, and even worked on a demo! At the end, we presented our final business plan presentation to a panel of angel investors and judges. For this competition cycle, YES 14.0, which ran from September 2019 to May of 2020, our business, EZ-Shop, a grocery store mapping app service, won the 2nd Place award with an $800 prize! Although we were offered, to continue presenting our startup to Mass Challenge, due to COVID, and other circumstances, we discontinued the project and parted ways, but the idea has remained an inspiration for future projects, and I had continued it slightly in the MIT Blueprint Hackathon, developing an actual app for it. Also, the code for creating a map of the grocery store, from which an A* pathfinding algorithm would navigate through the isles, inspired my project TileMap, which is a map creator built in SFML and C++. In my sophomore year of high school, our six-person team worked with mentors on the EZ-Shop Grocery Store Pathfinding App, mapping the quickest route through a grocery store and proposing personalised ads based on physical product locations. We also won the Most Innovative award and connected with investors."
+      "Participated in a year-long entrepreneurship course and business plan competition: the New England Chinese Information Networking Association (NECINA) Youth Entrepreneurship Service (YES) business plan competition, hosted at ThermoFisher Scientific. While meeting biweekly, networking, listening to seminars from distinguished entrepreneurs, I worked with a six person team to create a start-up company from the ground up, and then compete against others in a business plan competition. We built a website, did market research, made a competitor matrix, and even worked on a demo! At the end, we presented our final business plan presentation to a panel of angel investors and judges. For this competition cycle, YES 14.0, which ran from September 2019 to May of 2020, our business, EZ-Shop, a grocery store mapping app service, won the 2nd Place award with an $800 prize! Although we were offered, to continue presenting our startup to Mass Challenge, due to COVID, and other circumstances, we discontinued the project and parted ways, but the idea has remained an inspiration for future projects, and I had continued it slightly in the MIT Blueprint Hackathon, developing an actual app for it. Also, the code for creating a map of the grocery store, from which an A* pathfinding algorithm would navigate through the isles, inspired my project TileMap, which is a map creator built in SFML and C++. In my sophomore year of high school, our six-person team worked with mentors on the EZ-Shop Grocery Store Pathfinding App, mapping the quickest route through a grocery store and proposing personalised ads based on physical product locations. We also won the Most Innovative award and connected with investors.",
+      "Related project: TileMap and AStarTileMap",
+      "The grocery-store mapping concept inspired my TileMap project, which I later extended into AStarTileMap, a C++ and SFML path-planning visualizer with A* demonstrations."
     ],
     "source": "1yVoArVKTwt3jSeMlUsHA60woJ1RtDLSxbz839ygPJ_U",
     "skills": [
@@ -1097,14 +1103,24 @@
       "description": "In my sophmore year of highschool, I attended the NECINA YES 14.0 Entrepreneurship course and buisness plan competition, where we (a team of 6) founded a real start up with the help of mentors, created a website, made a buisness plan, a demo product, and competed in a buisness plan competition hosted by judges and angel investors. Our product, the EZ-Shop Grocery Store Pathfinding App, mapped the quickest route through a grocery store, as well as determining personal ads to physical locations of products that the client may be interested in. Won second place in the buisness plan competition (including an $800 cash prize, as well as the Most Innovative award, alongside connecting with investors."
     },
     "preview_description": [
-      "In my sophmore year of highschool, I attended the NECINA YES 14.0 Entrepreneurship course and buisness plan competition, where we (a team of 6) founded a real start up with the help of mentors, created a website, made a buisness plan, a demo product, and competed in a buisness plan competition hosted by judges and angel investors. Our product, the EZ-Shop Grocery Store Pathfinding App, mapped the quickest route through a grocery store, as well as determining personal ads to physical locations of products that the client may be interested in. Won second place in the buisness plan competition (including an $800 cash prize, as well as the Most Innovative award, alongside connecting with investors."
+      "In my sophomore year of high school, I attended the NECINA YES 14.0 Entrepreneurship course and business plan competition, where we (a team of six) founded a real startup with the help of mentors, created a website, made a business plan, a demo product, and competed in a business plan competition hosted by judges and angel investors. Our product, the EZ-Shop Grocery Store Pathfinding App, mapped the quickest route through a grocery store, as well as proposing personalized ads tied to physical locations of products that the client may be interested in. We won second place in the business plan competition (including an $800 cash prize), as well as the Most Innovative award, alongside connecting with investors."
     ],
-    "preview_description_source": "original listing (verbatim)",
+    "preview_description_source": "Owner-approved proofreading of original listing",
     "preview_skills": [
       "Entrepreneurship",
       "User interfaces",
       "Software design",
       "Market research"
+    ],
+    "references": [
+      {
+        "title": "TileMap and AStarTileMap",
+        "url": "/tilemap-sfml-project/"
+      },
+      {
+        "title": "AStarTileMap source code",
+        "url": "https://github.com/ArcKnight01/AStarTileMap"
+      }
     ]
   },
   {
@@ -1134,9 +1150,9 @@
       "description": "In my junior year of highschool, I attended the NECINA YES 15.0 Entrepreneurship course and buisness plan competition, where we (a team of 6) founded a real start up with the help of mentors, created a website, made a buisness plan, a demo product, and competed in a buisness plan competition hosted by judges and angel investors. Our startup, which we are even now still working on, was called DriverJolt, an app for the apple watch, (and then) a physical watch demo product, which monitors the client's heartrate and other vital data to determine based on data when the user becomes drowsy and alert the user softly with a PID controlled vibration where the intensity \"Jolt Factor\" is proportional to the \"Driver Drowsiness Level\" of the user."
     },
     "preview_description": [
-      "In high school, I attended the NECINA YES 15.0 Entrepreneurship course and buisness plan competition, where we (a team of 6) founded a real start up with the help of mentors, created a website, made a buisness plan, a demo product, and competed in a buisness plan competition hosted by judges and angel investors. Our startup was called DriverJolt, an app for the apple watch, (and then) a physical watch demo product, which was intended to monitor the client's heartrate and other vital data to determine based on data when the user becomes drowsy and alert the user softly with a PID controlled vibration where the intensity \"Jolt Factor\" is proportional to the \"Driver Drowsiness Level\" of the user. The concept was demonstrated as a prototype, not a medically validated diagnostic device."
+      "In high school, I attended the NECINA YES 15.0 Entrepreneurship course and business plan competition, where we (a team of six) founded a real startup with the help of mentors, created a website, made a business plan, a demo product, and competed in a business plan competition hosted by judges and angel investors. Our startup was called DriverJolt, an app for the Apple Watch (and then a physical watch demo product), which was intended to monitor the client's heart rate and other vital data to determine based on data when the user becomes drowsy and to alert the user softly with a PID-controlled vibration where the intensity \"Jolt Factor\" is proportional to the \"Driver Drowsiness Level\" of the user. The concept was demonstrated as a prototype, not a medically validated diagnostic device."
     ],
-    "preview_description_source": "original listing (removed ambiguous year and obsolete active status; prototype qualification)",
+    "preview_description_source": "Owner-approved proofreading of original listing (prototype qualification retained)",
     "preview_skills": [
       "Entrepreneurship",
       "Wearable sensing",

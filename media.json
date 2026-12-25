@@ -238,7 +238,8 @@
       "https://github.com/ArcKnight01/TileMap",
       "https://github.com/ArcKnight01/AStarTileMap",
       "https://github.com/ArcKnight01/AStarTileMap/tree/refactor_pathplanning",
-      "/go2-terrain-navigation/"
+      "/go2-terrain-navigation/",
+      "/ez-shop-llc-start-up/"
     ]
   },
   "silicon-synapse-lab": {
@@ -521,7 +522,10 @@
         "alt": "ez shop llc start up project photograph"
       }
     ],
-    "links": []
+    "links": [
+      "/tilemap-sfml-project/",
+      "https://github.com/ArcKnight01/AStarTileMap"
+    ]
   },
   "driverjolt-llc-start-up": {
     "images": [
