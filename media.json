@@ -374,7 +374,20 @@
     ]
   },
   "nuwave": {
-    "images": [],
+    "images": [
+      {
+        "src": "assets/nuwave-actual-rov.jpg",
+        "alt": "NUWave team's actual ROV with thrusters, electronics enclosure and manipulator"
+      },
+      {
+        "src": "assets/nuwave-build.webp",
+        "alt": "NUWave · underwater robotics"
+      },
+      {
+        "src": "assets/nuwave-rov.webp",
+        "alt": "NUWave project"
+      }
+    ],
     "links": []
   },
   "nest": {
