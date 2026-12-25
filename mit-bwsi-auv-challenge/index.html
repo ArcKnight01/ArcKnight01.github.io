@@ -43,7 +43,8 @@
 <section class="chapter paired left">
 <div class="story">
 <h2>Control Architecture</h2>
-<p>The AUV featured a modular, two-layered control architecture: a high-level back seat controller running on the Raspberry Pi, and a low-level front seat controller responsible for actuation and simulation. The front seat architecture was fixed and could not be modified, as it was tightly integrated with the Sandshark vehicle platform. This constraint required the back seat system to communicate via a defined interface and conform to existing command protocols. Communication between these controllers was handled via a custom TCP-based socket server. Completed rigurous pre-coursework prior to the course resulting in a EdX Python Core Certificate, creating a custom simulation using object-oriented design of the AUV and the buoy field course, designing the format of messages sent between the Backseat and Frontseat controllers. Commands and sensor updates were passed asynchronously using multithreading.</p></div>
+<p>The AUV featured a modular, two-layered control architecture: a high-level Backseat controller running on the Raspberry Pi and a low-level Frontseat controller responsible for actuation and simulation. The Frontseat architecture was fixed and could not be modified, as it was tightly integrated with the Sandshark vehicle platform. This constraint required the Backseat system to communicate via a defined interface and conform to existing command protocols. Communication between these controllers was handled via a custom TCP-based socket server, with commands and sensor updates passed asynchronously using multithreading.</p>
+<p>Prior to the course, I completed rigorous pre-coursework, earning an edX Python Core Certificate. This involved developing a custom object-oriented simulation of the AUV and buoy field course and designing the message formats used to communicate between the Backseat and Frontseat controllers.</p></div>
 <figure class="shot"><a href="/assets/auv-architecture.webp"><img alt="Frontseat and backseat control architecture" height="474" loading="lazy" src="/assets/auv-architecture.webp" width="734"><span aria-hidden="true">Frontseat and backseat control architecture</span></a></figure>
 </section>
 <section class="chapter paired right">
@@ -64,7 +65,7 @@
 <h3>RGB Logical Thresholds</h3>
 <figure class="shot"><a href="/assets/auv-thresholds.webp"><img alt="RGB Logical Thresholds" height="231" loading="lazy" src="/assets/auv-thresholds.webp" width="763"><span aria-hidden="true">RGB Logical Thresholds</span></a></figure>
 <p>I worked extensively on the image processing and autonomy logic for the modified Bluefin Sandshark AUV.</p>
-<p>Within the backseat controller, developed a real-time vision pipeline that processed images captured by the PiCamera. Applied logical operations to filter image to be within RGB threshold values for each color channel, isolate pixels within each color range, generating binary masks for red and green buoys.</p></div>
+<p>Within the Backseat controller, I worked on a real-time vision pipeline that processed images captured by the PiCamera. Logical operations were applied to filter pixels within the RGB threshold values for each color channel, isolating pixels within each color range and generating binary masks for red and green buoys.</p></div>
 <div>
 <h3>Object Detection Surface</h3>
 <figure class="shot"><a href="/assets/mit-bwsi-auv-challenge-4.webp"><img alt="Object Detection Surface" height="289" loading="lazy" src="/assets/mit-bwsi-auv-challenge-4.webp" width="370"><span aria-hidden="true">Object Detection Surface</span></a></figure>
@@ -72,7 +73,7 @@
 <div>
 <h3>Finding Contour Centers</h3>
 <figure class="shot"><a href="/assets/mit-bwsi-auv-challenge-5.webp"><img alt="Finding Contour Centers" height="269" loading="lazy" src="/assets/mit-bwsi-auv-challenge-5.webp" width="718"><span aria-hidden="true">Finding Contour Centers</span></a></figure>
-<p>For each detected contour, the centroid is computed and passed into a sensor geometry function that converts pixel positions into real-world coordinates on the camera sensor using known resolution and sensor dimensions.</p></div>
+<p>For each detected contour, the centroid is computed and passed into a sensor geometry function that converts pixel positions into physical coordinates on the camera sensor plane using the known image resolution and sensor dimensions.</p></div>
 <div>
 <h3>Calculating Angles to Buoys</h3>
 <figure class="shot"><a href="/assets/mit-bwsi-auv-challenge-6.webp"><img alt="Calculating Angles to Buoys" height="320" loading="lazy" src="/assets/mit-bwsi-auv-challenge-6.webp" width="707"><span aria-hidden="true">Calculating Angles to Buoys</span></a></figure>
@@ -88,7 +89,7 @@
 <section class="chapter left overlap paired pool">
 <div class="story">
 <h2>Autonomy Logic</h2>
-<p>The angles to the detected buoys were then used for the autonomy logic, determing the nearest pair of buoys and calculate the desired heading. This heading was used to determine the rudder command then passed to the Frontseat controller. While originally we programmed a PID controller to determine the rudder angle value sent, this resulted in turns that were too wide. Instead a simpler solution was more optimal, just adjusting the rudder angle to match with the exact heading wanted immediately, using a discretized heading adjustment strategy instead.</p></div>
+<p>The angles to the detected buoys were then used in the autonomy logic to determine the nearest pair of buoys and calculate the desired heading. This heading was used to determine the rudder command, which was then passed to the Frontseat controller. Although we originally programmed a PID controller to determine the rudder angle, this resulted in turns that were too wide. Instead, a simpler discretized heading adjustment strategy performed better in our tests, directly adjusting the rudder command in response to the desired heading.</p></div>
 <figure class="shot"><a href="/assets/auv.webp"><img alt="Sinkers · Bluefin Sandshark in the MIT pool" fetchpriority="high" height="349" src="/assets/auv.webp" width="512"><span aria-hidden="true">Sinkers · Bluefin Sandshark in the MIT pool</span></a></figure>
 </section>
 
