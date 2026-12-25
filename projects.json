@@ -394,7 +394,7 @@
       "NU-Tron used a Raspberry Pi 4 running Python, a four-motor drivetrain, and a powered intake for collecting ping-pong balls. A PiCamera supported fiducial-marker recognition with AprilTags and OpenCV, while a BNO085 IMU supplied orientation information. We designed the chassis in Fusion 360.",
       "Robot design and vision",
       "Images from the Competition (Credit: Cambridge University)",
-      "Competition round",
+      "Competition rounds",
       "NU-Tron competing at UniBots UK 2023.",
       "Additional build photographs",
       "Testing NU-Tron — 25 March 2023",
@@ -427,6 +427,10 @@
       {
         "title": "NU-Tron in a UniBots UK 2023 competition round",
         "url": "https://youtu.be/lFX9v52RbRQ"
+      },
+      {
+        "title": "UniBots UK 2023 competition round — Four-way battle",
+        "url": "https://youtu.be/n8Pt_9ezaHI"
       }
     ],
     "skills": [
