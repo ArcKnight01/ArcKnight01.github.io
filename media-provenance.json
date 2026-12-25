@@ -450,5 +450,54 @@
     "asset": "assets/nutron-testing-2023.jpg",
     "match": "JPEG rendering of owner-supplied photograph, 1536 × 1152; no EXIF metadata in published rendition",
     "type": "owner-provided project photograph"
+  },
+  {
+    "source": "Local TileMap master 2f0a4d5 (temporary Linux compatibility build)",
+    "source_name": "tilemap-original-dungeon.png",
+    "asset": "assets/tilemap-original-dungeon.png",
+    "match": "Actual local SFML application window captured on 25 December 2026; 1000 × 1000",
+    "type": "local application screenshot"
+  },
+  {
+    "source": "Local AStarTileMap main 2808198",
+    "source_name": "astar-legacy-menu.png",
+    "asset": "assets/astar-legacy-menu.png",
+    "match": "Actual local SFML application window captured on 25 December 2026; 1100 × 800",
+    "type": "local application screenshot"
+  },
+  {
+    "source": "Local AStarTileMap main 2808198",
+    "source_name": "astar-legacy-dungeon.png",
+    "asset": "assets/astar-legacy-dungeon.png",
+    "match": "Actual local SFML application window captured on 25 December 2026; 1100 × 800",
+    "type": "local application screenshot"
+  },
+  {
+    "source": "Local AStarTileMap refactor_pathplanning 1e4aa6f with existing working-tree changes",
+    "source_name": "astar-current-dungeon.png",
+    "asset": "assets/astar-current-dungeon.png",
+    "match": "Actual local SFML application window captured on 25 December 2026; 1244 × 1040",
+    "type": "local application screenshot"
+  },
+  {
+    "source": "Local AStarTileMap refactor_pathplanning 1e4aa6f with existing working-tree changes",
+    "source_name": "astar-current-elevation.png",
+    "asset": "assets/astar-current-elevation.png",
+    "match": "Actual local SFML application window captured on 25 December 2026; 1244 × 1040",
+    "type": "local application screenshot"
+  },
+  {
+    "source": "Local AStarTileMap refactor_pathplanning 1e4aa6f with existing working-tree changes",
+    "source_name": "astar-rugged-distance.png",
+    "asset": "assets/astar-rugged-distance.png",
+    "match": "Actual local SFML application window captured on 25 December 2026; 1244 × 1040",
+    "type": "local application screenshot"
+  },
+  {
+    "source": "Local AStarTileMap refactor_pathplanning 1e4aa6f with existing working-tree changes",
+    "source_name": "astar-rugged-weighted.png",
+    "asset": "assets/astar-rugged-weighted.png",
+    "match": "Actual local SFML application window captured on 25 December 2026; 1244 × 1040",
+    "type": "local application screenshot"
   }
 ]
