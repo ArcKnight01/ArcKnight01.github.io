@@ -779,10 +779,11 @@
     "paragraphs": [
       "Northeastern University London · Cornerstone · Spring 2023",
       "Cornerstone Surveillance Robot",
-      "During my first year at Northeastern in London through NUBound, I worked with Sergio Loza and John O'Donnel on a Cornerstone Surveillance Robot, building on the ideas I explored in Project Arcturus. The robot was programmed in Python on a Raspberry Pi 4B using a legacy PiCamera.",
+      "During my first year at Northeastern University London through the NUBound program, I worked alongside Sergio Loza and John O'Donnel on a mobile surveillance robot for our Spring 2023 Cornerstone of Engineering final project. This project expanded upon the ideas I first explored with Project Arcturus, while adapting software from the NU-London Robotics Club robot. We programmed the robot in Python on a Raspberry Pi 4B using a legacy PiCamera.",
       "Hardware and colour tracking",
-      "The robot used a two-axis servo swivel for its camera, ultrasonic range sensors and an L298N motor driver. It successfully followed the colour red.",
-      "The software was adapted from our NU-London Robotics Club robot repository, with separate modules for image processing, camera mount control, drive motors and ultrasonic sensing.",
+      "The robot used a two-axis servo swivel to orient the camera, ultrasonic range sensors, an L298N motor driver and a four-wheel drivetrain. The software was organized into separate modules for image processing, camera mount control, drive motors and ultrasonic sensing. The robot successfully followed the colour red.",
+      "Surveillance Robot demonstrations",
+      "Two recordings from 19 April 2023: a stationary demonstration and a moving demonstration in slow motion.",
       "Robot photographs",
       "Views of the complete Cornerstone prototype and its onboard components, April 2023.",
       "Related projects",
@@ -809,11 +810,10 @@
       "Embedded systems"
     ],
     "preview_description": [
-      "During my first year at Northeastern in London through NUBound, I worked with Sergio Loza and John O'Donnel on a Cornerstone Surveillance Robot, building on the ideas I explored in Project Arcturus. The robot was programmed in Python on a Raspberry Pi 4B using a legacy PiCamera.",
-      "The robot used a two-axis servo swivel for its camera, ultrasonic range sensors and an L298N motor driver. It successfully followed the colour red.",
-      "The software was adapted from our NU-London Robotics Club robot repository, with separate modules for image processing, camera mount control, drive motors and ultrasonic sensing."
+      "During my first year at Northeastern University London through the NUBound program, I worked alongside Sergio Loza and John O'Donnel on a mobile surveillance robot for our Spring 2023 Cornerstone of Engineering final project. This project expanded upon the ideas I first explored with Project Arcturus, while adapting software from the NU-London Robotics Club robot. We programmed the robot in Python on a Raspberry Pi 4B using a legacy PiCamera.",
+      "The robot used a two-axis servo swivel to orient the camera, ultrasonic range sensors, an L298N motor driver and a four-wheel drivetrain. The software was organized into separate modules for image processing, camera mount control, drive motors and ultrasonic sensing. The robot successfully followed the colour red."
     ],
-    "preview_description_source": "Owner-approved split from Project Arcturus; existing portfolio and public Cornerstone source repository",
+    "preview_description_source": "Owner-approved Cornerstone introduction and hardware description",
     "references": [
       {
         "title": "Surveillance Robot source code",
@@ -830,6 +830,14 @@
       {
         "title": "NU-Tron · NU-London Robotics Club",
         "url": "/unibots-uk-2023/"
+      },
+      {
+        "title": "Surveillance Robot demonstration (stationary)",
+        "url": "https://youtu.be/ik-gc6CL-H0"
+      },
+      {
+        "title": "Surveillance Robot demonstration (moving, slow motion)",
+        "url": "https://youtu.be/4Ku2FZpDZME"
       }
     ]
   },

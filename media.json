@@ -656,6 +656,14 @@
       {
         "url": "https://github.com/ArcKnight01/NURobotics-London-Robot",
         "title": "NU-London reference repository"
+      },
+      {
+        "title": "Surveillance Robot demonstration (stationary)",
+        "url": "https://youtu.be/ik-gc6CL-H0"
+      },
+      {
+        "title": "Surveillance Robot demonstration (moving, slow motion)",
+        "url": "https://youtu.be/4Ku2FZpDZME"
       }
     ]
   }
