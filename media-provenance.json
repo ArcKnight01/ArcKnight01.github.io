@@ -366,5 +366,33 @@
     "asset": "assets/g1-motion-retargeting.jpeg",
     "match": "Exact original uploaded JPEG, no transformation",
     "type": "Unitree G1 motion-retargeting visualization"
+  },
+  {
+    "source": "assets/husky-waypoints.mp4",
+    "source_name": "husky-waypoints.mp4",
+    "asset": "assets/husky-waypoint-ground-15s.jpg",
+    "match": "Exact decoded source-video frame at 15 seconds, full native frame without cropping; JPEG export",
+    "type": "Owner-approved Husky demonstration still"
+  },
+  {
+    "source": "assets/husky-waypoints.mp4",
+    "source_name": "husky-waypoints.mp4",
+    "asset": "assets/husky-waypoint-platform-55s.jpg",
+    "match": "Exact decoded source-video frame at 55 seconds, full native frame without cropping; JPEG export",
+    "type": "Owner-approved Husky demonstration still"
+  },
+  {
+    "source": "assets/husky-waypoints.mp4",
+    "source_name": "husky-waypoints.mp4",
+    "asset": "assets/husky-waypoint-flight-93s.jpg",
+    "match": "Exact decoded source-video frame at 93 seconds, full native frame without cropping; JPEG export",
+    "type": "Owner-approved Husky demonstration still"
+  },
+  {
+    "source": "assets/husky-keyboard.mp4",
+    "source_name": "husky-keyboard.mp4",
+    "asset": "assets/husky-keyboard-flight-17s.jpg",
+    "match": "Exact decoded source-video frame at 17 seconds, full native frame without cropping; JPEG export",
+    "type": "Owner-approved Husky demonstration still"
   }
 ]
