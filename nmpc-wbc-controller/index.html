@@ -22,8 +22,8 @@
 <section class="chapter paired">
 <div class="story">
 <h2>From a route to twelve joints</h2>
-<p>Andrew Schwebel, Matt Geisel and I built a hierarchical controller for the simulated Unitree Go2. My work connected the control equations, architecture diagrams and ROS 2 interfaces with the companion navigation stack.</p>
-<p>A contact-aided extended Kalman filter combined the IMU, joint kinematics and foot contacts. A planted foot gave the estimator a reference for how the body moved above it.</p></div>
+<p>Andrew Schwebel, Matt Geisel and I developed a hierarchical locomotion and control stack for the simulated Unitree Go2. My work encompassed the system architecture, mathematical formulation, software development and integration of the state estimator, locomotion reference, NMPC and WBC with our companion navigation stack.</p>
+<p>Our custom contact-aided error-state Kalman filter (ESKF) fused inertial measurements with joint kinematics and foot-contact information to estimate the robot's base pose and velocity. We also incorporated FAST-LIO odometry corrections to mitigate accumulated drift.</p></div>
 <figure class="shot"><a href="/assets/go2-system.webp"><img alt="System architecture · navigation, estimation and control" height="782" loading="lazy" src="/assets/go2-system.webp" width="2200"/><span aria-hidden="true">System architecture · navigation, estimation and control</span></a></figure>
 </section>
 <section class="chapter paired">
