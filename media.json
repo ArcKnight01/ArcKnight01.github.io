@@ -204,9 +204,41 @@
     ]
   },
   "tilemap-sfml-project": {
-    "images": [],
+    "images": [
+      {
+        "src": "assets/tilemap-original-dungeon.png",
+        "alt": "Original TileMap dungeon editor with walls, floor tiles, goal and player"
+      },
+      {
+        "src": "assets/astar-legacy-menu.png",
+        "alt": "Linux-adapted AStarTileMap menu with map and algorithm selection"
+      },
+      {
+        "src": "assets/astar-legacy-dungeon.png",
+        "alt": "A* on the dungeon: 24 path tiles, cost 254, 66 searched tiles"
+      },
+      {
+        "src": "assets/astar-current-dungeon.png",
+        "alt": "Refactored A* visualizer on a 72 × 72 dungeon map: 183 path cells, 20.5 m"
+      },
+      {
+        "src": "assets/astar-current-elevation.png",
+        "alt": "Rugged elevation map with A* search overlay"
+      },
+      {
+        "src": "assets/astar-rugged-distance.png",
+        "alt": "Distance-only A* on the rugged traversability map: 36 cells, 3.9 m, cost 3.87"
+      },
+      {
+        "src": "assets/astar-rugged-weighted.png",
+        "alt": "Traversability-weighted A* on the same map: 36 cells, 3.9 m, weighted cost 5.31"
+      }
+    ],
     "links": [
-      "https://github.com/ArcKnight01/TileMap"
+      "https://github.com/ArcKnight01/TileMap",
+      "https://github.com/ArcKnight01/AStarTileMap",
+      "https://github.com/ArcKnight01/AStarTileMap/tree/refactor_pathplanning",
+      "/go2-terrain-navigation/"
     ]
   },
   "silicon-synapse-lab": {

@@ -962,24 +962,52 @@
     "summary": "An interactive C++ and SFML map editor with editable tiles and saved configurations.",
     "paragraphs": [
       "TileMap",
-      "TileMap is a map creator I created originally for my EZ-Shop startup as a way to create a map of a grocery store, and have a user navigate through the halls. However, I got inspired to turn it into a map creator (such as for RPG games and such) and revamped it into an interesting and complex program. In this program, you are able to click on tiles to turn them into walls, make a maze or arena, save configurations, load previous configurations, and control a user in that map."
+      "TileMap is a map creator I originally developed for my EZ-Shop startup as a way to create a map of a grocery store and have a user navigate through the aisles. However, I was inspired to turn it into a more general map creator (such as for RPG games) and revamped it into an interesting and complex program. In this program, you are able to click on tiles to turn them into walls, make a maze or arena, save configurations, load previous configurations, and control a user in that map.",
+      "Original TileMap editor",
+      "The original C++ and SFML project uses a 20 × 20 grid of editable floor, wall, start and goal tiles. Maps can be saved and reloaded, and a character can be moved manually with collision checks. The screenshot below shows the original dungeon map running on Linux.",
+      "AStarTileMap — Linux adaptation and path planning",
+      "I continued TileMap as AStarTileMap, merging the original editor with a navigation graph and moving from Visual Studio to CMake for Linux support. The editor supports A*, Dijkstra’s algorithm, breadth-first search and depth-first search. It replans when the map changes and visualizes the searched cells and planned path. In this A* dungeon demonstration, the application reports a 24-tile path and 66 searched tiles.",
+      "Terrain-aware A* and elevation maps",
+      "I subsequently developed a separate path-planning core and SFML visualizer for the EECE 5554 Go2 navigation project. This version represents elevation, elevation variance and traversability as independent grid-map layers, supports both distance-only A* and traversability-weighted A*, and converts planned cells into waypoints. It provides separate terrain, elevation, traversability and variance views, along with OPEN and CLOSED search overlays.",
+      "Comparing A* on the same rugged map",
+      "The two screenshots use the same start, goal and rugged grid map. Distance-only A* reports a 36-cell path of approximately 3.9 m, with 181 closed cells and a cost of 3.87. Traversability-weighted A* reports a 36-cell path of approximately 3.9 m, with 527 closed cells and a weighted cost of 5.31. The costs correspond to different objectives and are not directly comparable. These are screenshots of the local application running, rather than reconstructed illustrations."
     ],
     "source": "1e59LPeAAzZZrK3avXBRx4A6q335ihOkQE9aKTMbWX2s",
     "skills": [
       "C++",
       "SFML",
       "User interfaces",
-      "Software architecture"
+      "Software architecture",
+      "Path planning"
     ],
     "preview_description": [
-      "TileMap is a map creator I created originally for my EZ-Shop startup as a way to create a map of a grocery store, and have a user navigate through the halls. However, I got inspired to turn it into a map creator (such as for RPG games and such) and revamped it into an interesting and complex program. In this program, you are able to click on tiles to turn them into walls, make a maze or arena, save configurations, load previous configurations, and control a user in that map."
+      "TileMap is a map creator I originally developed for my EZ-Shop startup as a way to create a map of a grocery store and have a user navigate through the aisles. However, I was inspired to turn it into a more general map creator (such as for RPG games) and revamped it into an interesting and complex program. In this program, you are able to click on tiles to turn them into walls, make a maze or arena, save configurations, load previous configurations, and control a user in that map."
     ],
-    "preview_description_source": "original detail page (verbatim)",
+    "preview_description_source": "Owner-approved revision of original detail page",
     "preview_skills": [
       "C++",
       "SFML",
       "User interfaces",
-      "Software architecture"
+      "Software architecture",
+      "Path planning"
+    ],
+    "references": [
+      {
+        "title": "TileMap source code",
+        "url": "https://github.com/ArcKnight01/TileMap"
+      },
+      {
+        "title": "AStarTileMap source code",
+        "url": "https://github.com/ArcKnight01/AStarTileMap"
+      },
+      {
+        "title": "AStarTileMap path-planning branch",
+        "url": "https://github.com/ArcKnight01/AStarTileMap/tree/refactor_pathplanning"
+      },
+      {
+        "title": "Go2 Terrain-Aware Navigation",
+        "url": "/go2-terrain-navigation/"
+      }
     ]
   },
   {
