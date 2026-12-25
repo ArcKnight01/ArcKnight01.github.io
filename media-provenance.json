@@ -394,5 +394,54 @@
     "asset": "assets/husky-keyboard-flight-17s.jpg",
     "match": "Exact decoded source-video frame at 17 seconds, full native frame without cropping; JPEG export",
     "type": "Owner-approved Husky demonstration still"
+  },
+  {
+    "source": "Owner-provided Cornerstone Surveillance Robot album, April 2023",
+    "source_name": "Album photograph 1",
+    "asset": "assets/cornerstone-surveillance-01.webp",
+    "match": "Selected from shared project album; web-optimised, original aspect ratio retained",
+    "type": "owner-provided project photograph"
+  },
+  {
+    "source": "Owner-provided Cornerstone Surveillance Robot album, April 2023",
+    "source_name": "Album photograph 3",
+    "asset": "assets/cornerstone-surveillance-03.webp",
+    "match": "Selected from shared project album; web-optimised, original aspect ratio retained",
+    "type": "owner-provided project photograph"
+  },
+  {
+    "source": "Owner-provided Cornerstone Surveillance Robot album, April 2023",
+    "source_name": "Album photograph 4",
+    "asset": "assets/cornerstone-surveillance-04.webp",
+    "match": "Selected from shared project album; web-optimised, original aspect ratio retained",
+    "type": "owner-provided project photograph"
+  },
+  {
+    "source": "Owner-provided Cornerstone Surveillance Robot album, April 2023",
+    "source_name": "Album photograph 5",
+    "asset": "assets/cornerstone-surveillance-05.webp",
+    "match": "Selected from shared project album; web-optimised, original aspect ratio retained",
+    "type": "owner-provided project photograph"
+  },
+  {
+    "source": "Owner-provided Cornerstone Surveillance Robot album, April 2023",
+    "source_name": "Album photograph 6",
+    "asset": "assets/cornerstone-surveillance-06.webp",
+    "match": "Selected from shared project album; web-optimised, original aspect ratio retained",
+    "type": "owner-provided project photograph"
+  },
+  {
+    "source": "https://github.com/ArcKnight01/Project-Arcturus/blob/main/openmv/OpenMV_1/OpenMV/lettertemplate.bmp",
+    "source_name": "lettertemplate.bmp",
+    "asset": "assets/arcturus-lettertemplate.bmp",
+    "match": "Byte-exact original recovered template; SHA-256 f54b8ff3bff64f15a6ed15fc75e6e5d15305e9998ea7ef6ab27e1818bddfa7c3",
+    "type": "original project asset"
+  },
+  {
+    "source": "https://github.com/ArcKnight01/Project-Arcturus/blob/main/openmv/OpenMV_1/OpenMV/lettertemplate.bmp",
+    "source_name": "lettertemplate.bmp",
+    "asset": "assets/arcturus-lettertemplate.png",
+    "match": "Lossless PNG conversion; all 67 × 67 pixels verified identical",
+    "type": "browser-compatible project asset"
   }
 ]

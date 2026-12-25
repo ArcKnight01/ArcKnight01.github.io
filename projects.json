@@ -394,7 +394,9 @@
       "NU-Tron used a Raspberry Pi 4 running Python, a four-motor drivetrain, and a powered intake for collecting ping-pong balls. A PiCamera supported fiducial-marker recognition with AprilTags and OpenCV, while a BNO085 IMU supplied orientation information. We designed the chassis in Fusion 360.",
       "Robot design and vision",
       "Images from the Competition (Credit: Cambridge University)",
-      "Additional build photographs"
+      "Additional build photographs",
+      "Related project: Cornerstone Surveillance Robot",
+      "I later adapted software from the NU-London Robotics Club robot for my Cornerstone Surveillance Robot."
     ],
     "source": "1dGjd6sa80WisSREp3h-khTF6Il7iWnTkVhKQTP5HMMc",
     "references": [
@@ -405,6 +407,10 @@
       {
         "title": "UniBots UK official website",
         "url": "https://unibots.uk/"
+      },
+      {
+        "title": "Cornerstone Surveillance Robot",
+        "url": "/cornerstone-surveillance-robot/"
       }
     ],
     "skills": [
@@ -713,40 +719,118 @@
     "subtitle": "A first step into autonomy",
     "category": "Robotics",
     "route": "project-arcturus-personal-robot",
-    "summary": "Arduino Uno and OpenMV Python template tracking over UART with PID control, later adapted into a Raspberry Pi surveillance robot.",
+    "summary": "Arduino Uno and OpenMV Python template tracking over UART with PID control.",
     "paragraphs": [
       "Project Arcturus",
-      "Project Arcturus is a personal project that I started when I was a freshman in high school. I started it at the iDTech Coding and AI Academy, as part of the Autonomous and Self Driving Robotics Lab hosted at MIT. This was a two-week overnight robotics course, where I worked on building an Arduino robot from scratch with OpenMV machine vision capability, coding it with state machines and control systems such as PID controllers. Here, I gained my first \"true\" experience with Arduino and became adept at coding in C++, as well as Python (for the OpenMV camera). The OpenMV camera used a library to detect colors, patterns and objects. While the end goal was for it to follow a human being around, it used machine vision to track a bitmap template of the letter \"A\" and record its position. This data was transmitted to the Arduino through a protocol called UART (Universal Asynchronous Receiver/Transmitter). The robot used a state machine and ultrasonic sensing to detect obstacles, and adjusted its motors to follow the \"A\" using a Proportional-Integral-Derivative controller programmed and tuned from scratch!",
+      "Project Arcturus is a personal project that I started when I was a freshman in high school. I started it at the iDTech Coding and AI Academy, as part of the Autonomous and Self Driving Robotics Lab hosted at MIT. This was a two-week overnight robotics course, where I worked on building an Arduino robot from scratch with OpenMV machine vision capability, coding it with state machines and control systems such as PID controllers. Here, I gained my first \"true\" experience with Arduino and became adept at coding in C++, as well as Python (for the OpenMV camera). The OpenMV camera used a library to detect colors, patterns and objects. My original goal was to detect, track and follow people using machine vision. As an initial proof of concept, the robot tracked a bitmap template of the letter \"A\" and recorded its position. This data was transmitted to the Arduino through a protocol called UART (Universal Asynchronous Receiver/Transmitter). The robot used a state machine and ultrasonic sensing to detect obstacles, and adjusted its motors to follow the \"A\" using a Proportional-Integral-Derivative controller programmed and tuned from scratch!",
       "Tracking the letter A",
-      "The OpenMV camera ran template matching against a bitmap of the letter “A,” computed the target’s horizontal position and sent tracking data over UART to the Arduino Uno (RedBoard). I have retained the original Python and Arduino source revisions, including finalProject.py and the template bitmap, and intend to organize the original Version 1 code separately from the later Surveillance Robot project.",
-      "Following color",
-      "During my first year at Northeastern in London through NUBound, I expanded the idea for a Cornerstone project: a two-axis servo swivel, a legacy Raspberry Pi camera on a Pi 4B, ultrasonic range sensors and an L298N motor driver. The robot successfully followed the colour red. The later Surveillance Robot project adapted code from the NU-London Robotics Club robot; its Python repository is public.",
-      "Surveillance Robot source NU-London reference repository"
+      "The OpenMV camera ran template matching against a bitmap of the letter “A,” computed the target’s horizontal position and sent tracking data over UART to the Arduino Uno (RedBoard). The original Python and Arduino source revisions, including finalProject.py and the template bitmap, are now preserved in my public Project Arcturus repository.",
+      "Related project: Cornerstone Surveillance Robot",
+      "I revisited the concept in my 2023 Cornerstone Surveillance Robot, a separate Raspberry Pi project that also adapted software from the NU-London Robotics Club robot."
     ],
     "source": "1fzVyY66Hmqz2r9mMD9Igh2Ap84AjclCN35wluMpuurQ",
     "skills": [
-      "Python",
       "Computer vision",
-      "Raspberry Pi",
+      "OpenMV Camera",
+      "Arduino",
+      "Python",
+      "C++",
       "Embedded systems",
       "Robotics",
-      "OpenMV Camera",
-      "Linux"
+      "Control systems"
     ],
     "original_site_listing": {
       "title": "Project Arcturus (Personal Robotics Project)",
       "description": "This is a personal robotics project I started in my freshman year, and have continued to work on, even now, consisting of a Arduino UNO (Redboard), an OpenMV Camera programmed in Python communicating using UART, programmed to track a image template and follow it utilizing a PID controller."
     },
     "preview_description": [
-      "This is a personal robotics project I started in my freshman year, consisting of a Arduino UNO (Redboard), an OpenMV Camera programmed in Python communicating using UART, programmed to track a image template and follow it utilizing a PID controller. The later Raspberry Pi version became the Surveillance Robot project, adapted from the NU-London robotics code."
+      "This is a personal robotics project I started in my freshman year, consisting of an Arduino UNO (RedBoard) and an OpenMV camera programmed in Python, communicating using UART, to track an image template and follow it utilizing a PID controller."
     ],
-    "preview_description_source": "original listing (updated status and added version distinction)",
+    "preview_description_source": "Original listing, adapted to distinguish the original version from the separate Cornerstone project",
     "preview_skills": [
       "Computer vision",
       "OpenMV Camera",
-      "Embedded systems",
+      "Arduino",
       "Python",
-      "Raspberry Pi"
+      "C++"
+    ],
+    "references": [
+      {
+        "title": "Project Arcturus source code",
+        "url": "https://github.com/ArcKnight01/Project-Arcturus"
+      },
+      {
+        "title": "Cornerstone Surveillance Robot",
+        "url": "/cornerstone-surveillance-robot/"
+      },
+      {
+        "title": "NU-Tron · NU-London Robotics Club",
+        "url": "/unibots-uk-2023/"
+      }
+    ]
+  },
+  {
+    "id": "cornerstone-surveillance-robot",
+    "title": "Cornerstone Surveillance Robot",
+    "subtitle": "Northeastern University London · Cornerstone · Spring 2023",
+    "category": "Robotics",
+    "route": "cornerstone-surveillance-robot",
+    "summary": "Raspberry Pi 4B mobile robot with a two-axis camera mount, ultrasonic sensing and colour tracking, developed for Cornerstone in 2023.",
+    "paragraphs": [
+      "Northeastern University London · Cornerstone · Spring 2023",
+      "Cornerstone Surveillance Robot",
+      "During my first year at Northeastern in London through NUBound, I worked with Sergio Loza and John O'Donnel on a Cornerstone Surveillance Robot, building on the ideas I explored in Project Arcturus. The robot was programmed in Python on a Raspberry Pi 4B using a legacy PiCamera.",
+      "Hardware and colour tracking",
+      "The robot used a two-axis servo swivel for its camera, ultrasonic range sensors and an L298N motor driver. It successfully followed the colour red.",
+      "The software was adapted from our NU-London Robotics Club robot repository, with separate modules for image processing, camera mount control, drive motors and ultrasonic sensing.",
+      "Robot photographs",
+      "Views of the complete Cornerstone prototype and its onboard components, April 2023.",
+      "Related projects",
+      "This project is related to my earlier Arduino and OpenMV Project Arcturus and the NU-Tron robot from the Northeastern University London Robotics Club."
+    ],
+    "source": "1ML0lfyg1oeek5ebiCnXkE9Hq5VGbUJaaplQtzMsghCQ",
+    "skills": [
+      "Raspberry Pi",
+      "Python",
+      "Computer vision",
+      "OpenCV",
+      "Embedded systems",
+      "Robotics",
+      "Linux",
+      "Hardware integration",
+      "Sensor integration",
+      "Control systems"
+    ],
+    "preview_skills": [
+      "Raspberry Pi",
+      "Python",
+      "Computer vision",
+      "OpenCV",
+      "Embedded systems"
+    ],
+    "preview_description": [
+      "During my first year at Northeastern in London through NUBound, I worked with Sergio Loza and John O'Donnel on a Cornerstone Surveillance Robot, building on the ideas I explored in Project Arcturus. The robot was programmed in Python on a Raspberry Pi 4B using a legacy PiCamera.",
+      "The robot used a two-axis servo swivel for its camera, ultrasonic range sensors and an L298N motor driver. It successfully followed the colour red.",
+      "The software was adapted from our NU-London Robotics Club robot repository, with separate modules for image processing, camera mount control, drive motors and ultrasonic sensing."
+    ],
+    "preview_description_source": "Owner-approved split from Project Arcturus; existing portfolio and public Cornerstone source repository",
+    "references": [
+      {
+        "title": "Surveillance Robot source code",
+        "url": "https://github.com/ArcKnight01/Northeastern-University-CoE-Final-Project-Surveillance-Robot"
+      },
+      {
+        "title": "NU-London reference repository",
+        "url": "https://github.com/ArcKnight01/NURobotics-London-Robot"
+      },
+      {
+        "title": "Project Arcturus",
+        "url": "/project-arcturus-personal-robot/"
+      },
+      {
+        "title": "NU-Tron · NU-London Robotics Club",
+        "url": "/unibots-uk-2023/"
+      }
     ]
   },
   {

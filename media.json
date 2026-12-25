@@ -283,10 +283,39 @@
     "images": [
       {
         "src": "assets/project-arcturus-personal-robot-0.webp",
-        "alt": "project arcturus personal robot project photograph"
+        "alt": "Project Arcturus project"
+      },
+      {
+        "src": "assets/arcturus-build.webp",
+        "alt": "OpenMV and Arduino assembly"
+      },
+      {
+        "src": "assets/arcturus-openmv.webp",
+        "alt": "OpenMV template tracking"
+      },
+      {
+        "src": "assets/arcturus-board.webp",
+        "alt": "Wiring and controller board"
+      },
+      {
+        "src": "assets/arcturus-lettertemplate.png",
+        "alt": "Original 67 × 67 pixel letter A bitmap used for OpenMV template matching"
       }
     ],
-    "links": []
+    "links": [
+      {
+        "url": "https://github.com/ArcKnight01/Project-Arcturus",
+        "title": "Project Arcturus source code"
+      },
+      {
+        "url": "/cornerstone-surveillance-robot/",
+        "title": "Cornerstone Surveillance Robot"
+      },
+      {
+        "url": "/assets/arcturus-lettertemplate.bmp",
+        "title": "Download original letter template (BMP)"
+      }
+    ]
   },
   "nuwave": {
     "images": [],
@@ -589,6 +618,44 @@
       {
         "title": "Project 2 demo",
         "url": "https://youtu.be/Qbv0InoEb-Y"
+      }
+    ]
+  },
+  "cornerstone-surveillance-robot": {
+    "images": [
+      {
+        "src": "assets/arcturus-v2.webp",
+        "alt": "Cornerstone Surveillance Robot with its two-axis camera mount"
+      },
+      {
+        "src": "assets/cornerstone-surveillance-01.webp",
+        "alt": "Side view of the four-wheel chassis and wired electronics"
+      },
+      {
+        "src": "assets/cornerstone-surveillance-03.webp",
+        "alt": "Three-quarter view of the robot and camera mount"
+      },
+      {
+        "src": "assets/cornerstone-surveillance-04.webp",
+        "alt": "Integrated Raspberry Pi and camera assembly"
+      },
+      {
+        "src": "assets/cornerstone-surveillance-05.webp",
+        "alt": "Front view of the camera swivel and ultrasonic sensors"
+      },
+      {
+        "src": "assets/cornerstone-surveillance-06.webp",
+        "alt": "Overhead view of the electronics and four-wheel drivetrain"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://github.com/ArcKnight01/Northeastern-University-CoE-Final-Project-Surveillance-Robot",
+        "title": "Surveillance Robot source code"
+      },
+      {
+        "url": "https://github.com/ArcKnight01/NURobotics-London-Robot",
+        "title": "NU-London reference repository"
       }
     ]
   }
