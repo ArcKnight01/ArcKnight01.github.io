@@ -35,9 +35,9 @@
 </section>
 <section class="chapter paired">
 <div class="story">
-<h2>Two control loops</h2>
-<p>Our nonlinear model predictive controller used OCS2 to plan body motion and contact forces over a 0.75-second horizon. The 100 Hz setting is the nominal update target, not the measured solve rate; the controller uses the current available policy between solves.</p>
-<p>At 200 Hz, the whole-body controller used Pinocchio dynamics and qpOASES to turn that plan into joint torques while respecting friction, contact and actuator limits.</p></div>
+<h2>Terrain-aware NMPC and whole-body control</h2>
+<p>Our centroidal NMPC used OCS2's multiple-shooting sequential quadratic programming (SQP) formulation, solved using HPIPM, to optimize predicted body motion, contact forces and joint velocities over a 0.75-second horizon. The nominal MPC update target was 100 Hz, with the latest available policy evaluated between solves. Terrain-aware reference tracking and contact constraints accounted for the planned footholds and surface geometry.</p>
+<p>The custom whole-body controller formulated a weighted quadratic program (QP) using the floating-base rigid-body model from Pinocchio. At a nominal 200 Hz, qpOASES computed joint torques by tracking the NMPC policy while accounting for full-body dynamics, friction, contact and actuator constraints.</p></div>
 <figure class="shot"><a href="/assets/go2-waypoints.webp?v=legend-20261224"><img alt="Sixteen-waypoint loop · simulated and estimated trajectories" height="1610" loading="lazy" src="/assets/go2-waypoints.webp?v=legend-20261224" width="1442"/><span aria-hidden="true">Sixteen-waypoint loop · simulated and estimated trajectories</span></a></figure>
 </section>
 <section class="chapter paired">
