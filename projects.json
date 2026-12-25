@@ -683,9 +683,9 @@
     "summary": "A modified RC ProBoat with Arduino Mega, wind sensing and sail/rudder control for semi-autonomous and autonomous sailing.",
     "paragraphs": [
       "Robosail Autonomous Sail Boat",
-      "RoboSail is a project I worked on in my junior year of high school for my Robotics & Engineering III course under Mr. O'Connor.",
-      "The robot was built using an RC ProBoat as a base, which I modified with an Arduino Mega connected to a servo winch to open and close the sail, a servo motor to rotate the rudder and change the robot's direction, an RC receiver for manual control that could override the autonomous program, and a wind-vane sensor with a custom 3D-printed wind vane to detect wind direction. Using the wind-vane data, I worked on two programs: a semi-autonomous program that positions the sail to optimize propulsion based on the wind direction, and a fully autonomous program to have the robot follow the wind. The original design also considered wind-speed sensing.",
-      "I encountered several problems with the RC receiver connecting and disconnecting, and had to find a way to attach the wind vane securely without obstructing it with the sail. I was particularly pleased with my progress on the robot and the code I wrote for it to follow the wind.",
+      "The RoboSail robot is a project I worked on in my junior year of high school for my Robotics & Engineering III course under Mr. O'Connor.",
+      "The robot was built using an RC ProBoat as a base, which was modified to use an Arduino Mega connected to a servo winch to open and close a sail, a servo motor to rotate a rudder (to change the direction of the robot), an RC receiver to take in manual input from an RC controller (which would override the autonomous program), and finally a wind vane sensor with a custom 3D-printed wind vane to detect the direction of the wind. Using the sensory data from the wind vane, I worked on two programs: a semi-autonomous program that positions the sail autonomously in the optimum direction based on the wind to have the best propulsion, and a fully autonomous program to have the robot follow the wind. The original design also considered wind-speed sensing.",
+      "I encountered a lot of mechanical problems with the RC receiver not connecting or disconnecting, and had to solve the issue of attaching the wind vane optimally so that it would be secure yet not obstructed by the sail. I really liked my progress with the robot, and the code I wrote for the robot to follow the wind.",
       "I unfortunately lost the code for this project. However, it was based on this repository:"
     ],
     "source": "1rEVPhc6jKl5vzOA9VxUVbJJCu0PwOJlbCy-htRIxPCA",
@@ -850,10 +850,10 @@
     "summary": "Thruster, attachment, and early gripper CAD for the Northeastern MATE ROV team.",
     "paragraphs": [
       "NUWave",
-      "I joined the NURobotics Club MATE robotics team, “NUWave,” at the beginning of my second year. As a member of the mechanical team, I worked on SolidWorks models for various attachments and parts for the robot’s assemblies.",
-      "In the first semester of my second year, I worked on a smaller side project for this, creating a simpler ROV from scratch, working on waterproofing the motors, wiring and soldering them, and 3D printing parts to create a robot that can collect objects underwater.",
+      "I joined the NURobotics Club MATE robotics team, NUWave, at the beginning of my second year. As a member of the mechanical team, I worked on SolidWorks models for attachments and parts of the robot's assemblies.",
+      "During the first semester of my second year, I worked on a smaller side project, building a simpler remotely operated vehicle (ROV) from scratch. I worked on waterproofing, wiring and soldering the motors, as well as 3D printing parts for a robot designed to collect objects underwater.",
       "Mechanical design",
-      "My work focused on CAD: modelling a thruster, designing attachments and developing an early gripper design. The MATE competition tasks student teams with building remotely operated vehicles for underwater missions; the manipulator and propulsion designs were where I put my mechanical engineering to work."
+      "The MATE competition challenges student teams to build remotely operated vehicles for underwater missions. My work focused on the manipulator and propulsion systems, modelling a thruster, designing attachments and developing an early gripper design in CAD."
     ],
     "source": "13P_U-UFiXj10RK04Ai57Sw9_ZhnJFgk5XwRPuR63Hmg",
     "skills": [
@@ -866,9 +866,9 @@
       "description": "Mechanical Team - this is a dud, will be updated soon!"
     },
     "preview_description": [
-      "I joined the NURobotics Club MATE robotics team, “NUWave,” at the beginning of my second year. As a member of the mechanical team, I worked on SolidWorks models for various attachments and parts for the robot’s assemblies.",
-      "In the first semester of my second year, I worked on a smaller side project for this, creating a simpler ROV from scratch, working on waterproofing the motors, wiring and soldering them, and 3D printing parts to create a robot that can collect objects underwater.",
-      "My work focused on CAD: modelling a thruster, designing attachments and developing an early gripper design. The MATE competition tasks student teams with building remotely operated vehicles for underwater missions; the manipulator and propulsion designs were where I put my mechanical engineering to work."
+      "I joined the NURobotics Club MATE robotics team, NUWave, at the beginning of my second year. As a member of the mechanical team, I worked on SolidWorks models for attachments and parts of the robot's assemblies.",
+      "During the first semester of my second year, I worked on a smaller side project, building a simpler remotely operated vehicle (ROV) from scratch. I worked on waterproofing, wiring and soldering the motors, as well as 3D printing parts for a robot designed to collect objects underwater.",
+      "The MATE competition challenges student teams to build remotely operated vehicles for underwater missions. My work focused on the manipulator and propulsion systems, modelling a thruster, designing attachments and developing an early gripper design in CAD."
     ],
     "preview_description_source": "current detailed page (original listing was a stub)",
     "preview_skills": [
@@ -889,14 +889,14 @@
       "ARM-adillo",
       "Making a robot backflip",
       "Project: ARM-adillo Backflipping Robot",
-      "This is a project that I worked on in the beginning of my senior year of high school. In this project, I was constrined to using a Tetris Prizm Arduino MEGA 2560, two powerful Torque-nado DC motors, two simple servo motors, and an array of metal parts, screws and bolts, to assemble a robot that could successfuly and precisely do a back flip. At first, this project seemed IMPOSSIBLE, but I pursued my goals relentlessly. The motors seemed too weak, the robot wasn't able to propel itself off the ground, sometimes it rotated to one side or another. Eventually though, through knowledge of physics and torque, and making many changes to the robot, I eventually succeeded.",
+      "This is a project that I worked on at the beginning of my senior year of high school. In this project, I was constrained to using a TETRIX PRIZM Arduino Mega 2560, two powerful TorqueNADO DC motors, two simple servo motors, and an array of metal parts, screws, and bolts to assemble a robot that could successfully and precisely do a backflip. At first, this project seemed IMPOSSIBLE, but I pursued my goals relentlessly. The motors seemed too weak; the robot wasn't able to propel itself off the ground, and sometimes it rotated to one side or another. Eventually, though, through knowledge of physics and torque, and making many changes to the robot, I succeeded.",
       "More Images",
       "These are images I took of various stages of the ARM-adillo robot's development before settling on the final design.",
       "Success!",
       "Watch ARM-adillo do a backflip. Although not very heavy in terms of coding, designing this robot to do so was an interesting engineering challenge!",
       "View More Projects",
       "Mechanism and iteration",
-      "Two Torque-nado DC motors drove the long arms that pushed the robot off the ground. Smaller servo-driven arms caught the robot and lowered it after the flip. Iteration focused on gearbox alignment and motor timing so that the two sides moved together."
+      "Two TorqueNADO DC motors drove the long arms that pushed the robot off the ground. Smaller servo-driven arms caught the robot and lowered it after the flip. Iteration focused on gearbox alignment and motor timing so that the two sides moved together."
     ],
     "source": "1gYqKmcrRdTPsawlEhDs1DKkWMg7ns9oPybnVcPXBEVM",
     "references": [
@@ -918,7 +918,7 @@
       "description": "This is a robotics project I worked on in my senior year of highschool, where I tried and succeeded in a making a robot that could complete a backflip precisely, and accurately."
     },
     "preview_description": [
-      "This is a robotics project I worked on in my senior year of highschool, where I tried and succeeded in a making a robot that could complete a backflip precisely, and accurately."
+      "This is a robotics project I worked on in my senior year of high school, where I tried and succeeded in making a robot that could complete a backflip precisely and accurately."
     ],
     "preview_description_source": "original listing (verbatim)",
     "preview_skills": [
