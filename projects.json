@@ -5,7 +5,7 @@
     "subtitle": "EECE5554 — Robot Sensing and Navigation",
     "category": "Robotics",
     "route": null,
-    "summary": "A ridge can look like a shortcut on a flat map. Could our quadruped find a route around it using only the terrain it could see? We tested two elevation mappers on the same six goals in Gazebo.",
+    "summary": "For EECE 5554 Robot Sensing and Navigation, we developed a terrain-aware navigation stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating probabilistic elevation mapping, traversability estimation, A* path planning and trajectory tracking. We evaluated a custom C++/CUDA elevation mapper against the elevation_mapping_cupy baseline on a six-goal rough-terrain course, and investigated the effect of traversability weights on route selection in an eleven-goal maze.",
     "sections": [
       {
         "heading": "From a point cloud to a route",
@@ -59,7 +59,7 @@
       "FAST-LIO"
     ],
     "preview_description": [
-      "A ridge can look like a shortcut on a flat map. Could our quadruped find a route around it using only the terrain it could see? We tested two elevation mappers on the same six goals in Gazebo.",
+      "For EECE 5554 Robot Sensing and Navigation, we developed a terrain-aware navigation stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating probabilistic elevation mapping, traversability estimation, A* path planning and trajectory tracking. We evaluated a custom C++/CUDA elevation mapper against the elevation_mapping_cupy baseline on a six-goal rough-terrain course, and investigated the effect of traversability weights on route selection in an eleven-goal maze.",
       "Corinne Belanger, William Chu, Jacob Sullivan and I built the navigation stack in ROS 2 Jazzy at Northeastern. My work connected the system diagrams and equations to the interfaces between the mapper, planner and follower.",
       "We used FAST-LIO to estimate the robot’s pose. The mapper combined that pose with simulated D435 depth and L1 lidar measurements to update a rolling grid of height, uncertainty and traversability.",
       "A clear centerline can still leave a foot on a steep slope. We evaluated the four-foot footprint at each heading. A* weighed distance against terrain cost and rejected moves that put a foot on unsafe ground."
