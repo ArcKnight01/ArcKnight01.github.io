@@ -83,7 +83,7 @@
     "sections": [
       {
         "heading": "From a route to twelve joints",
-        "text": "Andrew Schwebel, Matt Geisel and I built a hierarchical controller for the simulated Unitree Go2. My work connected the control equations, architecture diagrams and ROS 2 interfaces with the companion navigation stack.\n\nA contact-aided extended Kalman filter combined the IMU, joint kinematics and foot contacts. A planted foot gave the estimator a reference for how the body moved above it."
+        "text": "Andrew Schwebel, Matt Geisel and I developed a hierarchical locomotion and control stack for the simulated Unitree Go2. My work encompassed the system architecture, mathematical formulation, software development and integration of the state estimator, locomotion reference, NMPC and WBC with our companion navigation stack.\n\nOur custom contact-aided error-state Kalman filter (ESKF) fused inertial measurements with joint kinematics and foot-contact information to estimate the robot's base pose and velocity. We also incorporated FAST-LIO odometry corrections to mitigate accumulated drift."
       },
       {
         "heading": "Choosing the next foothold",
@@ -135,8 +135,8 @@
     ],
     "preview_description": [
       "For EECE 5550 Mobile Robotics, we developed a modular, terrain-aware locomotion stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating contact-aided state estimation, gait and foothold planning, centroidal nonlinear model predictive control (NMPC) and whole-body control (WBC). We evaluated our custom controller against a hybrid implementation and the Legubiao baseline on a 16-waypoint rough-terrain course.",
-      "Andrew Schwebel, Matt Geisel and I built a hierarchical controller for the simulated Unitree Go2. My work connected the control equations, architecture diagrams and ROS 2 interfaces with the companion navigation stack.",
-      "A contact-aided extended Kalman filter combined the IMU, joint kinematics and foot contacts. A planted foot gave the estimator a reference for how the body moved above it.",
+      "Andrew Schwebel, Matt Geisel and I developed a hierarchical locomotion and control stack for the simulated Unitree Go2. My work encompassed the system architecture, mathematical formulation, software development and integration of the state estimator, locomotion reference, NMPC and WBC with our companion navigation stack.",
+      "Our custom contact-aided error-state Kalman filter (ESKF) fused inertial measurements with joint kinematics and foot-contact information to estimate the robot's base pose and velocity. We also incorporated FAST-LIO odometry corrections to mitigate accumulated drift.",
       "The gait schedule determined which feet were supporting the body and which were in swing. The foothold planner started with a nominal landing point and evaluated nearby terrain, penalizing edges and large mid-swing changes."
     ],
     "preview_description_source": "current detailed project description (new project)",
