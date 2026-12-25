@@ -86,8 +86,8 @@
         "text": "Andrew Schwebel, Matt Geisel and I developed a hierarchical locomotion and control stack for the simulated Unitree Go2. My work encompassed the system architecture, mathematical formulation, software development and integration of the state estimator, locomotion reference, NMPC and WBC with our companion navigation stack.\n\nOur custom contact-aided error-state Kalman filter (ESKF) fused inertial measurements with joint kinematics and foot-contact information to estimate the robot's base pose and velocity. We also incorporated FAST-LIO odometry corrections to mitigate accumulated drift."
       },
       {
-        "heading": "Choosing the next foothold",
-        "text": "The gait schedule determined which feet were supporting the body and which were in swing. The foothold planner started with a nominal landing point and evaluated nearby terrain, penalizing edges and large mid-swing changes.\n\nA late change to the landing point could leave too little time for the foot to reach it. The swing reference and contact schedule had to agree with the controller’s timing."
+        "heading": "Terrain-aware locomotion reference",
+        "text": "The locomotion reference generated the desired body motion, gait schedule and planned footholds. The terrain-aware foothold planner refined nominal touchdown positions using the elevation map, evaluating candidate footholds based on terrain geometry and feasibility while limiting abrupt changes during swing. The resulting foothold and body references informed the NMPC, with the contact schedule coordinating stance and swing trajectories."
       },
       {
         "heading": "Two control loops",
@@ -137,7 +137,7 @@
       "For EECE 5550 Mobile Robotics, we developed a modular, terrain-aware locomotion stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating contact-aided state estimation, gait and foothold planning, centroidal nonlinear model predictive control (NMPC) and whole-body control (WBC). We evaluated our custom controller against a hybrid implementation and the Legubiao baseline on a 16-waypoint rough-terrain course.",
       "Andrew Schwebel, Matt Geisel and I developed a hierarchical locomotion and control stack for the simulated Unitree Go2. My work encompassed the system architecture, mathematical formulation, software development and integration of the state estimator, locomotion reference, NMPC and WBC with our companion navigation stack.",
       "Our custom contact-aided error-state Kalman filter (ESKF) fused inertial measurements with joint kinematics and foot-contact information to estimate the robot's base pose and velocity. We also incorporated FAST-LIO odometry corrections to mitigate accumulated drift.",
-      "The gait schedule determined which feet were supporting the body and which were in swing. The foothold planner started with a nominal landing point and evaluated nearby terrain, penalizing edges and large mid-swing changes."
+      "The locomotion reference generated the desired body motion, gait schedule and planned footholds. The terrain-aware foothold planner refined nominal touchdown positions using the elevation map, evaluating candidate footholds based on terrain geometry and feasibility while limiting abrupt changes during swing. The resulting foothold and body references informed the NMPC, with the contact schedule coordinating stance and swing trajectories."
     ],
     "preview_description_source": "current detailed project description (new project)",
     "preview_skills": [

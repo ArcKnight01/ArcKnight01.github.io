@@ -28,9 +28,9 @@
 </section>
 <section class="chapter paired">
 <div class="story">
-<h2>Choosing the next foothold</h2>
-<p>The gait schedule determined which feet were supporting the body and which were in swing. The foothold planner started with a nominal landing point and evaluated nearby terrain, penalizing edges and large mid-swing changes.</p>
-<p>A late change to the landing point could leave too little time for the foot to reach it. The swing reference and contact schedule had to agree with the controller’s timing.</p></div>
+<h2>Terrain-aware locomotion reference</h2>
+<p>The locomotion reference generated the desired body motion, gait schedule and planned footholds. The terrain-aware foothold planner refined nominal touchdown positions using the elevation map, evaluating candidate footholds based on terrain geometry and feasibility while limiting abrupt changes during swing. The resulting foothold and body references informed the NMPC, with the contact schedule coordinating stance and swing trajectories.</p>
+</div>
 <figure class="shot"><a href="/assets/go2-footholds.webp"><img alt="Locomotion reference · gait, footholds and swing trajectories" height="765" loading="lazy" src="/assets/go2-footholds.webp" width="2200"/><span aria-hidden="true">Locomotion reference · gait, footholds and swing trajectories</span></a></figure>
 </section>
 <section class="chapter paired">
