@@ -161,12 +161,12 @@
         "text": "Our design explored adjustable center of gravity, track width and wheelbase. The completed prototype used a two-axis sliding rail with interchangeable weight baskets for mass distribution, plus custom wheel spacers for track width. A telescoping wheelbase was investigated but was not part of the demonstrated minimum viable prototype.\n\nWe evaluated alternative mechanical designs using a Pugh matrix, iterated 3D-printed components after early mechanical failures and used finite-element analysis to assess the rail and spacer designs."
       },
       {
-        "heading": "Instrumenting the car",
-        "text": "My work focused on the onboard data-acquisition and state-estimation software. A Raspberry Pi 4B received acceleration and orientation from a BNO055 IMU; an Arduino Nano measured the steering receiver’s pulse width in parallel with the original servo signal. This retained manual RC control while recording steering input.\n\nThe optional GPS HAT provided position observations via GNSS. The electronics were tested individually before being integrated with the modified chassis."
+        "heading": "Data acquisition and instrumentation",
+        "text": "My primary contribution was developing onboard telemetry and state-estimation software. A Raspberry Pi 4B acquired acceleration and orientation measurements from a BNO055 9-DOF absolute orientation IMU, while an Arduino Nano measured the steering receiver's pulse width without interfering with manual RC control. The software recorded sensor measurements, steering inputs and estimated vehicle motion for subsequent analysis. An optional GPS HAT was explored as an additional position-measurement source."
       },
       {
-        "heading": "From measurements to motion",
-        "text": "I wrote Python software to calibrate and filter the IMU measurements, transform them to the appropriate frame and integrate acceleration and velocity using the measured time step. The runtime logs telemetry to CSV for plotting and 3D trajectory animation.\n\nI also implemented an experimental extended Kalman filter for GPS/IMU fusion. The final repository recommends the tested IMU-only dead-reckoning mode: consumer GNSS accuracy and residual acceleration bias made accurate absolute localization an unresolved limitation."
+        "heading": "Odometry and sensor fusion",
+        "text": "I developed Python software to calibrate and filter inertial measurements, transform acceleration into the appropriate coordinate frame, and numerically integrate acceleration and velocity using the measured time step to estimate the car's motion. I implemented an experimental extended Kalman filter for GPS and IMU sensor fusion, as well as CSV logging, telemetry plots and 3D trajectory visualization. The final tested configuration used IMU-only dead reckoning; GNSS accuracy and integration drift remained limitations."
       },
       {
         "heading": "Testing the final prototype",
@@ -199,7 +199,7 @@
     "preview_description": [
       "For our Northeastern Mechanical Engineering Capstone, Team 15 designed and developed a mass-adjustable, instrumented RC race car to investigate and visualize vehicle load transfer and its effects on handling. The platform used a modified Traxxas chassis with adjustable center of mass and track width, with an adjustable wheelbase explored during the design phase. It was intended as a teaching platform for ME 4690, Fundamentals of High-Performance Road Vehicle Dynamics.",
       "Our design explored adjustable center of gravity, track width and wheelbase. The completed prototype used a two-axis sliding rail with interchangeable weight baskets for mass distribution, plus custom wheel spacers for track width. A telescoping wheelbase was investigated but was not part of the demonstrated minimum viable prototype.",
-      "My work focused on the onboard data-acquisition and state-estimation software. A Raspberry Pi 4B received acceleration and orientation from a BNO055 IMU; an Arduino Nano measured the steering receiver’s pulse width in parallel with the original servo signal. This retained manual RC control while recording steering input."
+      "My primary contribution was developing onboard telemetry and state-estimation software. A Raspberry Pi 4B acquired acceleration and orientation measurements from a BNO055 9-DOF absolute orientation IMU, while an Arduino Nano measured the steering receiver's pulse width without interfering with manual RC control. The software recorded sensor measurements, steering inputs and estimated vehicle motion for subsequent analysis. An optional GPS HAT was explored as an additional position-measurement source."
     ],
     "preview_description_source": "current detailed project description (new project)",
     "preview_skills": [
