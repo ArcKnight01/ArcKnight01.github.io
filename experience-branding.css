@@ -1,14 +1,15 @@
 /* Experience organisation branding: keep the original aspect ratio and identity. */
-.experience-org-heading{display:flex;align-items:center;gap:18px;flex-wrap:wrap;min-width:0}
-.experience-org-heading h1,.experience-org-heading h3{flex:1 1 180px;min-width:0}
-.experience-org-logo{display:flex;align-items:center;justify-content:center;flex:0 0 auto;width:clamp(88px,20vw,142px);height:88px;padding:8px;border-radius:10px;border:1px solid #ffffff20;background:#15151a;overflow:hidden;text-decoration:none}
+.experience-org-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:nowrap;min-width:0}
+.experience-org-heading h1,.experience-org-heading h3{order:1;flex:1 1 0;min-width:0;overflow-wrap:anywhere}
+.experience-org-logo{order:2;margin-left:auto;display:flex;align-items:center;justify-content:center;flex:0 0 auto;width:clamp(88px,20vw,142px);height:88px;padding:8px;border-radius:10px;border:1px solid #ffffff20;background:#15151a;overflow:hidden;text-decoration:none}
 .experience-org-logo img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain}
 .experience-org-logo--light{background:#f8f8f8}
+.experience-org-logo--light img{object-fit:cover}
 .experience-org-logo--round{width:88px;padding:0;border:none;border-radius:50%;background:transparent}
 .experience-org-logo--round img{border-radius:50%;object-fit:cover}
 .experience-org-logo--wide{width:clamp(112px,24vw,168px)}
 .experience-row .experience-org-heading{gap:12px;flex-wrap:nowrap}
-.experience-row .experience-org-heading h3{flex:1 1 auto;margin:0}
+.experience-row .experience-org-heading h3{flex:1 1 0;margin:0}
 .experience-row .experience-org-logo{width:84px;height:56px;padding:5px}
 .experience-row .experience-org-logo--round{width:56px;padding:0}
 .experience-row .experience-org-logo--wide{width:104px}
