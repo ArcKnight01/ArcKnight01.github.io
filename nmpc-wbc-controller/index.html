@@ -42,16 +42,14 @@
 </section>
 <section class="chapter paired">
 <div class="story">
-<h2>How far did the robot drift?</h2>
-<p>Our controller and the Legubiao baseline both reached all sixteen waypoints in the three runs used for each mean. Our mean loop time was 99.3 seconds versus 133.6 seconds for the baseline. RMS cross-track error went from 1.00 m to 0.41 m.</p>
-<p>The hybrid paired our locomotion reference with the baseline controller. It stalled in every run, averaging 2.67 waypoints. The report excludes two additional attempts from the means. Our robot fell after four waypoints in one, and the baseline stopped after three in the other.</p></div>
+<h2>Experimental results</h2>
+<p>Our custom controller and the Legubiao baseline each completed all 16 waypoints in the three runs included in their reported means. The custom controller completed the course in 99.3 s compared with 133.6 s for the baseline (26% faster), reducing RMS cross-track error from 1.00 m to 0.41 m. The hybrid implementation, which paired our locomotion reference with the baseline controller, stalled in all three runs, averaging 2.67 waypoints. Two additional attempts were excluded from the reported means: the custom controller fell after four waypoints in one attempt, and the baseline stopped after three in another.</p></div>
 <figure class="shot"><a href="/assets/go2-drift.webp"><img alt="Lateral drift and goals passed · three-run comparison" height="1618" loading="lazy" src="/assets/go2-drift.webp" width="1792"/><span aria-hidden="true">Lateral drift and goals passed · three-run comparison</span></a></figure>
 </section>
 <section class="chapter paired">
 <div class="story">
-<h2>When a stationary robot turns</h2>
-<p>Even at rest, the simulated gyro’s yaw-rate signal alternated sign every millisecond. A small bias accumulated into about one degree of heading drift per second. We fused FAST-LIO corrections into the estimator to reduce that drift.</p>
-<p>In a single diagnostic run, we supplied simulator ground truth for odometry and foothold heights. The loop took 92.4 seconds with 0.10 m RMS cross-track error. That run shows how much the controller depended on the quality of its inputs.</p></div>
+<h2>State estimation and limitations</h2>
+<p>Position drift remained a limitation because absolute position and yaw cannot be observed from leg kinematics and inertial measurements alone. FAST-LIO corrections reduced yaw drift, although localization on featureless terrain remained challenging. A single diagnostic run using simulator ground-truth odometry and foothold heights completed the course in 92.4 s, with 0.10 m RMS cross-track error. Because both inputs changed, this comparison demonstrates the combined influence of input accuracy rather than isolating either source of error.</p></div>
 <figure class="shot"><a href="/assets/go2-yaw.webp"><img alt="Estimated and simulated body yaw over the loop" height="1163" loading="lazy" src="/assets/go2-yaw.webp" width="1792"/><span aria-hidden="true">Estimated and simulated body yaw over the loop</span></a></figure>
 </section>
 <section class="chapter wide">
