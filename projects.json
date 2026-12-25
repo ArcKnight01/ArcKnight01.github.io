@@ -8,8 +8,8 @@
     "summary": "For EECE 5554 Robot Sensing and Navigation, we developed a terrain-aware navigation stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating probabilistic elevation mapping, traversability estimation, A* path planning and trajectory tracking. We evaluated a custom C++/CUDA elevation mapper against the elevation_mapping_cupy baseline on a six-goal rough-terrain course, and investigated the effect of traversability weights on route selection in an eleven-goal maze.",
     "sections": [
       {
-        "heading": "From a point cloud to a route",
-        "text": "Corinne Belanger, William Chu, Jacob Sullivan and I built the navigation stack in ROS 2 Jazzy at Northeastern. My work connected the system diagrams and equations to the interfaces between the mapper, planner and follower.\n\nWe used FAST-LIO to estimate the robot’s pose. The mapper combined that pose with simulated D435 depth and L1 lidar measurements to update a rolling grid of height, uncertainty and traversability."
+        "heading": "Probabilistic elevation mapping and system architecture",
+        "text": "Corinne Belanger, William Chu, Jacob Sullivan and I developed the navigation stack in ROS 2 Jazzy at Northeastern. My work encompassed software architecture, mathematical formulation, development and integration of the elevation mapper, traversability costmap, A* path planner and trajectory follower, alongside the companion locomotion controller.\n\nUsing the estimated robot pose and point clouds from the simulated Intel RealSense D435 and Unitree L1 LiDAR, our custom mapper transformed observations into a gravity-aligned rolling elevation grid. A per-cell Kalman filtering approach fused height measurements and their uncertainties, while derived terrain geometry and traversability layers informed navigation. FAST-LIO provided LiDAR-inertial odometry to support state estimation and mapping."
       },
       {
         "heading": "Can all four feet land?",
@@ -60,8 +60,8 @@
     ],
     "preview_description": [
       "For EECE 5554 Robot Sensing and Navigation, we developed a terrain-aware navigation stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating probabilistic elevation mapping, traversability estimation, A* path planning and trajectory tracking. We evaluated a custom C++/CUDA elevation mapper against the elevation_mapping_cupy baseline on a six-goal rough-terrain course, and investigated the effect of traversability weights on route selection in an eleven-goal maze.",
-      "Corinne Belanger, William Chu, Jacob Sullivan and I built the navigation stack in ROS 2 Jazzy at Northeastern. My work connected the system diagrams and equations to the interfaces between the mapper, planner and follower.",
-      "We used FAST-LIO to estimate the robot’s pose. The mapper combined that pose with simulated D435 depth and L1 lidar measurements to update a rolling grid of height, uncertainty and traversability.",
+      "Corinne Belanger, William Chu, Jacob Sullivan and I developed the navigation stack in ROS 2 Jazzy at Northeastern. My work encompassed software architecture, mathematical formulation, development and integration of the elevation mapper, traversability costmap, A* path planner and trajectory follower, alongside the companion locomotion controller.",
+      "Using the estimated robot pose and point clouds from the simulated Intel RealSense D435 and Unitree L1 LiDAR, our custom mapper transformed observations into a gravity-aligned rolling elevation grid. A per-cell Kalman filtering approach fused height measurements and their uncertainties, while derived terrain geometry and traversability layers informed navigation. FAST-LIO provided LiDAR-inertial odometry to support state estimation and mapping.",
       "A clear centerline can still leave a foot on a steep slope. We evaluated the four-foot footprint at each heading. A* weighed distance against terrain cost and rejected moves that put a foot on unsafe ground."
     ],
     "preview_description_source": "current detailed project description (new project)",
