@@ -191,7 +191,9 @@ if (photos.length && 'HTMLDialogElement' in window) {
     const photo = photos[current];
     image.src = photo.href;
     image.alt = photo.querySelector('img').alt;
-    viewer.querySelector('p').textContent = `${current + 1} / ${photos.length} · ${image.alt}`;
+    // Show the page's own caption, which carries the photo credit; alt text stays on the image.
+    const caption = photo.querySelector('span')?.textContent.trim() || image.alt;
+    viewer.querySelector('p').textContent = `${current + 1} / ${photos.length} · ${caption}`;
   }
   photos.forEach((photo, index) => {
     photo.setAttribute('aria-haspopup', 'dialog');

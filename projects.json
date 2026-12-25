@@ -479,15 +479,15 @@
       "MIT LINCOLN LABS BEAVERWORKS SUMMER INSTITUTE AUV CHALLENGE PROGRAM!",
       "Take a look at a short clip of the modified Bluefin Sandshark AUV project, which my team and I, the \"Sinkers\" worked on in the summer of 2021 as part of the MIT BWSI Autonomous Underwater Vehicle (AUV) Challenge to navigate an underwater buoy field course! This was a four-week summer course.",
       "We programmed the AUV from scratch to fully autonomously navigate an underwater buoy field course using a Raspberry Pi Model 4B running Raspbian OS and a PiCamera. Utilized Python libraries such as OpenCV, MatPlotLib, Pandas and NumPy to implement image processing, autonomy logic, and mission reconstruction. The camera was a legacy PiCamera; the fixed Frontseat code is described below.",
-      "Our team was made up of me and four other talented individuals, Bobby Wang, Naomi Naranjo, Bria Emili, Matthew Weng. At the end of the AUV Challenge, we managed to successfuly navigate through 2 of the four buoy gates, three if you include the one we collided with and pushed to fit our own needs out of sheer force of will -- earning us the title: \"The Stress Testers\".",
+      "Our team was made up of me and four other talented individuals, Bobby Wang, Naomi Naranjo, Bria Emili, Matthew Weng. At the end of the AUV Challenge, we managed to successfully navigate through 2 of the four buoy gates, three if you include the one we collided with and pushed to fit our own needs out of sheer force of will -- earning us the title: \"The Stress Testers\".",
       "I worked on the Autonomy Logic code alongside Bobby Wang, and the Image Processing code alongside Naomi Naranjo. Basically, we had to program the robot to use a Raspberry Pi Camera to detect and isolate the red and green buoys, find the centers of those buoys, and using trigonometry, find the angles to the buoys. From there, our autonomy logic code used that information to decide what helm commands to give to the robot.",
-      "We coded the entire robot from scratch, except for a bit of the built-in propreitary code of the Sandshark (contained within the Frontseat controller), which was required by the Bluefin Sandshark to operate and wasn't able to be modified.",
+      "We coded the entire robot from scratch, except for a bit of the built-in proprietary code of the Sandshark (contained within the Frontseat controller), which was required by the Bluefin Sandshark to operate and wasn't able to be modified.",
       "GitHub Repo",
-      "This is a link to the github repository for our project.",
+      "This is a link to the GitHub repository for our project.",
       "Sometimes, failure is an obstacle to overcome.",
       "We didn't succeed at first, our first test run of the AUV crashed painfully into the MIT Swimming Pool's wall. However, we endured, we persevered, and together, we made our robot work.",
       "Our Technical Presentation for our Robot",
-      "This is a detailed technical presentation of what the Sinker Robot acheives:",
+      "This is a detailed technical presentation of what the Sinker Robot achieves:",
       "Control Architecture",
       "The AUV featured a modular, two-layered control architecture: a high-level Backseat controller running on the Raspberry Pi and a low-level Frontseat controller responsible for actuation and simulation. The Frontseat architecture was fixed and could not be modified, as it was tightly integrated with the Sandshark vehicle platform. This constraint required the Backseat system to communicate via a defined interface and conform to existing command protocols. Communication between these controllers was handled via a custom TCP-based socket server, with commands and sensor updates passed asynchronously using multithreading.",
       "Prior to the course, I completed rigorous pre-coursework, earning an edX Python Core Certificate. This involved developing a custom object-oriented simulation of the AUV and buoy field course and designing the message formats used to communicate between the Backseat and Frontseat controllers.",
@@ -531,9 +531,9 @@
       "description": "In a 4 week summer course at MIT Lincoln Labs BeaverWorks Summer Institute, my team and I programmed a modified AUV  Bluefin Sandshark to autonomously navigate a buoy fieldcourse using a Rasberry Pi 4B & Legacy PiCamera, utilizing OpenCV, Matplotlib, Pandas, Numpy and other Python libraries."
     },
     "preview_description": [
-      "In a 4 week summer course at MIT Lincoln Labs BeaverWorks Summer Institute, my team and I programmed a modified AUV  Bluefin Sandshark to autonomously navigate a buoy fieldcourse using a Rasberry Pi 4B & Legacy PiCamera, utilizing OpenCV, Matplotlib, Pandas, Numpy and other Python libraries."
+      "In a 4-week summer course at MIT Lincoln Labs BeaverWorks Summer Institute, my team and I programmed a modified AUV Bluefin Sandshark to autonomously navigate a buoy field course using a Raspberry Pi 4B & Legacy PiCamera, utilizing OpenCV, Matplotlib, Pandas, NumPy and other Python libraries."
     ],
-    "preview_description_source": "original listing (verbatim)",
+    "preview_description_source": "original listing (proofread)",
     "preview_skills": [
       "Autonomous navigation",
       "Computer vision",
@@ -592,7 +592,7 @@
       "description": "Co-leading a robotics club through the SEDS Northeastern umbrella organization, working on multi-agent collaboration of multiple snake \"mini-COBRA\" robots (miniature versions of the COBRA robot from Silicon Synapse Lab, which this club is affiliated with), designing the robot in SolidWorks, assembling the robot using 3D printed parts, as well as modelling the robots in ROS2 with Gazebo simulation."
     },
     "preview_description": [
-      "I initially co-led a robotics club through the SEDS Northeastern umbrella organization, working on multi-agent collaboration of multiple snake \"mini-COBRA\" robots (miniature versions of the COBRA robot from Silicon Synapse Lab, which this club is affiliated with), designing the robot in SolidWorks, assembling the robot using 3D printed parts, as well as modelling the robots in ROS2 with Gazebo simulation. In October 2026, I became the lead of NEST."
+      "I initially co-led a robotics club through the SEDS Northeastern umbrella organization, working on multi-agent collaboration of multiple snake \"mini-COBRA\" robots (miniature versions of the COBRA robot from Silicon Synapse Lab, which this club is affiliated with), designing the robot in SolidWorks, assembling the robot using 3D printed parts, as well as modelling the robots in ROS 2 with Gazebo simulation. In October 2026, I became the lead of NEST."
     ],
     "preview_description_source": "original listing (updated role and tense)",
     "preview_skills": [
@@ -639,7 +639,7 @@
       "description": "In the summer of 2022, I was a intern / teaching assistant for the MIT Lincoln Labs Beaverworks Summer Institute's 'Build-a-CubeSat' program.  Working under one of the best instructors ever, PhD Candidate Madeline Schroeder from the Space Propulsion Lab at MIT, I worked to help instruct and guide around twenty students in modeling, building, programming and testing their Rasberry Pi based Cubesats."
     },
     "preview_description": [
-      "In the summer of 2022, I was a intern / teaching assistant for the MIT Lincoln Labs Beaverworks Summer Institute's 'Build-a-CubeSat' program.  Working under one of the best instructors ever, PhD Candidate Madeleine Schroeder from the Space Propulsion Lab at MIT, I worked to help instruct and guide around twenty students in modeling, building, programming and testing their Rasberry Pi based Cubesats."
+      "In the summer of 2022, I was an intern / teaching assistant for the MIT Lincoln Labs BeaverWorks Summer Institute's 'Build-a-CubeSat' program.  Working under one of the best instructors ever, Ph.D. candidate Madeleine Schroeder from the Space Propulsion Lab at MIT, I worked to help instruct and guide around twenty students in modeling, building, programming and testing their Raspberry Pi-based CubeSats."
     ],
     "preview_description_source": "original listing (name spelling aligned with detailed page)",
     "preview_skills": [
@@ -706,7 +706,7 @@
     "route": "robosail",
     "summary": "A modified RC ProBoat with Arduino Mega, wind sensing and sail/rudder control for semi-autonomous and autonomous sailing.",
     "paragraphs": [
-      "Robosail Autonomous Sail Boat",
+      "RoboSail Autonomous Sailboat",
       "The RoboSail robot is a project I worked on in my junior year of high school for my Robotics & Engineering III course under Mr. O'Connor.",
       "The robot was built using an RC ProBoat as a base, which was modified to use an Arduino Mega connected to a servo winch to open and close a sail, a servo motor to rotate a rudder (to change the direction of the robot), an RC receiver to take in manual input from an RC controller (which would override the autonomous program), and finally a wind vane sensor with a custom 3D-printed wind vane to detect the direction of the wind. Using the sensory data from the wind vane, I worked on two programs: a semi-autonomous program that positions the sail autonomously in the optimum direction based on the wind to have the best propulsion, and a fully autonomous program to have the robot follow the wind. The original design also considered wind-speed sensing.",
       "I encountered a lot of mechanical problems with the RC receiver not connecting or disconnecting, and had to solve the issue of attaching the wind vane optimally so that it would be secure yet not obstructed by the sail. I really liked my progress with the robot, and the code I wrote for the robot to follow the wind.",
@@ -726,9 +726,9 @@
       "description": "One my favorite projects, RoboSail was a project I worked on in my junior year of highschool for my Robotics & Engineering III Course. The idea was to take an RC-sailboat, (with an Arduino Mega, a RC reciever, a wind speed and wind direction sensor,  a winch to control the sail, and a simple servo to control the rudder) and make it able to autonomously sail on its own, so that it either is able adjust its sail on its own to be in the optimum direction based on the wind. I ran two programs on it, one where I controlled the robot remotely with a common rc controller used for model airplanes, where the sail adjusted to match the wind so that it went in the desired direction, or a fully autonomous program, where the robot 'followed the wind.'"
     },
     "preview_description": [
-      "One my favorite projects, RoboSail was a project I worked on in my junior year of highschool for my Robotics & Engineering III Course. The idea was to take an RC-sailboat, (with an Arduino Mega, a RC reciever, a wind speed and wind direction sensor,  a winch to control the sail, and a simple servo to control the rudder) and make it able to autonomously sail on its own, so that it either is able adjust its sail on its own to be in the optimum direction based on the wind. I ran two programs on it, one where I controlled the robot remotely with a common rc controller used for model airplanes, where the sail adjusted to match the wind so that it went in the desired direction, or a fully autonomous program, where the robot 'followed the wind.'"
+      "One of my favorite projects, RoboSail was a project I worked on in my junior year of high school for my Robotics & Engineering III Course. The idea was to take an RC sailboat (with an Arduino Mega, an RC receiver, a wind speed and wind direction sensor, a winch to control the sail, and a simple servo to control the rudder) and make it able to autonomously sail on its own, so that it is able to adjust its sail on its own to be in the optimum direction based on the wind. I ran two programs on it, one where I controlled the robot remotely with a common RC controller used for model airplanes, where the sail adjusted to match the wind so that it went in the desired direction, or a fully autonomous program, where the robot 'followed the wind.'"
     ],
-    "preview_description_source": "original listing (verbatim)",
+    "preview_description_source": "original listing (proofread)",
     "preview_skills": [
       "Autonomous navigation",
       "Control systems",
@@ -1054,7 +1054,7 @@
     "summary": "An Arduino Mega, repurposed FRC hardware, and motor-control programming.",
     "paragraphs": [
       "Cabinator",
-      "This was a project for my Robotics & Engineering IV class in my Senior year of High School. Unfortunately, the images taken of this project were corrupted, but it implemented an Arduino MEGA, old FRC steel and aluminium parts, four FRC motors, and two FRC motor controllers. However, the code can be found in the GitHub Repo linked to the button below."
+      "This was a project for my Robotics & Engineering IV class in my senior year of high school. Unfortunately, the images taken of this project were corrupted, but it implemented an Arduino MEGA, old FRC steel and aluminium parts, four FRC motors, and two FRC motor controllers. However, the code can be found in the GitHub Repo linked to the button below."
     ],
     "source": "1o_0TAJiWkGwlCvKvS5W-oTLu6yuKPggN-ZIV2nX22z8",
     "skills": [
@@ -1065,7 +1065,7 @@
       "Mechanical design"
     ],
     "preview_description": [
-      "This was a project for my Robotics & Engineering IV class in my Senior year of High School. Unfortunately, the images taken of this project were corrupted, but it implemented an Arduino MEGA, old FRC steel and aluminium parts, four FRC motors, and two FRC motor controllers. However, the code can be found in the GitHub Repo linked to the button below."
+      "This was a project for my Robotics & Engineering IV class in my senior year of high school. Unfortunately, the images taken of this project were corrupted, but it implemented an Arduino MEGA, old FRC steel and aluminium parts, four FRC motors, and two FRC motor controllers. However, the code can be found in the GitHub Repo linked to the button below."
     ],
     "preview_description_source": "Original detail page (repository now public)",
     "preview_skills": [
@@ -1087,7 +1087,7 @@
       "Entrepreneurship",
       "EZ-Shop",
       "Finding a better way through the aisles",
-      "Participated in a year-long entrepreneurship course and business plan competition: the New England Chinese Information Networking Association (NECINA) Youth Entrepreneurship Service (YES) business plan competition, hosted at ThermoFisher Scientific. While meeting biweekly, networking, listening to seminars from distinguished entrepreneurs, I worked with a six person team to create a start-up company from the ground up, and then compete against others in a business plan competition. We built a website, did market research, made a competitor matrix, and even worked on a demo! At the end, we presented our final business plan presentation to a panel of angel investors and judges. For this competition cycle, YES 14.0, which ran from September 2019 to May of 2020, our business, EZ-Shop, a grocery store mapping app service, won the 2nd Place award with an $800 prize! Although we were offered, to continue presenting our startup to Mass Challenge, due to COVID, and other circumstances, we discontinued the project and parted ways, but the idea has remained an inspiration for future projects, and I had continued it slightly in the MIT Blueprint Hackathon, developing an actual app for it. Also, the code for creating a map of the grocery store, from which an A* pathfinding algorithm would navigate through the isles, inspired my project TileMap, which is a map creator built in SFML and C++. In my sophomore year of high school, our six-person team worked with mentors on the EZ-Shop Grocery Store Pathfinding App, mapping the quickest route through a grocery store and proposing personalised ads based on physical product locations. We also won the Most Innovative award and connected with investors.",
+      "Participated in a year-long entrepreneurship course and business plan competition: the New England Chinese Information Networking Association (NECINA) Youth Entrepreneurship Service (YES) business plan competition, hosted at ThermoFisher Scientific. While meeting biweekly, networking, listening to seminars from distinguished entrepreneurs, I worked with a six-person team to create a start-up company from the ground up, and then compete against others in a business plan competition. We built a website, did market research, made a competitor matrix, and even worked on a demo! At the end, we presented our final business plan presentation to a panel of angel investors and judges. For this competition cycle, YES 14.0, which ran from September 2019 to May of 2020, our business, EZ-Shop, a grocery store mapping app service, won the 2nd Place award with an $800 prize! Although we were offered to continue presenting our startup to Mass Challenge, due to COVID and other circumstances, we discontinued the project and parted ways, but the idea has remained an inspiration for future projects, and I had continued it slightly in the MIT Blueprint Hackathon, developing an actual app for it. Also, the code for creating a map of the grocery store, from which an A* pathfinding algorithm would navigate through the aisles, inspired my project TileMap, which is a map creator built in SFML and C++. In my sophomore year of high school, our six-person team worked with mentors on the EZ-Shop Grocery Store Pathfinding App, mapping the quickest route through a grocery store and proposing personalised ads based on physical product locations. We also won the Most Innovative award and connected with investors.",
       "Related project: TileMap and AStarTileMap",
       "The grocery-store mapping concept inspired my TileMap project, which I later extended into AStarTileMap, a C++ and SFML path-planning visualizer with A* demonstrations."
     ],
