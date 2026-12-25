@@ -393,13 +393,18 @@
       "Robot architecture",
       "NU-Tron used a Raspberry Pi 4 running Python, a four-motor drivetrain, and a powered intake for collecting ping-pong balls. A PiCamera supported fiducial-marker recognition with AprilTags and OpenCV, while a BNO085 IMU supplied orientation information. We designed the chassis in Fusion 360.",
       "Robot design and vision",
-      "Images from the Competition (Credit: Cambridge University)"
+      "Images from the Competition (Credit: Cambridge University)",
+      "Additional build photographs"
     ],
     "source": "1dGjd6sa80WisSREp3h-khTF6Il7iWnTkVhKQTP5HMMc",
     "references": [
       {
         "title": "Maker Portfolio Technical Document 2024",
         "url": "https://docs.google.com/document/d/1DwES2orfkR8y0wdNlnQ9GThUG7SLruNaAb1tpayPJ60/edit"
+      },
+      {
+        "title": "UniBots UK official website",
+        "url": "https://unibots.uk/"
       }
     ],
     "skills": [
