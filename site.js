@@ -346,7 +346,7 @@ document.querySelectorAll('[data-video]').forEach(button => button.addEventListe
   iframe.allowFullscreen = true;
   button.replaceWith(iframe);
 }));
-document.getElementById('contact-form')?.addEventListener('submit', event => {
+document.querySelector('#contact-form:not([data-formspree])')?.addEventListener('submit', event => {
   event.preventDefault();
   const form = event.currentTarget;
   if (!form.reportValidity()) return;
