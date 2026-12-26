@@ -139,10 +139,9 @@ if (skillFilter) {
       }
       search.removeAttribute('aria-activedescendant');
     }
-    if (searchResult) searchResult.textContent = (search?.value.trim()
-      ? matching.length + ' of ' + skills.length + ' skills match.'
-      : skills.length + ' searchable skills from the portfolio and C.V.')
-      + ' Select one or more; matches must have all selected skills.';
+    if (searchResult) searchResult.textContent = search?.value.trim()
+      ? matching.length + ' skills match.'
+      : '';
     updateClear();
   }
 
