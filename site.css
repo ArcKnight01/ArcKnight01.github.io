@@ -393,6 +393,45 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
   .filter-bar button { min-height:44px; }
 }
 
+/* The searchable skill picker keeps keyboard focus in the combobox. */
+.skill-filter-controls { align-items:flex-end; }
+.skill-combobox { position:relative; min-width:0; flex:1 1 320px; max-width:540px; }
+.skill-combobox label, .skill-filter-native label { display:block; margin-bottom:8px; }
+.skill-combobox input[type="search"] { width:100%; }
+.skill-option-list {
+  position:absolute; top:100%; left:0; right:0; margin:4px 0 0; padding:4px; list-style:none;
+  max-height:min(330px,45vh); overflow-y:auto; overscroll-behavior:contain;
+  background:#161619; border:1px solid #55555c; z-index:30; box-shadow:0 10px 24px #0008;
+}
+.skill-option-list [role="option"] {
+  display:flex; align-items:center; justify-content:space-between; gap:12px; cursor:pointer;
+  min-height:42px; padding:8px 12px; color:#e5e5e9; font:500 14px/1.4 var(--body);
+  overflow-wrap:anywhere;
+}
+.skill-option-list [role="option"]:is(:hover,.active-option) { background:#41171c; color:#fff; outline:1px solid #ec6972; outline-offset:-1px; }
+.skill-option-list [aria-selected="true"] { color:#ff9298; }
+.skill-option-list [aria-selected="true"]::after { content:"✓"; flex:none; }
+.skill-option-list .skill-no-options { padding:14px 12px; color:var(--muted); font-size:14px; }
+.selected-skills { display:flex; align-items:center; gap:8px 12px; flex-wrap:wrap; margin-bottom:14px; }
+.selected-skills-label { font:600 13px/1.4 var(--body); color:#e1e1e5; }
+.selected-skills ul { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin:0; padding:0; list-style:none; min-width:0; }
+.selected-skills li { min-width:0; max-width:100%; }
+.selected-skill-remove {
+  display:inline-flex; align-items:center; gap:10px; min-height:34px; max-width:100%; cursor:pointer;
+  padding:6px 10px; border:1px solid #ec6972; color:#fff; background:#41171c; font:500 13px/1.4 var(--body);
+  overflow-wrap:anywhere;
+}
+.selected-skill-remove span:last-child { flex:none; font-size:18px; line-height:1; }
+.selected-skill-remove:hover { background:#63222a; }
+.selected-skill-remove:focus-visible { outline:2px solid #ff6b72; outline-offset:3px; }
+.skill-filter-native select { width:min(320px,100%); }
+@media(max-width:720px) {
+  .skill-combobox { flex-basis:100%; max-width:none; }
+  .skill-option-list { position:static; max-height:min(260px,35vh); }
+  .skill-option-list [role="option"], .selected-skill-remove { min-height:44px; }
+  .selected-skills-label { width:100%; }
+}
+
 /* Project demonstrations keep native video controls and captions visible. */
 .husky-video-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; width:100%; }
 .husky-video-grid .project-video { margin:0; align-self:start; }

@@ -35,14 +35,19 @@ for (const button of document.querySelectorAll('.skill-more-button')) {
     button.textContent = expanded ? '−' : '+' + moreCount;
   });
 }
-// Shared skill filter: skills are static, accessible links on each card.
+// Shared skill filter: one searchable, multi-select combobox for the full vocabulary.
 const skillFilter = document.querySelector('[data-skill-filter]');
 if (skillFilter) {
   const kind = skillFilter.dataset.skillFilter;
   const selector = kind === 'projects' ? '#project-list .project-row' : '.experience-row';
   const rows = [...document.querySelectorAll(selector)];
   const select = skillFilter.querySelector('select');
+  const nativeFilter = skillFilter.querySelector('.skill-filter-native');
+  const combo = skillFilter.querySelector('.skill-combobox');
   const search = skillFilter.querySelector('#skill-search');
+  const optionsList = skillFilter.querySelector('#skill-options');
+  const selectedPanel = skillFilter.querySelector('.selected-skills');
+  const selectedList = skillFilter.querySelector('#selected-skill-list');
   const searchResult = skillFilter.querySelector('#skill-search-result');
   const clear = skillFilter.querySelector('.skill-clear');
   const count = skillFilter.querySelector('#skill-count');
@@ -57,33 +62,143 @@ if (skillFilter) {
   const skills = [...new Set([...vocabulary, ...assignedSkills])].sort((a, b) => a.localeCompare(b));
   const normalise = value => value.trim().toLocaleLowerCase();
   const canonical = value => skills.find(skill => normalise(skill) === normalise(value))
-    || Object.entries(aliases).find(([alias]) => normalise(alias) === normalise(value))?.[1] || value;
-
-  function populateSkills(selected = select.value) {
-    const query = normalise(search?.value || '');
-    const matching = skills.filter(skill => normalise(skill).includes(query)
-      || Object.entries(aliases).some(([alias, target]) => target === skill && normalise(alias).includes(query)));
-    select.replaceChildren(new Option('All skills', ''));
-    for (const skill of matching) select.add(new Option(skill, skill));
-    // Keep the current filter selectable while the visitor browses other skill names.
-    if (selected && !matching.includes(selected)) select.add(new Option(selected, selected));
-    select.value = selected;
-    if (searchResult) searchResult.textContent = query
-      ? matching.length + ' of ' + skills.length + ' skill names match; select one to filter.'
-      : skills.length + ' skill names from the portfolio and C.V.; only documented associations filter the cards.';
-  }
-  search?.addEventListener('input', () => populateSkills());
+    || Object.entries(aliases).find(([alias]) => normalise(alias) === normalise(value))?.[1] || value.trim();
+  const spellings = new Map(skills.map(skill => [skill, [skill, ...Object.entries(aliases)
+    .filter(([, target]) => target === skill).map(([alias]) => alias)].map(normalise)]));
+  const enhanced = Boolean(combo && search && optionsList && selectedPanel && selectedList);
   let category = 'All';
+  let selectedSkills = [];
+  let matching = skills;
+  let activeIndex = -1;
+  let popupOpen = false;
+
+  function updateClear() {
+    clear.hidden = !selectedSkills.length && category === 'All' && !search?.value.trim();
+  }
+
+  function matchingSkills() {
+    const query = normalise(search?.value || '');
+    if (!query) return skills;
+    const rank = skill => {
+      const terms = spellings.get(skill);
+      if (terms.some(term => term === query)) return 0;
+      if (terms.some(term => term.startsWith(query))) return 1;
+      return terms.some(term => term.includes(query)) ? 2 : 3;
+    };
+    return skills.filter(skill => rank(skill) < 3).sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
+  }
+
+  function updateNativeOptions() {
+    const display = enhanced ? skills : matching;
+    const values = [...new Set([...display, ...selectedSkills])];
+    select.replaceChildren();
+    if (!select.multiple) select.add(new Option('All skills', ''));
+    for (const skill of values) {
+      const option = new Option(skill, skill);
+      option.selected = selectedSkills.includes(skill);
+      select.add(option);
+    }
+    if (!select.multiple) select.value = selectedSkills[0] || '';
+  }
+
+  function highlight(index) {
+    activeIndex = matching.length ? Math.max(0, Math.min(index, matching.length - 1)) : -1;
+    if (!enhanced) return;
+    for (const option of optionsList.querySelectorAll('[role="option"]')) {
+      option.classList.toggle('active-option', option.dataset.index === String(activeIndex));
+    }
+    const active = activeIndex < 0 ? null : optionsList.querySelector('[data-index="' + activeIndex + '"]');
+    if (active) {
+      search.setAttribute('aria-activedescendant', active.id);
+      if (popupOpen) active.scrollIntoView({block:'nearest'});
+    } else search.removeAttribute('aria-activedescendant');
+  }
+
+  function populateOptions() {
+    matching = matchingSkills();
+    activeIndex = -1;
+    updateNativeOptions();
+    if (enhanced) {
+      optionsList.replaceChildren();
+      matching.forEach((skill, index) => {
+        const option = document.createElement('li');
+        option.id = 'skill-option-' + index;
+        option.dataset.index = String(index);
+        option.dataset.skillOption = skill;
+        option.setAttribute('role', 'option');
+        option.setAttribute('aria-selected', String(selectedSkills.includes(skill)));
+        option.textContent = skill;
+        optionsList.append(option);
+      });
+      if (!matching.length) {
+        const message = document.createElement('li');
+        message.className = 'skill-no-options';
+        message.setAttribute('role', 'presentation');
+        message.textContent = 'No matching skills';
+        optionsList.append(message);
+      }
+      search.removeAttribute('aria-activedescendant');
+    }
+    if (searchResult) searchResult.textContent = (search?.value.trim()
+      ? matching.length + ' of ' + skills.length + ' skills match.'
+      : skills.length + ' searchable skills from the portfolio and C.V.')
+      + ' Select one or more; matches must have all selected skills.';
+    updateClear();
+  }
+
+  function openPopup() {
+    if (!enhanced) return;
+    popupOpen = true;
+    optionsList.hidden = false;
+    search.setAttribute('aria-expanded','true');
+  }
+
+  function closePopup() {
+    if (!enhanced) return;
+    popupOpen = false;
+    optionsList.hidden = true;
+    search.setAttribute('aria-expanded','false');
+    search.removeAttribute('aria-activedescendant');
+    activeIndex = -1;
+    optionsList.querySelectorAll('.active-option').forEach(option => option.classList.remove('active-option'));
+  }
+
+  function renderSelected() {
+    if (!enhanced) return;
+    selectedList.replaceChildren();
+    for (const skill of selectedSkills) {
+      const item = document.createElement('li');
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'selected-skill-remove';
+      button.setAttribute('aria-label', 'Remove ' + skill);
+      const label = document.createElement('span');
+      label.textContent = skill;
+      const dismiss = document.createElement('span');
+      dismiss.textContent = '×';
+      dismiss.setAttribute('aria-hidden','true');
+      button.append(label, dismiss);
+      button.addEventListener('click', () => {
+        selectedSkills = selectedSkills.filter(selected => selected !== skill);
+        applyFilters();
+        search.focus({preventScroll:true});
+        closePopup();
+      });
+      item.append(button);
+      selectedList.append(item);
+    }
+    selectedPanel.hidden = !selectedSkills.length;
+  }
 
   function render() {
     let visible = 0;
     for (const row of rows) {
       const matchesCategory = category === 'All' || row.dataset.category === category;
-      const matchesSkill = !select.value || skillsByRow.get(row).includes(select.value);
+      const matchesSkill = selectedSkills.every(skill => skillsByRow.get(row).includes(skill));
       row.hidden = !(matchesCategory && matchesSkill);
       if (!row.hidden) { visible++; row.classList.add('visible'); }
       for (const tag of row.querySelectorAll('[data-skill]')) {
-        const selected = tag.dataset.skill === select.value;
+        const selected = selectedSkills.includes(tag.dataset.skill);
         tag.classList.toggle('selected', selected);
         if (selected) tag.setAttribute('aria-current', 'true');
         else tag.removeAttribute('aria-current');
@@ -98,61 +213,128 @@ if (skillFilter) {
     const noun = kind === 'projects' ? 'projects' : 'experience entries';
     count.textContent = visible + ' of ' + rows.length + ' ' + noun + ' shown';
     empty.hidden = visible !== 0;
-    empty.textContent = select.value && !assignedSkills.has(select.value)
-      ? (skills.includes(select.value) ? 'This skill is in the shared vocabulary, but no ' + noun + ' are tagged with it here. Browse the other list or clear the filters.' : 'This skill name is not in the shared vocabulary. Search available skill names or clear the filters.')
-      : 'No ' + noun + ' match these filters. Try another skill or clear the filters.';
-    clear.hidden = !select.value && category === 'All';
+    const missing = selectedSkills.some(skill => !assignedSkills.has(skill));
+    const unknown = selectedSkills.some(skill => !skills.includes(skill));
+    empty.textContent = unknown
+      ? 'An unrecognised skill name is selected. Remove it or clear the filters.'
+      : missing
+        ? 'One or more selected skills have no tagged ' + noun + ' here. Browse the other list or remove a skill.'
+        : 'No ' + noun + ' match all selected skills and categories. Remove a skill or clear the filters.';
+    updateClear();
+    renderSelected();
     const other = kind === 'projects' ? 'experience' : 'projects';
     const target = new URL('/' + other + '/', location.origin);
-    if (select.value) target.searchParams.set('skill', select.value);
+    selectedSkills.forEach(skill => target.searchParams.append('skill',skill));
     cross.href = target.pathname + target.search;
-    cross.textContent = select.value ? 'Browse ' + other + ' with this skill' : 'Browse ' + other;
+    cross.textContent = selectedSkills.length ? 'Browse ' + other + ' with these skills' : 'Browse ' + other;
   }
 
   function readUrl() {
     const params = new URLSearchParams(location.search);
-    const skill = canonical(params.get('skill') || '');
+    selectedSkills = [...new Set(params.getAll('skill').map(canonical).filter(Boolean))];
     if (search) search.value = '';
-    // Retain old or unrecognised shared URL filters without assigning them to a card.
-    populateSkills(skill);
     category = categories.some(button => button.dataset.filter === params.get('category')) ? params.get('category') : 'All';
+    populateOptions();
+    closePopup();
     render();
   }
 
   function applyFilters() {
     const url = new URL(location.href);
-    if (select.value) url.searchParams.set('skill', select.value);
-    else url.searchParams.delete('skill');
+    url.searchParams.delete('skill');
+    selectedSkills.forEach(skill => url.searchParams.append('skill',skill));
     if (category === 'All') url.searchParams.delete('category');
     else url.searchParams.set('category', category);
     if (url.href !== location.href) history.pushState(null, '', url);
+    populateOptions();
     render();
   }
 
+  function toggleSkill(skill) {
+    if (selectedSkills.includes(skill)) selectedSkills = selectedSkills.filter(selected => selected !== skill);
+    else selectedSkills = [...selectedSkills, skill];
+    applyFilters();
+  }
+
+  if (enhanced) {
+    combo.hidden = false;
+    nativeFilter.hidden = true;
+    search.addEventListener('input', () => {
+      populateOptions();
+      openPopup();
+      if (matching.length) highlight(0);
+    });
+    search.addEventListener('focus', openPopup);
+    search.addEventListener('click', openPopup);
+    search.addEventListener('keydown', event => {
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        event.preventDefault();
+        openPopup();
+        const next = activeIndex < 0
+          ? (event.key === 'ArrowDown' ? 0 : matching.length - 1)
+          : activeIndex + (event.key === 'ArrowDown' ? 1 : -1);
+        highlight(next);
+      } else if (event.key === 'Enter' && popupOpen && matching.length) {
+        event.preventDefault();
+        const index = activeIndex < 0 ? 0 : activeIndex;
+        const skill = matching[index];
+        toggleSkill(skill);
+        openPopup();
+        highlight(index);
+      } else if (event.key === 'Escape') {
+        event.preventDefault();
+        event.stopPropagation();
+        closePopup();
+      } else if (event.key === 'Tab') closePopup();
+    });
+    // Keep focus in the editable combobox for mouse selection. Touch scrolling remains native.
+    optionsList.addEventListener('mousedown', event => event.preventDefault());
+    optionsList.addEventListener('click', event => {
+      const option = event.target.closest('[data-skill-option]');
+      if (!option) return;
+      const index = Number(option.dataset.index);
+      toggleSkill(option.dataset.skillOption);
+      search.focus({preventScroll:true});
+      openPopup();
+      highlight(index);
+    });
+    // Close after the outside click fires; mobile suggestions are inline and closing
+    // on pointerdown would move the clear/remove button before pointerup.
+    document.addEventListener('click', event => {
+      if (!combo.contains(event.target)) closePopup();
+    });
+  } else if (search) {
+    search.addEventListener('input', populateOptions);
+  }
   for (const button of categories) button.addEventListener('click', () => {
     category = button.dataset.filter;
     applyFilters();
   });
-  select.addEventListener('change', applyFilters);
+  select.addEventListener('change', () => {
+    selectedSkills = [...select.selectedOptions].map(option => option.value).filter(Boolean);
+    applyFilters();
+  });
   clear.addEventListener('click', () => {
+    selectedSkills = [];
     if (search) search.value = '';
-    populateSkills('');
     category = 'All';
     applyFilters();
-    select.focus();
+    (enhanced ? search : select).focus();
+    closePopup();
   });
   for (const row of rows) for (const tag of row.querySelectorAll('[data-skill]')) {
     tag.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       if (search) search.value = '';
-      populateSkills(tag.dataset.skill);
-      applyFilters();
-      select.focus({preventScroll: true});
+      toggleSkill(tag.dataset.skill);
+      (enhanced ? search : select).focus({preventScroll: true});
+      closePopup();
       skillFilter.scrollIntoView({block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
     });
   }
   window.addEventListener('popstate', readUrl);
+  window.addEventListener('pageshow', event => { if (event.persisted) readUrl(); });
   readUrl();
   skillFilter.hidden = false;
 }
