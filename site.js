@@ -42,6 +42,8 @@ if (skillFilter) {
   const selector = kind === 'projects' ? '#project-list .project-row' : '.experience-row';
   const rows = [...document.querySelectorAll(selector)];
   const select = skillFilter.querySelector('select');
+  const search = skillFilter.querySelector('#skill-search');
+  const searchResult = skillFilter.querySelector('#skill-search-result');
   const clear = skillFilter.querySelector('.skill-clear');
   const count = skillFilter.querySelector('#skill-count');
   const cross = skillFilter.querySelector('[data-skill-cross]');
@@ -49,8 +51,28 @@ if (skillFilter) {
   const categories = [...document.querySelectorAll('[data-filter]')];
   const groups = [...document.querySelectorAll('.experience-group')];
   const skillsByRow = new Map(rows.map(row => [row, [...row.querySelectorAll('[data-skill]')].map(tag => tag.dataset.skill)]));
-  const skills = [...new Set([...skillsByRow.values()].flat())].sort((a, b) => a.localeCompare(b));
-  for (const skill of skills) select.add(new Option(skill, skill));
+  const assignedSkills = new Set([...skillsByRow.values()].flat());
+  const vocabulary = typeof portfolioSkillVocabulary !== 'undefined' ? portfolioSkillVocabulary : [];
+  const aliases = typeof portfolioSkillAliases !== 'undefined' ? portfolioSkillAliases : {};
+  const skills = [...new Set([...vocabulary, ...assignedSkills])].sort((a, b) => a.localeCompare(b));
+  const normalise = value => value.trim().toLocaleLowerCase();
+  const canonical = value => skills.find(skill => normalise(skill) === normalise(value))
+    || Object.entries(aliases).find(([alias]) => normalise(alias) === normalise(value))?.[1] || value;
+
+  function populateSkills(selected = select.value) {
+    const query = normalise(search?.value || '');
+    const matching = skills.filter(skill => normalise(skill).includes(query)
+      || Object.entries(aliases).some(([alias, target]) => target === skill && normalise(alias).includes(query)));
+    select.replaceChildren(new Option('All skills', ''));
+    for (const skill of matching) select.add(new Option(skill, skill));
+    // Keep the current filter selectable while the visitor browses other skill names.
+    if (selected && !matching.includes(selected)) select.add(new Option(selected, selected));
+    select.value = selected;
+    if (searchResult) searchResult.textContent = query
+      ? matching.length + ' of ' + skills.length + ' skill names match; select one to filter.'
+      : skills.length + ' skill names from the portfolio and C.V.; only documented associations filter the cards.';
+  }
+  search?.addEventListener('input', () => populateSkills());
   let category = 'All';
 
   function render() {
@@ -76,6 +98,9 @@ if (skillFilter) {
     const noun = kind === 'projects' ? 'projects' : 'experience entries';
     count.textContent = visible + ' of ' + rows.length + ' ' + noun + ' shown';
     empty.hidden = visible !== 0;
+    empty.textContent = select.value && !assignedSkills.has(select.value)
+      ? (skills.includes(select.value) ? 'This skill is in the shared vocabulary, but no ' + noun + ' are tagged with it here. Browse the other list or clear the filters.' : 'This skill name is not in the shared vocabulary. Search available skill names or clear the filters.')
+      : 'No ' + noun + ' match these filters. Try another skill or clear the filters.';
     clear.hidden = !select.value && category === 'All';
     const other = kind === 'projects' ? 'experience' : 'projects';
     const target = new URL('/' + other + '/', location.origin);
@@ -86,15 +111,10 @@ if (skillFilter) {
 
   function readUrl() {
     const params = new URLSearchParams(location.search);
-    const skill = params.get('skill') || '';
-    // Allow a cross-list link to show zero matches for a skill absent from this list.
-    for (const option of [...select.options]) if (option.dataset.external) option.remove();
-    if (skill && !skills.includes(skill)) {
-      const option = new Option(skill, skill);
-      option.dataset.external = 'true';
-      select.add(option);
-    }
-    select.value = skill;
+    const skill = canonical(params.get('skill') || '');
+    if (search) search.value = '';
+    // Retain old or unrecognised shared URL filters without assigning them to a card.
+    populateSkills(skill);
     category = categories.some(button => button.dataset.filter === params.get('category')) ? params.get('category') : 'All';
     render();
   }
@@ -115,7 +135,8 @@ if (skillFilter) {
   });
   select.addEventListener('change', applyFilters);
   clear.addEventListener('click', () => {
-    select.value = '';
+    if (search) search.value = '';
+    populateSkills('');
     category = 'All';
     applyFilters();
     select.focus();
@@ -124,7 +145,8 @@ if (skillFilter) {
     tag.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      select.value = tag.dataset.skill;
+      if (search) search.value = '';
+      populateSkills(tag.dataset.skill);
       applyFilters();
       select.focus({preventScroll: true});
       skillFilter.scrollIntoView({block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});

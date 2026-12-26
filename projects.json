@@ -56,7 +56,32 @@
       "RViz",
       "Linux",
       "SLAM",
-      "FAST-LIO"
+      "FAST-LIO",
+      "A*",
+      "ROS 2 Jazzy",
+      "Ubuntu 24.04",
+      "CMake",
+      "ament_cmake",
+      "Kalman filtering",
+      "Traversability estimation",
+      "Feedforward control",
+      "Feedback control",
+      "Perception",
+      "Trajectory planning",
+      "Point clouds",
+      "Depth cameras",
+      "Intel RealSense",
+      "Odometry",
+      "Coordinate transformations",
+      "Software architecture",
+      "Experimental testing",
+      "Data analysis",
+      "Data visualization",
+      "System integration",
+      "Software testing",
+      "Simulation validation",
+      "Git",
+      "GitHub"
     ],
     "preview_description": [
       "For EECE 5554 Robot Sensing and Navigation, we developed a terrain-aware navigation stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating probabilistic elevation mapping, traversability estimation, A* path planning and trajectory tracking. We evaluated a custom C++/CUDA elevation mapper against the elevation_mapping_cupy baseline on a six-goal rough-terrain course, and investigated the effect of traversability weights on route selection in an eleven-goal maze.",
@@ -131,7 +156,39 @@
       "Trajectory tracking",
       "Numerical optimization",
       "qpOASES",
-      "Experimental testing"
+      "Experimental testing",
+      "Nonlinear model predictive control",
+      "ROS 2 Jazzy",
+      "Ubuntu 24.04",
+      "CMake",
+      "ament_cmake",
+      "Doxygen",
+      "YAML",
+      "Error-state Kalman filtering",
+      "Extended Kalman filtering",
+      "Kalman filtering",
+      "Gait scheduling",
+      "Rigid-body dynamics",
+      "Robot dynamics",
+      "Quadratic programming",
+      "Sequential quadratic programming",
+      "HPIPM",
+      "Trajectory planning",
+      "Odometry",
+      "FAST-LIO",
+      "Locomotion",
+      "Feedback control",
+      "PID control",
+      "Inverse kinematics",
+      "Forward kinematics",
+      "Control systems",
+      "Software architecture",
+      "Software testing",
+      "System integration",
+      "Simulation validation",
+      "Git",
+      "GitHub",
+      "Technical documentation"
     ],
     "preview_description": [
       "For EECE 5550 Mobile Robotics, we developed a modular, terrain-aware locomotion stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating contact-aided state estimation, gait and foothold planning, centroidal nonlinear model predictive control (NMPC) and whole-body control (WBC). We evaluated our custom controller against a hybrid implementation and the Legubiao baseline on a 16-waypoint rough-terrain course.",
@@ -194,7 +251,38 @@
       "9-DOF IMUs",
       "Finite-element analysis",
       "Experimental testing",
-      "3D printing"
+      "3D printing",
+      "Arduino Nano",
+      "Raspberry Pi 4",
+      "Raspberry Pi OS (Raspbian)",
+      "BNO055",
+      "Telemetry",
+      "Odometry",
+      "Extended Kalman filtering",
+      "Kalman filtering",
+      "GPS/GNSS",
+      "Numerical integration",
+      "IMU processing",
+      "Coordinate transformations",
+      "Data logging",
+      "Data visualization",
+      "NumPy",
+      "Pandas",
+      "Matplotlib",
+      "pySerial",
+      "gpsd",
+      "I²C",
+      "UART",
+      "PWM",
+      "Circuit design",
+      "Wiring diagrams",
+      "Electronics",
+      "Sensor integration",
+      "Hardware integration",
+      "Rapid prototyping",
+      "Git",
+      "GitHub",
+      "Technical documentation"
     ],
     "preview_description": [
       "For our Northeastern Mechanical Engineering Capstone, Team 15 designed and developed a mass-adjustable, instrumented RC race car to investigate and visualize vehicle load transfer and its effects on handling. The platform used a modified Traxxas chassis with adjustable center of mass and track width, with an adjustable wheelbase explored during the design phase. It was intended as a teaching platform for ME 4690, Fundamentals of High-Performance Road Vehicle Dynamics.",
@@ -246,7 +334,18 @@
       "Robot kinematics",
       "Numerical optimization",
       "Prototyping",
-      "Data analysis"
+      "Data analysis",
+      "Denavit–Hartenberg parameters",
+      "Jacobians",
+      "Mechanism design",
+      "Underactuated mechanisms",
+      "Geometric modeling",
+      "Rapid prototyping",
+      "Simulation",
+      "Data visualization",
+      "Mathematics",
+      "Software testing",
+      "Simulation validation"
     ],
     "preview_description": [
       "For ME 5250 Robotics Mechanics & Control, I completed two projects exploring robot kinematics: the motion analysis of a two-degree-of-freedom underactuated hand mechanism, and the spatial forward and inverse kinematics of a six-degree-of-freedom UR5e robotic arm. The projects combined mathematical derivation, numerical analysis, CAD modeling, prototyping and simulation.",
@@ -305,7 +404,33 @@
       "Linux",
       "Forward kinematics",
       "Path planning",
-      "URDF"
+      "URDF",
+      "Nonlinear model predictive control",
+      "OCS2",
+      "Pinocchio",
+      "ROS Noetic",
+      "ROS 2 Humble",
+      "Ubuntu 20.04",
+      "Ubuntu 22.04",
+      "ROS migration",
+      "Locomotion",
+      "A*",
+      "PID control",
+      "Robot dynamics",
+      "Rigid-body dynamics",
+      "Perception",
+      "Intel RealSense",
+      "Depth cameras",
+      "IMU processing",
+      "Camera integration",
+      "Elevation mapping",
+      "CuPy",
+      "ArduPilot",
+      "MAVROS",
+      "DroneKit",
+      "Control systems",
+      "Simulation",
+      "System integration"
     ],
     "preview_description": [
       "During my undergraduate research at Professor Alireza Ramezani’s Silicon Synapse Lab at Northeastern’s Institute for Experiential Robotics, I worked on Husky Carbon, a biomimetic multimodal quadrupedal robot capable of walking, trotting, running and flying in simulation. My research involved model-based locomotion, multimodal control, perception and autonomous navigation, using Gazebo 11, ROS Noetic, Ubuntu 20.04 and ArduPilot.",
@@ -355,7 +480,13 @@
       "Behavior cloning",
       "Forward kinematics",
       "Robotics",
-      "Linux"
+      "Linux",
+      "Motion capture",
+      "Imitation learning",
+      "Reinforcement learning",
+      "Numerical optimization",
+      "Robot kinematics",
+      "Simulation"
     ],
     "preview_description": [
       "I began working on a behavior-cloning project for the Unitree G1 humanoid, utilizing human motion captured with OptiTrack as reference data. I completed the General Motion Retargeting (GMR) workflow and my numerical inverse kinematics implementation in Python, using MuJoCo to visualize the retargeted motions. I have since begun exploring MJLab for training reinforcement learning policies to track these reference motions. The project remains in progress, with a graduate student in Professor Seth Hutchinson's lab serving as my point of contact. I plan to share the completed work with Professor Alireza Ramezani, as agreed with him.",
@@ -450,7 +581,37 @@
       "Hardware integration",
       "PiCamera",
       "9-DOF IMUs",
-      "Technical writing"
+      "Technical writing",
+      "AprilTag",
+      "Object detection",
+      "Obstacle detection",
+      "Raspberry Pi 4",
+      "Raspberry Pi OS (Raspbian)",
+      "BNO055",
+      "BNO085",
+      "NumPy",
+      "GPIO",
+      "I²C",
+      "PWM",
+      "SSH",
+      "IMU processing",
+      "Sensor fusion",
+      "Attitude determination and control",
+      "Ultrasonic sensing",
+      "Motor control",
+      "Servo motors",
+      "Motor drivers",
+      "Data logging",
+      "Wiring diagrams",
+      "Electronics",
+      "Autonomous navigation",
+      "Software architecture",
+      "Fundraising",
+      "Project management",
+      "Git",
+      "GitHub",
+      "Technical documentation",
+      "System integration"
     ],
     "original_site_listing": {
       "title": "Northeastern University London UniBots UK Competition",
@@ -524,7 +685,22 @@
       "Pandas",
       "Matplotlib",
       "Linux",
-      "Software architecture"
+      "Software architecture",
+      "Autonomous underwater vehicles",
+      "Underwater robotics",
+      "Raspberry Pi 4",
+      "Raspberry Pi OS (Raspbian)",
+      "Image processing",
+      "Object detection",
+      "TCP/IP sockets",
+      "Multithreading",
+      "Object-oriented programming",
+      "Control systems",
+      "Git",
+      "GitHub",
+      "Git Bash",
+      "SSH",
+      "Technical documentation"
     ],
     "original_site_listing": {
       "title": "MIT Lincoln Labs BeaverWorks Summer Institute AUV Challenge \"Sinkers\" Robot",
@@ -585,7 +761,18 @@
       "Control systems",
       "Dynamixel",
       "Simscape",
-      "Locomotion"
+      "Locomotion",
+      "SolidWorks",
+      "ROS 2",
+      "Robot kinematics",
+      "Simulation",
+      "Robot dynamics",
+      "Mechanism design",
+      "Mechanical design",
+      "Rapid prototyping",
+      "Electromechanical prototyping",
+      "Project management",
+      "Hardware integration"
     ],
     "original_site_listing": {
       "title": "SEDS Northeastern - NEST",
@@ -632,7 +819,20 @@
       "IMU processing",
       "OpenCV",
       "9-DOF IMUs",
-      "Linux"
+      "Linux",
+      "Attitude determination and control",
+      "Complementary filtering",
+      "Magnetometer calibration",
+      "Image processing",
+      "AutoCAD",
+      "Raspberry Pi 4",
+      "Simulation",
+      "Programming",
+      "Numerical integration",
+      "Software testing",
+      "Technical documentation",
+      "Git",
+      "GitHub"
     ],
     "original_site_listing": {
       "title": "MIT Lincoln Labs BeaverWorks Summer Institute 'Build A CubeSat\" Internship/TA-ship",
@@ -680,7 +880,15 @@
       "CAD",
       "Prototyping",
       "Programming",
-      "Leadership"
+      "Leadership",
+      "C++",
+      "VEX V5",
+      "Motor control",
+      "Mechanical design",
+      "Mechanism design",
+      "Hardware integration",
+      "Technical documentation",
+      "Project management"
     ],
     "original_site_listing": {
       "title": "VEX Robotics",
@@ -719,7 +927,15 @@
       "Control systems",
       "Autonomous navigation",
       "Robotics",
-      "Sensor integration"
+      "Sensor integration",
+      "Arduino Mega",
+      "Servo motors",
+      "Motor control",
+      "Electronics",
+      "3D printing",
+      "Mechanical design",
+      "Experimental testing",
+      "Prototyping"
     ],
     "original_site_listing": {
       "title": "RoboSail Autonomous Sailing Robot",
@@ -761,7 +977,19 @@
       "C++",
       "Embedded systems",
       "Robotics",
-      "Control systems"
+      "Control systems",
+      "Arduino Uno",
+      "Template matching",
+      "Image processing",
+      "UART",
+      "PID control",
+      "Finite-state machines",
+      "Ultrasonic sensing",
+      "Obstacle detection",
+      "Motor control",
+      "Experimental testing",
+      "Arduino IDE",
+      "GitHub"
     ],
     "original_site_listing": {
       "title": "Project Arcturus (Personal Robotics Project)",
@@ -824,7 +1052,12 @@
       "Linux",
       "Hardware integration",
       "Sensor integration",
-      "Control systems"
+      "Control systems",
+      "Raspberry Pi 4",
+      "PiCamera",
+      "Motor control",
+      "Software architecture",
+      "GitHub"
     ],
     "preview_skills": [
       "Raspberry Pi",
@@ -885,7 +1118,18 @@
     "skills": [
       "CAD",
       "Mechanical design",
-      "Robotics"
+      "Robotics",
+      "SolidWorks",
+      "Underwater robotics",
+      "Remotely operated vehicles",
+      "Soldering",
+      "Wiring diagrams",
+      "Waterproofing",
+      "3D printing",
+      "Mechanism design",
+      "Motor control",
+      "Hardware integration",
+      "Prototyping"
     ],
     "original_site_listing": {
       "title": "NURobotics Club - MATE",
@@ -900,7 +1144,9 @@
     "preview_skills": [
       "CAD",
       "Mechanical design",
-      "Robotics"
+      "Robotics",
+      "SolidWorks",
+      "Underwater robotics"
     ]
   },
   {
@@ -937,7 +1183,13 @@
       "Control systems",
       "Prototyping",
       "Robotics",
-      "Motor control"
+      "Motor control",
+      "Arduino Mega",
+      "Servo motors",
+      "Mechanism design",
+      "Electronics",
+      "Experimental testing",
+      "Hardware integration"
     ],
     "original_site_listing": {
       "title": "ARM-adillo Backflipping Robot",
@@ -980,7 +1232,20 @@
       "SFML",
       "User interfaces",
       "Software architecture",
-      "Path planning"
+      "Path planning",
+      "A*",
+      "Graph search",
+      "Linux",
+      "CMake",
+      "Dijkstra's algorithm",
+      "Breadth-first search",
+      "Depth-first search",
+      "Finite-state machines",
+      "Data visualization",
+      "Unit testing",
+      "Software testing",
+      "Visual Studio",
+      "GitHub"
     ],
     "preview_description": [
       "TileMap is a map creator I originally developed for my EZ-Shop startup as a way to create a map of a grocery store and have a user navigate through the aisles. However, I was inspired to turn it into a more general map creator (such as for RPG games) and revamped it into an interesting and complex program. In this program, you are able to click on tiles to turn them into walls, make a maze or arena, save configurations, load previous configurations, and control a user in that map."
@@ -1033,7 +1298,9 @@
     "skills": [
       "Mathematics",
       "Data visualization",
-      "Programming"
+      "Programming",
+      "Numerical integration",
+      "Data analysis"
     ],
     "preview_description": [
       "This is a small project I worked on in my senior year of high school as part of my Calculus III self-study class, where I proposed a curriculum and learned material on my own for a class that was not offered at my school. This was my final project to demonstrate my knowledge."
@@ -1042,7 +1309,9 @@
     "preview_skills": [
       "Mathematics",
       "Data visualization",
-      "Programming"
+      "Programming",
+      "Numerical integration",
+      "Data analysis"
     ]
   },
   {
@@ -1062,7 +1331,14 @@
       "Embedded systems",
       "Motor control",
       "Prototyping",
-      "Mechanical design"
+      "Mechanical design",
+      "Arduino Mega",
+      "Arduino IDE",
+      "C++",
+      "Motor drivers",
+      "Electronics",
+      "Hardware integration",
+      "GitHub"
     ],
     "preview_description": [
       "This was a project for my Robotics & Engineering IV class in my senior year of high school. Unfortunately, the images taken of this project were corrupted, but it implemented an Arduino MEGA, old FRC steel and aluminium parts, four FRC motors, and two FRC motor controllers. However, the code can be found in the GitHub Repo linked to the button below."
@@ -1096,7 +1372,9 @@
       "Entrepreneurship",
       "User interfaces",
       "Software design",
-      "Market research"
+      "Market research",
+      "Project management",
+      "Software development"
     ],
     "original_site_listing": {
       "title": "EZ-Shop",
@@ -1110,7 +1388,8 @@
       "Entrepreneurship",
       "User interfaces",
       "Software design",
-      "Market research"
+      "Market research",
+      "Project management"
     ],
     "references": [
       {
@@ -1143,7 +1422,9 @@
       "Entrepreneurship",
       "Wearable sensing",
       "Prototyping",
-      "Market research"
+      "Market research",
+      "Software design",
+      "Project management"
     ],
     "original_site_listing": {
       "title": "DriverJolt",
@@ -1157,7 +1438,8 @@
       "Entrepreneurship",
       "Wearable sensing",
       "Prototyping",
-      "Market research"
+      "Market research",
+      "Software design"
     ]
   },
   {
@@ -1183,7 +1465,11 @@
       "SolidWorks",
       "Mechanical design",
       "Machining",
-      "Robotics"
+      "Robotics",
+      "CNC machining",
+      "SolidWorks CAM",
+      "Rapid prototyping",
+      "Mechanism design"
     ],
     "original_site_listing": {
       "title": "NURobotics Club - Robot Dog",
@@ -1218,7 +1504,8 @@
     "skills": [
       "Research",
       "Soft robotics",
-      "Technical writing"
+      "Technical writing",
+      "Mechanical design"
     ],
     "original_site_listing": {
       "title": "SEDS Northeastern - NASA Big Idea",
@@ -1231,7 +1518,8 @@
     "preview_skills": [
       "Research",
       "Soft robotics",
-      "Technical writing"
+      "Technical writing",
+      "Mechanical design"
     ]
   }
 ]
