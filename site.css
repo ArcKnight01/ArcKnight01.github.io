@@ -432,6 +432,31 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
   .selected-skills-label { width:100%; }
 }
 
+/* Compact listing toolbar: the same controls without a separate framed panel. */
+.skill-filter {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center;
+  gap:8px 20px; border:0; padding:0; margin:0 0 20px; background:none;
+}
+.selected-skills { grid-column:1 / -1; margin:0; }
+.skill-filter-controls { align-items:center; flex-wrap:nowrap; gap:8px; min-width:0; }
+.skill-combobox { flex:1 1 240px; max-width:none; }
+.skill-combobox label.sr-only { margin:-1px; width:1px; }
+.skill-filter-controls input[type="search"] { background:#151518; }
+.skill-clear { padding:8px 14px; white-space:nowrap; }
+.skill-filter-status {
+  justify-content:flex-end; gap:5px 14px; margin:0!important;
+  font-size:12px; line-height:1.5;
+}
+.skill-filter-status a { color:var(--muted); text-decoration:underline; }
+.skill-filter-status a:hover { color:#fc858b; }
+.skill-search-result.sr-only { margin:-1px!important; }
+@media(max-width:720px) {
+  .skill-filter { grid-template-columns:1fr; gap:6px; margin-bottom:16px; }
+  .skill-combobox { flex-basis:0; }
+  .skill-filter-controls { align-items:flex-start; }
+  .skill-filter-status { justify-content:space-between; }
+}
+
 /* Project demonstrations keep native video controls and captions visible. */
 .husky-video-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; width:100%; }
 .husky-video-grid .project-video { margin:0; align-self:start; }
