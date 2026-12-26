@@ -516,3 +516,10 @@ video:focus-visible, summary:focus-visible { outline:2px solid var(--red-text); 
 .back-link { display:inline-block; padding-top:6px; }
 .footer-top nav a, .footer-bottom a, .film > a, .subtle-link, .experience-project { padding-block:5px; }
 @media(hover:none) { .footer-top nav a, .footer-bottom a, .film > a, .subtle-link { padding-block:10px; } .footer-top nav { gap:4px 20px; } .footer-bottom > div { gap:2px 22px; } }
+
+/* Contact form delivery states. */
+#contact-form button[type="submit"]:disabled { cursor:not-allowed; opacity:.65; }
+#contact-form :is(input,textarea):read-only { cursor:wait; }
+#form-status[data-state="success"] { color:#9ce0b5; }
+#form-status[data-state="error"] { color:#ff9298; }
+.form-note a { color:var(--red-text); text-decoration:underline; text-underline-offset:3px; }
