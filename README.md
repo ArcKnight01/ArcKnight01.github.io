@@ -14,6 +14,8 @@ The site has a homepage, four main pages, twenty-three project pages, and six ex
 
 Project images combine recovered aidanrc.com media with matched Maker Portfolio originals, NEST prototype photographs, Gazebo simulation, and RViz screenshots. `media-provenance.json` records their Drive sources and match evidence. Image hover effects preserve fixed rectangular frames and respect reduced-motion preferences. Husky Carbon photograph: Silicon Synapse Lab. UniBots competition photography: Cambridge University. Videos remain hosted by their original YouTube channels.
 
+The canonical public domain is `https://www.aidanrc.com/`. Keep each generated page’s absolute canonical link, `robots.txt` sitemap declaration, and `sitemap.xml` URL list synchronized with `generated-pages.json` when changing published routes. The legacy `/home/` redirect points canonically to the root and is intentionally excluded from the sitemap.
+
 ### Project gallery and icon sources
 
 - NU-Tron assembly and MiniCOBRA workshop photos come from the project folders in Google Drive. The NU-Tron vision examples come from [NURobotics-London-Robot](https://github.com/ArcKnight01/NURobotics-London-Robot), and the two buoy frames come from [Sinkers](https://github.com/22BobbyW/Sinkers).
