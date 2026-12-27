@@ -549,3 +549,25 @@ video:focus-visible, summary:focus-visible { outline:2px solid var(--red-text); 
 #form-status[data-state="success"] { color:#9ce0b5; }
 #form-status[data-state="error"] { color:#ff9298; }
 .form-note a { color:var(--red-text); text-decoration:underline; text-underline-offset:3px; }
+
+/* Clean one-shot scroll reveals: short masked slides, with no glitch or pixelation.
+   Content remains visible without JavaScript and is never pre-hidden. */
+.js .reveal, .js .reveal.visible { opacity:1; transform:none; }
+@media(prefers-reduced-motion:no-preference) {
+  .scroll-arrive.reveal-right { animation:reveal-from-left .75s cubic-bezier(.23,.65,.25,1) var(--reveal-delay,0ms) both; }
+  .scroll-arrive.reveal-down { animation:reveal-from-top .78s cubic-bezier(.23,.65,.25,1) var(--reveal-delay,0ms) both; }
+  @keyframes reveal-from-left {
+    from { opacity:.35; transform:translate3d(-6px,0,0); clip-path:inset(0 100% 0 0); }
+    to { opacity:1; transform:none; clip-path:inset(0 0 0 0); }
+  }
+  @keyframes reveal-from-top {
+    from { opacity:.35; transform:translate3d(0,-6px,0); clip-path:inset(0 0 100% 0); }
+    to { opacity:1; transform:none; clip-path:inset(0 0 0 0); }
+  }
+  .scroll-arrive:focus-within, .scroll-arrive:target, .scroll-arrive:has(:target) {
+    animation:none!important; opacity:1; transform:none; clip-path:none;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .scroll-arrive { animation:none!important; opacity:1; transform:none; clip-path:none; }
+}
