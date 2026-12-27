@@ -16,6 +16,7 @@ test('language names and symbolic boundaries are exact', () => {
   includes(match, 'C++', 'C#', 'JavaScript', 'SFML', 'Objective-C', 'CUDA', 'A*');
   excludes(match, 'C', 'Java');
   assert.deepEqual(detect('C / Java'), ['C', 'Java']);
+  assert.deepEqual(detectSkills('C++17', ['C', 'C++']), ['C++']);
   assert.deepEqual(detect('javascriptish, sfmlx, cadillac, pythonic, c++foo'), []);
 });
 test('case, punctuation, phrases, aliases, and canonical deduplication', () => {
@@ -27,12 +28,21 @@ test('case, punctuation, phrases, aliases, and canonical deduplication', () => {
   assert.deepEqual(detectSkills('dynamic simulations; linear algebra',['Dynamic simulation','Linear algebra']), ['Dynamic simulation','Linear algebra']);
 });
 test('simulation-role fixture uses explicit skill mentions only', () => {
-  const sample = 'Develop dynamic simulations in C++ or Python. Familiarity with object oriented software development. Strong computer skills including MS Word, PowerPoint and Excel. Basic knowledge of dynamics and linear algebra a plus.';
+  const sample = 'Simulation engineering: develop dynamic simulations in C++17 or Python. Familiarity with object oriented software development. Strong computer skills including MS Word, PowerPoint and Excel. Basic knowledge of dynamics and linear algebra a plus.';
   const match = detect(sample);
   includes(match, 'C++', 'Microsoft Excel', 'Object-oriented programming', 'Python', 'Simulation', 'Software development');
   excludes(match, 'C', 'Java', 'JavaScript');
-  if (vocabulary.includes('Dynamic simulation')) includes(match, 'Dynamic simulation');
-  if (vocabulary.includes('Linear algebra')) includes(match, 'Linear algebra');
+  includes(match, 'Dynamic simulation', 'Linear algebra', 'Microsoft Word', 'Microsoft PowerPoint');
+});
+test('Microsoft application lists require product context and deduplicate aliases', () => {
+  const expected = ['Microsoft Excel', 'Microsoft PowerPoint', 'Microsoft Word'];
+  assert.deepEqual(detect('MS Word, PowerPoint and Excel.'), expected);
+  assert.deepEqual(detect('Microsoft Office: Word / PowerPoint / Excel'), expected);
+  assert.deepEqual(detect('MS Excel and MS Word; Microsoft PowerPoint, MS Excel'), expected);
+  assert.deepEqual(detect('excel in your role; use the word carefully'), []);
+  assert.deepEqual(detect('Microsoft Office'), []);
+  assert.deepEqual(detect('MS WordPress; Excelled; PowerPointish'), []);
+  assert.deepEqual(detectSkills('MS Word, PowerPoint and Excel', ['Microsoft Excel']), ['Microsoft Excel']);
 });
 test('empty and no match, no duplicates, stable ties', () => {
   assert.deepEqual(detect(''), []);

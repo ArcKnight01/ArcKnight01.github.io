@@ -26,16 +26,19 @@ const server = http.createServer((req,res) => {
       page.on('pageerror',err=>errors.push(err.message));
       await page.route('**/*',r=>r.request().url().startsWith(rootUrl)?r.continue():r.abort());
       await page.goto(rootUrl+'/'+kind+'/',{waitUntil:'domcontentloaded'});
-      await page.locator('[data-job-match]').waitFor({state:'visible'});
+      await page.locator('[data-job-match-open]').waitFor({state:'visible'});
       const normalFilter=page.locator('[data-skill-filter]');
       assert.ok(await normalFilter.isVisible());
       const originalFilterStatus=await page.locator('#skill-count').innerText();
-      await page.locator('[data-job-match] > summary').click();
+      await page.locator('[data-job-match-open]').click();
       const description=page.getByLabel('Job description',{exact:true});
-      await description.fill('C++17 or Python. Object-oriented software development, simulation. javascriptish and SFMLX. DRAPER-PRIVACY-TEST.');
+      assert.ok(await page.locator('[data-job-match][open]').isVisible());
+      assert.ok(await description.evaluate(el=>document.activeElement===el));
+      for(let i=0;i<10;i++){await page.keyboard.press('Tab');assert.ok(await page.evaluate(()=>!!document.activeElement.closest('[data-job-match]')||document.activeElement===document.body));}
+      await description.fill('C++17 or Python. Object-oriented software development, simulation, dynamic simulations and linear algebra. MS Word, PowerPoint and Excel. javascriptish and SFMLX. DRAPER-PRIVACY-TEST.');
       await page.getByRole('button',{name:'Detect skills'}).click();
       const tags=await page.locator('#job-detected-skills button').allTextContents();
-      for(const name of ['C++','Python','Object-oriented programming','Software development','Simulation']) assert.ok(tags.some(t=>t.includes(name)),name);
+      for(const name of ['C++','Python','Object-oriented programming','Software development','Simulation','Dynamic simulation','Linear algebra','Microsoft Excel','Microsoft PowerPoint','Microsoft Word']) assert.ok(tags.some(t=>t.includes(name)),name);
       assert.ok(!tags.some(t=>['C×','Java×','SFML×'].includes(t)));
       await page.getByRole('button',{name:'Remove matched skill Simulation'}).click();
       assert.ok(!(await page.locator('#job-detected-skills').innerText()).includes('Simulation'));
@@ -56,7 +59,7 @@ const server = http.createServer((req,res) => {
       const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth);
       assert.equal(overflow,false,'horizontal overflow at '+viewport.width);
       if(process.env.SCREENSHOT_DIR){
-        await page.locator('[data-job-match] > summary').evaluate(el=>el.scrollIntoView({block:'start'}));
+        await page.locator('[data-job-match]').evaluate(el=>el.scrollTo({top:0,behavior:'instant'}));
         await page.screenshot({path:path.join(process.env.SCREENSHOT_DIR,kind+'-jobmatch.png')});
         if(kind==='experience'){
           await page.locator('#job-match-heading').evaluate(el=>el.scrollIntoView({block:'start'}));
@@ -71,7 +74,9 @@ const server = http.createServer((req,res) => {
       assert.match(await page.locator('#job-match-status').innerText(),/No matching skills/);
       assert.ok(await page.getByRole('button',{name:'Rank matching work'}).isDisabled());
       // Existing normal skill filter retains its URL and AND semantics.
-      await page.locator('[data-job-match] > summary').click();
+      await page.keyboard.press('Escape');
+      assert.ok(!(await page.locator('[data-job-match]').isVisible()));
+      assert.ok(await page.locator('[data-job-match-open]').evaluate(el=>document.activeElement===el));
       await page.locator('#skill-search').fill('Python');
       await page.getByRole('option',{name:'Python',exact:true}).click();
       await page.locator('#skill-search').fill('C++');

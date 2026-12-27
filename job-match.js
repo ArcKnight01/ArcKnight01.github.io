@@ -22,8 +22,9 @@
     'python3': 'Python',
     'simulations': 'Simulation',
     'ms excel': 'Microsoft Excel',
-    'word powerpoint and excel': 'Microsoft Excel',
-    'word powerpoint excel': 'Microsoft Excel',
+    'ms word': 'Microsoft Word',
+    'ms powerpoint': 'Microsoft PowerPoint',
+    'powerpoint': 'Microsoft PowerPoint',
     'computer aided design': 'CAD',
   };
 
@@ -73,6 +74,17 @@
       lastEnd = candidate.end;
       matched.add(candidate.skill);
     }
+    // Unqualified "word" and "excel" are ordinary words, not aliases. Only
+    // an explicit Microsoft/MS-qualified, punctuation/conjunction-separated
+    // app list supplies their product context. PowerPoint is a product name.
+    const officeLists = /\b(?:microsoft|ms)\s+(?:office\s*[:(]?\s*)?(?:word|powerpoint|excel)\b(?:\s*(?:[,;/]\s*(?:(?:and|or)\s+)?|(?:and|or)\s+|&\s*)(?:(?:microsoft|ms)\s+)?(?:word|powerpoint|excel)\b)*/gu;
+    const officeLabels = {word: 'Microsoft Word', powerpoint: 'Microsoft PowerPoint', excel: 'Microsoft Excel'};
+    for (const group of String(description).normalize('NFKC').toLowerCase().matchAll(officeLists)) {
+      for (const app of group[0].matchAll(/\b(?:word|powerpoint|excel)\b/g)) {
+        const skill = officeLabels[app[0]];
+        if (canonicalNames.has(skill)) matched.add(skill);
+      }
+    }
     return [...matched].sort((a, b) => a.localeCompare(b));
   }
 
@@ -90,7 +102,9 @@
   }
   if (typeof document === 'undefined') return;
   const panel = document.querySelector('[data-job-match]');
-  if (!panel) return;
+  const opener = document.querySelector('[data-job-match-open]');
+  if (!panel || !opener || typeof panel.showModal !== 'function') return;
+  const close = panel.querySelector('#job-match-close');
 
   const vocabulary = typeof portfolioSkillVocabulary !== 'undefined' ? portfolioSkillVocabulary : [];
   const aliases = typeof portfolioSkillAliases !== 'undefined' ? portfolioSkillAliases : {};
@@ -266,11 +280,35 @@
       status.textContent = ranked.length
         ? ranked.length + ' matching portfolio entries, ranked by unique matched skill count.'
         : 'No portfolio entries carry the selected skills. Adjust the tags and try again.';
+      if (ranked.length && panel.open) {
+        const heading = results.querySelector('h3');
+        heading.focus({preventScroll: true});
+        heading.scrollIntoView({block: 'start', behavior: 'instant'});
+      }
     } catch {
       if (request === generation) status.textContent = 'Could not load both catalogs. Try ranking again.';
     } finally {
       if (request === generation) rank.disabled = !selected.length;
     }
   });
-  panel.hidden = false;
+  opener.addEventListener('click', () => {
+    panel.showModal();
+    description.focus();
+  });
+  close.addEventListener('click', () => panel.close());
+  panel.addEventListener('close', () => opener.focus());
+  // Dismiss only a pointer click that both starts and finishes on the backdrop.
+  let backdropPointerDown = false;
+  function onBackdrop(event) {
+    const rect = panel.getBoundingClientRect();
+    return event.target === panel && (event.clientX < rect.left || event.clientX > rect.right ||
+      event.clientY < rect.top || event.clientY > rect.bottom);
+  }
+  panel.addEventListener('pointerdown', event => { backdropPointerDown = onBackdrop(event); });
+  panel.addEventListener('pointercancel', () => { backdropPointerDown = false; });
+  panel.addEventListener('click', event => {
+    if (backdropPointerDown && onBackdrop(event)) panel.close();
+    backdropPointerDown = false;
+  });
+  opener.hidden = false;
 }());
