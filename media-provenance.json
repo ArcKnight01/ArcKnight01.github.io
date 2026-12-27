@@ -506,5 +506,40 @@
     "asset": "assets/nuwave-actual-rov.jpg",
     "match": "Owner-provided photograph, 1152 × 1536 JPEG rendition, no EXIF metadata",
     "type": "owner-provided project photograph"
+  },
+  {
+    "source": "https://github.com/ArcKnight01/GraphSimulator/blob/main/docs/images/graphsimulator-interface.png",
+    "source_name": "graphsimulator-interface.png",
+    "asset": "assets/graphsimulator-interface.png",
+    "match": "Original owner-provided coursework screenshot; pixel-preserving PNG re-encoding",
+    "type": "coursework screenshot"
+  },
+  {
+    "source": "https://github.com/ArcKnight01/GraphSimulator/blob/main/docs/images/graphsimulator-nodes.png",
+    "source_name": "graphsimulator-nodes.png",
+    "asset": "assets/graphsimulator-nodes.png",
+    "match": "Original owner-provided coursework screenshot; pixel-preserving PNG re-encoding",
+    "type": "coursework screenshot"
+  },
+  {
+    "source": "https://github.com/ArcKnight01/GraphSimulator/blob/main/docs/images/graphsimulator-connected-graph.png",
+    "source_name": "graphsimulator-connected-graph.png",
+    "asset": "assets/graphsimulator-connected-graph.png",
+    "match": "Original owner-provided coursework screenshot; pixel-preserving PNG re-encoding",
+    "type": "coursework screenshot"
+  },
+  {
+    "source": "https://github.com/ArcKnight01/GraphSimulator/blob/main/docs/images/graphsimulator-pathfind-interface.png",
+    "source_name": "graphsimulator-pathfind-interface.png",
+    "asset": "assets/graphsimulator-pathfind-interface.png",
+    "match": "Original owner-provided coursework screenshot; pixel-preserving PNG re-encoding",
+    "type": "coursework screenshot"
+  },
+  {
+    "source": "https://github.com/ArcKnight01/GraphSimulator/blob/main/docs/images/graphsimulator-cost-prototype.png",
+    "source_name": "graphsimulator-cost-prototype.png",
+    "asset": "assets/graphsimulator-cost-prototype.png",
+    "match": "Original owner-provided coursework screenshot; pixel-preserving PNG re-encoding",
+    "type": "coursework screenshot"
   }
 ]

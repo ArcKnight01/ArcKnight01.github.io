@@ -1388,6 +1388,63 @@
     ]
   },
   {
+    "id": "graphsimulator",
+    "title": "GraphSimulator",
+    "subtitle": "Discrete Structures AE3 · December 2022",
+    "category": "Software",
+    "route": "graphsimulator",
+    "summary": "An interactive 2D graph visualizer in C# and Unity, with an experimental A* pathfinding prototype.",
+    "sections": [
+      {
+        "heading": "Constructing undirected graphs",
+        "text": "I created a graphical interface providing modes for placing ordinary, start and end nodes and connecting pairs of vertices. The nodes are represented by cyan, green and red markers, respectively. Nodes store their neighbours, and the application draws white lines to represent undirected edges. This was the completed interactive demonstration."
+      },
+      {
+        "heading": "Experimental A* pathfinding",
+        "text": "I explored A* by implementing distance-based cost functions, open and closed node lists, neighbour traversal and parent references. Although graph creation was demonstrated, the original coursework reported a NullReferenceException in the pathfinding visualization. The prototype did not establish a correct shortest-path solution; a highlighted route cannot be inferred from these screenshots."
+      },
+      {
+        "heading": "Related project: TileMap and AStarTileMap",
+        "text": "This project explored graph construction and pathfinding early in my undergraduate studies. My related TileMap and AStarTileMap projects later explored map editors and interactive path planning in C++ and SFML. They are separate implementations, with AStarTileMap demonstrating search on tiled maps."
+      },
+      {
+        "heading": "Project resources",
+        "text": "https://github.com/ArcKnight01/GraphSimulator\n/tilemap-sfml-project/"
+      }
+    ],
+    "status": "Historical coursework · graph editor completed; pathfinding prototype unfinished",
+    "source": "https://github.com/ArcKnight01/GraphSimulator",
+    "paragraphs": [
+      "For my Discrete Structures AE3 coursework at Northeastern University in December 2022, I developed an interactive 2D graph visualizer using Unity and C#. The project explored how undirected graphs, vertices, edges and graph-search algorithms could be represented visually and translated into software. It was released in January 2023."
+    ],
+    "skills": [
+      "C#",
+      "Graph search",
+      "A*",
+      "Data structures",
+      "User interfaces",
+      "Algorithm design",
+      "Object-oriented programming",
+      "Software debugging",
+      "Data visualization",
+      "GitHub",
+      "Programming"
+    ],
+    "preview_description": [
+      "For my Discrete Structures AE3 coursework at Northeastern University in December 2022, I developed an interactive 2D graph visualizer using Unity and C#. The project explored how undirected graphs, vertices, edges and graph-search algorithms could be represented visually and translated into software. It was released in January 2023.",
+      "I created a graphical interface providing modes for placing ordinary, start and end nodes and connecting pairs of vertices. The nodes are represented by cyan, green and red markers, respectively. Nodes store their neighbours, and the application draws white lines to represent undirected edges. This was the completed interactive demonstration.",
+      "I explored A* by implementing distance-based cost functions, open and closed node lists, neighbour traversal and parent references. Although graph creation was demonstrated, the original coursework reported a NullReferenceException in the pathfinding visualization. The prototype did not establish a correct shortest-path solution; a highlighted route cannot be inferred from these screenshots."
+    ],
+    "preview_description_source": "Owner-provided original coursework report and public source repository",
+    "preview_skills": [
+      "C#",
+      "Graph search",
+      "A*",
+      "Data structures",
+      "User interfaces"
+    ]
+  },
+  {
     "id": "calculus-iii-graph-project",
     "title": "Calculus III Graph Project",
     "subtitle": "Self-directed mathematics",

@@ -239,7 +239,8 @@
       "https://github.com/ArcKnight01/AStarTileMap",
       "https://github.com/ArcKnight01/AStarTileMap/tree/refactor_pathplanning",
       "/go2-terrain-navigation/",
-      "/ez-shop-llc-start-up/"
+      "/ez-shop-llc-start-up/",
+      "/graphsimulator/"
     ]
   },
   "silicon-synapse-lab": {
@@ -738,6 +739,34 @@
         "title": "Surveillance Robot demonstration (moving, slow motion)",
         "url": "https://youtu.be/4Ku2FZpDZME"
       }
+    ]
+  },
+  "graphsimulator": {
+    "images": [
+      {
+        "src": "assets/graphsimulator-interface.png",
+        "alt": "Original Unity graph-creation interface before vertex placement."
+      },
+      {
+        "src": "assets/graphsimulator-nodes.png",
+        "alt": "Cyan ordinary nodes, a green start node and a red end node."
+      },
+      {
+        "src": "assets/graphsimulator-connected-graph.png",
+        "alt": "Manually constructed undirected graph; the selected vertex is highlighted in yellow."
+      },
+      {
+        "src": "assets/graphsimulator-pathfind-interface.png",
+        "alt": "Constructed graph with the experimental PathFind control; white lines represent graph edges, not a verified shortest path."
+      },
+      {
+        "src": "assets/graphsimulator-cost-prototype.png",
+        "alt": "Original C# prototype distance and cost functions; accumulated shortest-path cost was not verified."
+      }
+    ],
+    "links": [
+      "https://github.com/ArcKnight01/GraphSimulator",
+      "/tilemap-sfml-project/"
     ]
   }
 }
