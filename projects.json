@@ -81,7 +81,29 @@
       "Software testing",
       "Simulation validation",
       "Git",
-      "GitHub"
+      "GitHub",
+      "Linear algebra",
+      "Mathematical modeling",
+      "Motion planning",
+      "Benchmarking",
+      "Technical reporting",
+      "Test automation",
+      "Software verification",
+      "Performance metrics",
+      "Software debugging",
+      "colcon",
+      "GitLab",
+      "Data structures",
+      "Algorithm design",
+      "Localization",
+      "Mapping",
+      "Sensor data analysis",
+      "Engineering design reviews",
+      "Build systems",
+      "Command-line tooling",
+      "Object-oriented programming",
+      "Unit testing",
+      "Regression testing"
     ],
     "preview_description": [
       "For EECE 5554 Robot Sensing and Navigation, we developed a terrain-aware navigation stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating probabilistic elevation mapping, traversability estimation, A* path planning and trajectory tracking. We evaluated a custom C++/CUDA elevation mapper against the elevation_mapping_cupy baseline on a six-goal rough-terrain course, and investigated the effect of traversability weights on route selection in an eleven-goal maze.",
@@ -188,7 +210,35 @@
       "Simulation validation",
       "Git",
       "GitHub",
-      "Technical documentation"
+      "Technical documentation",
+      "Linear algebra",
+      "Differential equations",
+      "Numerical methods",
+      "Mathematical modeling",
+      "Dynamic simulation",
+      "Motion planning",
+      "Trajectory optimization",
+      "Benchmarking",
+      "Technical reporting",
+      "Test automation",
+      "Software verification",
+      "Performance metrics",
+      "Software debugging",
+      "C++17",
+      "Eigen",
+      "GoogleTest",
+      "pytest",
+      "colcon",
+      "GitLab",
+      "Algorithm design",
+      "Localization",
+      "Sensor data analysis",
+      "Engineering design reviews",
+      "Build systems",
+      "Command-line tooling",
+      "Object-oriented programming",
+      "Unit testing",
+      "Regression testing"
     ],
     "preview_description": [
       "For EECE 5550 Mobile Robotics, we developed a modular, terrain-aware locomotion stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating contact-aided state estimation, gait and foothold planning, centroidal nonlinear model predictive control (NMPC) and whole-body control (WBC). We evaluated our custom controller against a hybrid implementation and the Legubiao baseline on a 16-waypoint rough-terrain course.",
@@ -282,7 +332,19 @@
       "Rapid prototyping",
       "Git",
       "GitHub",
-      "Technical documentation"
+      "Technical documentation",
+      "Numerical methods",
+      "Mathematical modeling",
+      "Technical reporting",
+      "Technical presentations",
+      "Test automation",
+      "Software verification",
+      "Software debugging",
+      "Localization",
+      "Sensor data analysis",
+      "Engineering design reviews",
+      "Command-line tooling",
+      "Unit testing"
     ],
     "preview_description": [
       "For our Northeastern Mechanical Engineering Capstone, Team 15 designed and developed a mass-adjustable, instrumented RC race car to investigate and visualize vehicle load transfer and its effects on handling. The platform used a modified Traxxas chassis with adjustable center of mass and track width, with an adjustable wheelbase explored during the design phase. It was intended as a teaching platform for ME 4690, Fundamentals of High-Performance Road Vehicle Dynamics.",
@@ -345,7 +407,16 @@
       "Data visualization",
       "Mathematics",
       "Software testing",
-      "Simulation validation"
+      "Simulation validation",
+      "Linear algebra",
+      "Differential equations",
+      "Numerical methods",
+      "Mathematical modeling",
+      "Dynamic simulation",
+      "Technical reporting",
+      "Technical presentations",
+      "Software debugging",
+      "Algorithm design"
     ],
     "preview_description": [
       "For ME 5250 Robotics Mechanics & Control, I completed two projects exploring robot kinematics: the motion analysis of a two-degree-of-freedom underactuated hand mechanism, and the spatial forward and inverse kinematics of a six-degree-of-freedom UR5e robotic arm. The projects combined mathematical derivation, numerical analysis, CAD modeling, prototyping and simulation.",
@@ -430,7 +501,14 @@
       "DroneKit",
       "Control systems",
       "Simulation",
-      "System integration"
+      "System integration",
+      "Dynamic simulation",
+      "Motion planning",
+      "Software debugging",
+      "colcon",
+      "Mapping",
+      "Sensor data analysis",
+      "Build systems"
     ],
     "preview_description": [
       "During my undergraduate research at Professor Alireza Ramezani’s Silicon Synapse Lab at Northeastern’s Institute for Experiential Robotics, I worked on Husky Carbon, a biomimetic multimodal quadrupedal robot capable of walking, trotting, running and flying in simulation. My research involved model-based locomotion, multimodal control, perception and autonomous navigation, using Gazebo 11, ROS Noetic, Ubuntu 20.04 and ArduPilot.",
@@ -486,7 +564,11 @@
       "Reinforcement learning",
       "Numerical optimization",
       "Robot kinematics",
-      "Simulation"
+      "Simulation",
+      "Linear algebra",
+      "Numerical methods",
+      "Software debugging",
+      "Algorithm design"
     ],
     "preview_description": [
       "I began working on a behavior-cloning project for the Unitree G1 humanoid, utilizing human motion captured with OptiTrack as reference data. I completed the General Motion Retargeting (GMR) workflow and my numerical inverse kinematics implementation in Python, using MuJoCo to visualize the retargeted motions. I have since begun exploring MJLab for training reinforcement learning policies to track these reference motions. The project remains in progress, with a graduate student in Professor Seth Hutchinson's lab serving as my point of contact. I plan to share the completed work with Professor Alireza Ramezani, as agreed with him.",
@@ -611,7 +693,9 @@
       "Git",
       "GitHub",
       "Technical documentation",
-      "System integration"
+      "System integration",
+      "Software debugging",
+      "Algorithm design"
     ],
     "original_site_listing": {
       "title": "Northeastern University London UniBots UK Competition",
@@ -700,7 +784,11 @@
       "GitHub",
       "Git Bash",
       "SSH",
-      "Technical documentation"
+      "Technical documentation",
+      "Technical presentations",
+      "Software debugging",
+      "Data structures",
+      "Algorithm design"
     ],
     "original_site_listing": {
       "title": "MIT Lincoln Labs BeaverWorks Summer Institute AUV Challenge \"Sinkers\" Robot",
@@ -772,7 +860,8 @@
       "Rapid prototyping",
       "Electromechanical prototyping",
       "Project management",
-      "Hardware integration"
+      "Hardware integration",
+      "GitLab"
     ],
     "original_site_listing": {
       "title": "SEDS Northeastern - NEST",
@@ -832,7 +921,8 @@
       "Software testing",
       "Technical documentation",
       "Git",
-      "GitHub"
+      "GitHub",
+      "Software debugging"
     ],
     "original_site_listing": {
       "title": "MIT Lincoln Labs BeaverWorks Summer Institute 'Build A CubeSat\" Internship/TA-ship",
@@ -888,7 +978,8 @@
       "Mechanism design",
       "Hardware integration",
       "Technical documentation",
-      "Project management"
+      "Project management",
+      "Software debugging"
     ],
     "original_site_listing": {
       "title": "VEX Robotics",
@@ -935,7 +1026,8 @@
       "3D printing",
       "Mechanical design",
       "Experimental testing",
-      "Prototyping"
+      "Prototyping",
+      "Software debugging"
     ],
     "original_site_listing": {
       "title": "RoboSail Autonomous Sailing Robot",
@@ -989,7 +1081,8 @@
       "Motor control",
       "Experimental testing",
       "Arduino IDE",
-      "GitHub"
+      "GitHub",
+      "Software debugging"
     ],
     "original_site_listing": {
       "title": "Project Arcturus (Personal Robotics Project)",
@@ -1057,7 +1150,8 @@
       "PiCamera",
       "Motor control",
       "Software architecture",
-      "GitHub"
+      "GitHub",
+      "Software debugging"
     ],
     "preview_skills": [
       "Raspberry Pi",
@@ -1189,7 +1283,8 @@
       "Mechanism design",
       "Electronics",
       "Experimental testing",
-      "Hardware integration"
+      "Hardware integration",
+      "Software debugging"
     ],
     "original_site_listing": {
       "title": "ARM-adillo Backflipping Robot",
@@ -1245,7 +1340,19 @@
       "Unit testing",
       "Software testing",
       "Visual Studio",
-      "GitHub"
+      "GitHub",
+      "Benchmarking",
+      "Test automation",
+      "Software verification",
+      "Performance metrics",
+      "Software debugging",
+      "CTest",
+      "Data structures",
+      "Algorithm design",
+      "Build systems",
+      "Command-line tooling",
+      "Object-oriented programming",
+      "Regression testing"
     ],
     "preview_description": [
       "TileMap is a map creator I originally developed for my EZ-Shop startup as a way to create a map of a grocery store and have a user navigate through the aisles. However, I was inspired to turn it into a more general map creator (such as for RPG games) and revamped it into an interesting and complex program. In this program, you are able to click on tiles to turn them into walls, make a maze or arena, save configurations, load previous configurations, and control a user in that map."
@@ -1300,7 +1407,8 @@
       "Data visualization",
       "Programming",
       "Numerical integration",
-      "Data analysis"
+      "Data analysis",
+      "Software debugging"
     ],
     "preview_description": [
       "This is a small project I worked on in my senior year of high school as part of my Calculus III self-study class, where I proposed a curriculum and learned material on my own for a class that was not offered at my school. This was my final project to demonstrate my knowledge."
@@ -1338,7 +1446,8 @@
       "Motor drivers",
       "Electronics",
       "Hardware integration",
-      "GitHub"
+      "GitHub",
+      "Software debugging"
     ],
     "preview_description": [
       "This was a project for my Robotics & Engineering IV class in my senior year of high school. Unfortunately, the images taken of this project were corrupted, but it implemented an Arduino MEGA, old FRC steel and aluminium parts, four FRC motors, and two FRC motor controllers. However, the code can be found in the GitHub Repo linked to the button below."
@@ -1374,7 +1483,8 @@
       "Software design",
       "Market research",
       "Project management",
-      "Software development"
+      "Software development",
+      "Software debugging"
     ],
     "original_site_listing": {
       "title": "EZ-Shop",
