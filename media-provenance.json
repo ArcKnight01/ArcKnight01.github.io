@@ -541,5 +541,47 @@
     "asset": "assets/graphsimulator-cost-prototype.png",
     "match": "Original owner-provided coursework screenshot; pixel-preserving PNG re-encoding",
     "type": "coursework screenshot"
+  },
+  {
+    "source": "ME4550 team design proposal and component design report, Spring 2025",
+    "source_name": "Original team proposal sketch showing the proposed compressing garbage can.",
+    "asset": "assets/garbage-concept.webp",
+    "match": "Cropped figure from original coursework report; private report itself not published",
+    "type": "Coursework report figure"
+  },
+  {
+    "source": "ME4550 team design proposal and component design report, Spring 2025",
+    "source_name": "Team component-report calculations for the static loading of the bottom compression plate.",
+    "asset": "assets/garbage-plate-analysis.webp",
+    "match": "Cropped figure from original coursework report; private report itself not published",
+    "type": "Coursework report figure"
+  },
+  {
+    "source": "ME4550 team design proposal and component design report, Spring 2025",
+    "source_name": "Team component-report power screw torque and efficiency calculations.",
+    "asset": "assets/garbage-screw-analysis.webp",
+    "match": "Cropped figure from original coursework report; private report itself not published",
+    "type": "Coursework report figure"
+  },
+  {
+    "source": "ME4508 team design report draft and convergence analysis, Spring 2025",
+    "source_name": "Original quadruped-leg SolidWorks model in two configurations.",
+    "asset": "assets/mecd-original-cad.webp",
+    "match": "Cropped figure from original coursework report; private report itself not published",
+    "type": "Coursework report figure"
+  },
+  {
+    "source": "ME4508 team design report draft and convergence analysis, Spring 2025",
+    "source_name": "Revised SolidWorks model showing material-removal design iteration.",
+    "asset": "assets/mecd-improved-cad.webp",
+    "match": "Cropped figure from original coursework report; private report itself not published",
+    "type": "Coursework report figure"
+  },
+  {
+    "source": "ME4508 team design report draft and convergence analysis, Spring 2025",
+    "source_name": "Abaqus finite-element mesh of the original leg model from the coursework report.",
+    "asset": "assets/mecd-mesh.webp",
+    "match": "Cropped figure from original coursework report; private report itself not published",
+    "type": "Coursework report figure"
   }
 ]
