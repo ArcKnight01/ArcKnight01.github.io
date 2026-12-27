@@ -1260,7 +1260,6 @@
       "These are images I took of various stages of the ARM-adillo robot's development before settling on the final design.",
       "Success!",
       "Watch ARM-adillo do a backflip. Although not very heavy in terms of coding, designing this robot to do so was an interesting engineering challenge!",
-      "View More Projects",
       "Mechanism and iteration",
       "Two TorqueNADO DC motors drove the long arms that pushed the robot off the ground. Smaller servo-driven arms caught the robot and lowered it after the flip. Iteration focused on gearbox alignment and motor timing so that the two sides moved together."
     ],
