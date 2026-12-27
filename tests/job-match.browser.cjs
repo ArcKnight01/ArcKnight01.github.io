@@ -38,8 +38,8 @@ const server = http.createServer((req,res) => {
       await description.fill('C++17 or Python. Object-oriented software development, simulation, dynamic simulations and linear algebra. MS Word, PowerPoint and Excel. javascriptish and SFMLX. DRAPER-PRIVACY-TEST.');
       await page.getByRole('button',{name:'Detect skills'}).click();
       const tags=await page.locator('#job-detected-skills button').allTextContents();
-      for(const name of ['C++','Python','Object-oriented programming','Software development','Simulation','Dynamic simulation','Linear algebra','Microsoft Excel','Microsoft PowerPoint','Microsoft Word']) assert.ok(tags.some(t=>t.includes(name)),name);
-      assert.ok(!tags.some(t=>['C×','Java×','SFML×'].includes(t)));
+      for(const name of ['C++17','Python','Object-oriented programming','Software development','Simulation','Dynamic simulation','Linear algebra','Microsoft Excel','Microsoft PowerPoint','Microsoft Word']) assert.ok(tags.some(t=>t===name+'×'),name);
+      assert.ok(!tags.some(t=>['C×','C++×','Java×','SFML×'].includes(t)));
       await page.getByRole('button',{name:'Remove matched skill Simulation'}).click();
       assert.ok(!(await page.locator('#job-detected-skills').innerText()).includes('Simulation'));
       await page.getByLabel('Add a portfolio skill').selectOption('Simulation');

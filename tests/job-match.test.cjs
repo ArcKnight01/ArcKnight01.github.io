@@ -13,10 +13,11 @@ const excludes = (haystack, ...unexpected) => unexpected.forEach(skill => assert
 
 test('language names and symbolic boundaries are exact', () => {
   const match = detect('C++17, C#, JavaScript, SFML; Objective-C. C++/CUDA. A*');
-  includes(match, 'C++', 'C#', 'JavaScript', 'SFML', 'Objective-C', 'CUDA', 'A*');
+  includes(match, 'C++', 'C++17', 'C#', 'JavaScript', 'SFML', 'Objective-C', 'CUDA', 'A*');
   excludes(match, 'C', 'Java');
   assert.deepEqual(detect('C / Java'), ['C', 'Java']);
   assert.deepEqual(detectSkills('C++17', ['C', 'C++']), ['C++']);
+  assert.deepEqual(detect('C++17'), ['C++17']);
   assert.deepEqual(detect('javascriptish, sfmlx, cadillac, pythonic, c++foo'), []);
 });
 test('case, punctuation, phrases, aliases, and canonical deduplication', () => {
@@ -30,8 +31,8 @@ test('case, punctuation, phrases, aliases, and canonical deduplication', () => {
 test('simulation-role fixture uses explicit skill mentions only', () => {
   const sample = 'Simulation engineering: develop dynamic simulations in C++17 or Python. Familiarity with object oriented software development. Strong computer skills including MS Word, PowerPoint and Excel. Basic knowledge of dynamics and linear algebra a plus.';
   const match = detect(sample);
-  includes(match, 'C++', 'Microsoft Excel', 'Object-oriented programming', 'Python', 'Simulation', 'Software development');
-  excludes(match, 'C', 'Java', 'JavaScript');
+  includes(match, 'C++17', 'Microsoft Excel', 'Object-oriented programming', 'Python', 'Simulation', 'Software development');
+  excludes(match, 'C', 'C++', 'Java', 'JavaScript');
   includes(match, 'Dynamic simulation', 'Linear algebra', 'Microsoft Word', 'Microsoft PowerPoint');
 });
 test('Microsoft application lists require product context and deduplicate aliases', () => {
