@@ -14,10 +14,8 @@
 <figure class="shot"><a href="/assets/go2-rviz-mapping.webp"><img alt="RViz · estimated elevation map and planned waypoints" fetchpriority="high" height="911" src="/assets/go2-rviz-mapping.webp" width="828"/><span aria-hidden="true">RViz · estimated elevation map and planned waypoints</span></a></figure>
 </section>
 <section class="chapter wide">
-<div class="story"><dl class="metrics">
-<div><dt>Mean goals reached</dt><dd>5.7 of 6</dd></div>
-<div><dt>Mean cross-track error</dt><dd>0.49 m</dd></div>
-<div><dt>Completed runs</dt><dd>2 of 3</dd></div></dl></div>
+<div class="story"><dl class="metrics" style="grid-template-columns:1fr">
+<div><dt>Mean cross-track error</dt><dd>0.49 m</dd></div></dl></div>
 </section>
 <section class="chapter paired">
 <div class="story">
@@ -44,13 +42,13 @@
 <section class="chapter paired">
 <div class="story">
 <h2>Six-goal rough-terrain course</h2>
-<p>Each mapper was evaluated over three runs using the same locomotion controller. The custom mapper reached 5.7 of six goals on average and completed two runs, while CuPy averaged 2.7 goals and did not complete the course. Mean cross-track error decreased from 0.66 m to 0.49 m. Simulator ground truth allowed us to distinguish actual tracking error from errors in the estimated trajectory, highlighting the effects of localization drift.</p></div>
+<p>Each mapper was evaluated over three runs using the same locomotion controller. Mean cross-track error decreased from 0.66 m to 0.49 m. Simulator ground truth allowed us to distinguish actual tracking error from errors in the estimated trajectory, highlighting the effects of localization drift.</p></div>
 <figure class="shot"><a href="/assets/go2-mapper-routes.webp"><img alt="Six-goal course · simulator and estimated routes by mapper" height="1433" loading="lazy" src="/assets/go2-mapper-routes.webp" width="1442"/><span aria-hidden="true">Six-goal course · simulator and estimated routes by mapper</span></a></figure>
 </section>
 <section class="chapter paired">
 <div class="story">
 <h2>Traversability-weight sensitivity</h2>
-<p>On the eleven-goal maze, traversability weights of 1, 10 and 20 resulted in means of 5.7, 7.3 and 7.7 goals reached respectively. Higher weights improved navigation on this course, although stairs and the second barrier continued to limit completion. Sensor blind spots and unobserved cells could also prevent the planner from finding physically traversable routes.</p></div>
+<p>On the eleven-goal maze, we evaluated traversability weights of 1, 10 and 20. Higher weights improved navigation on this course, although stairs and the second barrier continued to limit completion. Sensor blind spots and unobserved cells could also prevent the planner from finding physically traversable routes.</p></div>
 <figure class="shot"><a href="/assets/go2-maze.webp"><img alt="Maze paths for three traversability weights" height="1581" loading="lazy" src="/assets/go2-maze.webp" width="1442"/><span aria-hidden="true">Maze paths for three traversability weights</span></a></figure>
 </section>
 
