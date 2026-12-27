@@ -92,7 +92,18 @@
       "Performance metrics",
       "Software debugging",
       "colcon",
-      "GitLab"
+      "GitLab",
+      "Data structures",
+      "Algorithm design",
+      "Localization",
+      "Mapping",
+      "Sensor data analysis",
+      "Engineering design reviews",
+      "Build systems",
+      "Command-line tooling",
+      "Object-oriented programming",
+      "Unit testing",
+      "Regression testing"
     ],
     "preview_description": [
       "For EECE 5554 Robot Sensing and Navigation, we developed a terrain-aware navigation stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating probabilistic elevation mapping, traversability estimation, A* path planning and trajectory tracking. We evaluated a custom C++/CUDA elevation mapper against the elevation_mapping_cupy baseline on a six-goal rough-terrain course, and investigated the effect of traversability weights on route selection in an eleven-goal maze.",
@@ -218,7 +229,16 @@
       "GoogleTest",
       "pytest",
       "colcon",
-      "GitLab"
+      "GitLab",
+      "Algorithm design",
+      "Localization",
+      "Sensor data analysis",
+      "Engineering design reviews",
+      "Build systems",
+      "Command-line tooling",
+      "Object-oriented programming",
+      "Unit testing",
+      "Regression testing"
     ],
     "preview_description": [
       "For EECE 5550 Mobile Robotics, we developed a modular, terrain-aware locomotion stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating contact-aided state estimation, gait and foothold planning, centroidal nonlinear model predictive control (NMPC) and whole-body control (WBC). We evaluated our custom controller against a hybrid implementation and the Legubiao baseline on a 16-waypoint rough-terrain course.",
@@ -319,7 +339,12 @@
       "Technical presentations",
       "Test automation",
       "Software verification",
-      "Software debugging"
+      "Software debugging",
+      "Localization",
+      "Sensor data analysis",
+      "Engineering design reviews",
+      "Command-line tooling",
+      "Unit testing"
     ],
     "preview_description": [
       "For our Northeastern Mechanical Engineering Capstone, Team 15 designed and developed a mass-adjustable, instrumented RC race car to investigate and visualize vehicle load transfer and its effects on handling. The platform used a modified Traxxas chassis with adjustable center of mass and track width, with an adjustable wheelbase explored during the design phase. It was intended as a teaching platform for ME 4690, Fundamentals of High-Performance Road Vehicle Dynamics.",
@@ -390,7 +415,8 @@
       "Dynamic simulation",
       "Technical reporting",
       "Technical presentations",
-      "Software debugging"
+      "Software debugging",
+      "Algorithm design"
     ],
     "preview_description": [
       "For ME 5250 Robotics Mechanics & Control, I completed two projects exploring robot kinematics: the motion analysis of a two-degree-of-freedom underactuated hand mechanism, and the spatial forward and inverse kinematics of a six-degree-of-freedom UR5e robotic arm. The projects combined mathematical derivation, numerical analysis, CAD modeling, prototyping and simulation.",
@@ -479,7 +505,10 @@
       "Dynamic simulation",
       "Motion planning",
       "Software debugging",
-      "colcon"
+      "colcon",
+      "Mapping",
+      "Sensor data analysis",
+      "Build systems"
     ],
     "preview_description": [
       "During my undergraduate research at Professor Alireza Ramezani’s Silicon Synapse Lab at Northeastern’s Institute for Experiential Robotics, I worked on Husky Carbon, a biomimetic multimodal quadrupedal robot capable of walking, trotting, running and flying in simulation. My research involved model-based locomotion, multimodal control, perception and autonomous navigation, using Gazebo 11, ROS Noetic, Ubuntu 20.04 and ArduPilot.",
@@ -538,7 +567,8 @@
       "Simulation",
       "Linear algebra",
       "Numerical methods",
-      "Software debugging"
+      "Software debugging",
+      "Algorithm design"
     ],
     "preview_description": [
       "I began working on a behavior-cloning project for the Unitree G1 humanoid, utilizing human motion captured with OptiTrack as reference data. I completed the General Motion Retargeting (GMR) workflow and my numerical inverse kinematics implementation in Python, using MuJoCo to visualize the retargeted motions. I have since begun exploring MJLab for training reinforcement learning policies to track these reference motions. The project remains in progress, with a graduate student in Professor Seth Hutchinson's lab serving as my point of contact. I plan to share the completed work with Professor Alireza Ramezani, as agreed with him.",
@@ -664,7 +694,8 @@
       "GitHub",
       "Technical documentation",
       "System integration",
-      "Software debugging"
+      "Software debugging",
+      "Algorithm design"
     ],
     "original_site_listing": {
       "title": "Northeastern University London UniBots UK Competition",
@@ -755,7 +786,9 @@
       "SSH",
       "Technical documentation",
       "Technical presentations",
-      "Software debugging"
+      "Software debugging",
+      "Data structures",
+      "Algorithm design"
     ],
     "original_site_listing": {
       "title": "MIT Lincoln Labs BeaverWorks Summer Institute AUV Challenge \"Sinkers\" Robot",
@@ -1313,7 +1346,13 @@
       "Software verification",
       "Performance metrics",
       "Software debugging",
-      "CTest"
+      "CTest",
+      "Data structures",
+      "Algorithm design",
+      "Build systems",
+      "Command-line tooling",
+      "Object-oriented programming",
+      "Regression testing"
     ],
     "preview_description": [
       "TileMap is a map creator I originally developed for my EZ-Shop startup as a way to create a map of a grocery store and have a user navigate through the aisles. However, I was inspired to turn it into a more general map creator (such as for RPG games) and revamped it into an interesting and complex program. In this program, you are able to click on tiles to turn them into walls, make a maze or arena, save configurations, load previous configurations, and control a user in that map."
