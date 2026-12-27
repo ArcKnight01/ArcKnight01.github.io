@@ -32,7 +32,7 @@ const server = http.createServer((req,res) => {
       const originalFilterStatus=await page.locator('#skill-count').innerText();
       await page.locator('[data-job-match] > summary').click();
       const description=page.getByLabel('Job description',{exact:true});
-      await description.fill('C++17 or Python. Object-oriented software development, simulation. JAVA SCRIPTING and SFMLX. DRAPER-PRIVACY-TEST.');
+      await description.fill('C++17 or Python. Object-oriented software development, simulation. javascriptish and SFMLX. DRAPER-PRIVACY-TEST.');
       await page.getByRole('button',{name:'Detect skills'}).click();
       const tags=await page.locator('#job-detected-skills button').allTextContents();
       for(const name of ['C++','Python','Object-oriented programming','Software development','Simulation']) assert.ok(tags.some(t=>t.includes(name)),name);
