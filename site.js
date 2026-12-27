@@ -12,17 +12,6 @@ document.addEventListener('keydown', event => {
     menuButton.setAttribute('aria-expanded', 'false');
   }
 });
-const observer = new IntersectionObserver(entries => entries.forEach(entry => {
-  if (entry.isIntersecting) {
-    entry.target.classList.add('visible');
-    observer.unobserve(entry.target);
-  }
-}), { threshold: .07 });
-document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
-document.addEventListener('focusin', event => {
-  event.target.closest('.reveal')?.classList.add('visible');
-  event.target.closest('.arrive')?.classList.add('visible');
-});
 document.getElementById('year').textContent = new Date().getFullYear();
 // Expand/collapse preview chips independently of the full skill filter.
 for (const button of document.querySelectorAll('.skill-more-button')) {
@@ -363,14 +352,106 @@ if (location.hash.startsWith('#project=')) {
   if (/^[a-z0-9-]+$/.test(id)) location.replace(`/${id}/`);
 }
 
-// Animate individual elements so long sections stay readable on small screens.
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  document.querySelectorAll('.story > :is(h1,h2,p,.button), .shot, .chapter > .film, .pipeline h3, .pipeline p, .turn a, .project-copy .button').forEach(element => {
-    element.classList.add('arrive');
-    element.style.setProperty('--delay', element.previousElementSibling ? '75ms' : '0ms');
+// One-shot directional scroll reveals. Content is never hidden in advance:
+// unsupported browsers, anchors, keyboard focus and reduced motion remain usable.
+(() => {
+  if (!('IntersectionObserver' in window)) return;
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  if (motion.matches) return;
+  const selectors = [
+    '.reveal:not(.project-row):not(.experience-row)',
+    '.project-visual', '.project-copy > :is(h2,p,.button)',
+    '.story > :is(h1,h2,h3,p,ul:not(.skill-tags),.button)',
+    '.shot', '.chapter > .film', '.pipeline h3', '.pipeline p', '.turn a',
+    '.case-body > :is(h2,h3,p,figure,.related-project)',
+    '.project-gallery figure', '.project-gallery > img', '.case-hero',
+    '.split-image', '.split-copy > :is(h2,p)', '.film-frame', '.gallery-tile',
+    '.experience-row', '.news-list li', '.contact-callout h2', '.button'
+  ].map(selector => 'main ' + selector).join(', ');
+  const targets = [...document.querySelectorAll(selectors)].filter(element =>
+    !element.closest('#contact-form, .skill-filter, .filter-bar') &&
+    !element.parentElement.closest(selectors));
+  const projectPage = Boolean(document.querySelector('#project-list, .case-study:not(.experience-detail)'))
+    && !location.pathname.startsWith('/experience/');
+  const pending = new Set(targets);
+  const active = new Set();
+  let observer;
+
+  function finish(element) {
+    observer?.unobserve(element);
+    pending.delete(element);
+    active.delete(element);
+    element.classList.remove('scroll-arrive', 'reveal-down', 'reveal-right');
+    element.style.removeProperty('--reveal-delay');
+  }
+
+  function anchorTarget() {
+    if (!location.hash || location.hash.startsWith('#project=')) return null;
+    try { return document.getElementById(decodeURIComponent(location.hash.slice(1))); }
+    catch (_) { return null; }
+  }
+
+  function skipRelated(target) {
+    if (!target) return;
+    for (const element of [...pending, ...active]) {
+      if (element === target || element.contains(target) || target.contains(element)) finish(element);
+    }
+  }
+
+  observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting || !pending.has(entry.target)) continue;
+      const element = entry.target;
+      observer.unobserve(element);
+      pending.delete(element);
+      if (motion.matches || element.matches(':focus-within')) continue;
+      active.add(element);
+      // Projects share one left-to-right direction throughout. The home and
+      // experience pages retain variation by layout and repeated item position.
+      const card = element.closest('.project-row');
+      const galleryItem = element.matches('.gallery-tile, .plates .shot, .project-gallery figure, .project-gallery > img');
+      const position = node => [...node.parentElement.children].indexOf(node);
+      const isMedia = element.matches('.shot, .project-visual, .case-hero, .split-image, .gallery-tile, .project-gallery figure, .project-gallery > img, .film-frame, .chapter > .film');
+      const downward = !projectPage && (galleryItem ? position(element) % 2 === 0
+        : isMedia && card ? position(card) % 2 === 0
+        : element.matches('.experience-row') ? position(element) % 2 === 0
+        : isMedia || element.matches('.story > h2, .contact-callout h2'));
+      // Small, deterministic staggering within the same layout block.
+      const delay = element.matches('.button') ? 100 : element.matches('p') ? 50 : 0;
+      element.style.setProperty('--reveal-delay', delay + 'ms');
+      element.classList.add('scroll-arrive', downward ? 'reveal-down' : 'reveal-right');
+      const completed = event => {
+        if (event.target !== element || !['reveal-from-top','reveal-from-left'].includes(event.animationName)) return;
+        element.removeEventListener('animationend', completed);
+        element.removeEventListener('animationcancel', completed);
+        finish(element);
+      };
+      element.addEventListener('animationend', completed);
+      element.addEventListener('animationcancel', completed);
+    }
+  }, {threshold:0, rootMargin:'0px 0px 18px 0px'});
+
+  // Ordinary above-the-fold content stays immediately readable; reveal later items
+  // just before they enter the viewport. Initial deep-link targets bypass the effect.
+  skipRelated(anchorTarget());
+  for (const element of pending) {
+    const bounds = element.getBoundingClientRect();
+    if (bounds.width && bounds.height && bounds.top < innerHeight && bounds.bottom > 0) {
+      pending.delete(element);
+      continue;
+    }
     observer.observe(element);
+  }
+  document.addEventListener('focusin', event => skipRelated(event.target));
+  window.addEventListener('hashchange', () => skipRelated(anchorTarget()));
+  motion.addEventListener?.('change', () => {
+    if (motion.matches) {
+      observer.disconnect();
+      pending.clear();
+      [...active].forEach(finish);
+    }
   });
-}
+})();
 
 const photos = [...document.querySelectorAll('.shot a')];
 if (photos.length && 'HTMLDialogElement' in window) {
