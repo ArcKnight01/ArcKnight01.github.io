@@ -17,12 +17,14 @@ document.getElementById('year').textContent = new Date().getFullYear();
 for (const button of document.querySelectorAll('.skill-more-button')) {
   const list = button.closest('.preview-skill-tags');
   const moreCount = Number(button.dataset.moreCount);
+  if (!list || !Number.isInteger(moreCount) || moreCount < 1) continue;
   button.addEventListener('click', () => {
     const expanded = list.classList.toggle('skills-expanded');
     button.setAttribute('aria-expanded', String(expanded));
     button.setAttribute('aria-label', expanded ? 'Show fewer skills' : 'Show ' + moreCount + ' more skills');
     button.textContent = expanded ? '−' : '+' + moreCount;
   });
+  list.classList.add('skills-ready');
 }
 // Shared skill filter: one searchable, multi-select combobox for the full vocabulary.
 const skillFilter = document.querySelector('[data-skill-filter]');
