@@ -21,11 +21,11 @@
       },
       {
         "heading": "Six-goal rough-terrain course",
-        "text": "Each mapper was evaluated over three runs using the same locomotion controller. The custom mapper reached 5.7 of six goals on average and completed two runs, while CuPy averaged 2.7 goals and did not complete the course. Mean cross-track error decreased from 0.66 m to 0.49 m. Simulator ground truth allowed us to distinguish actual tracking error from errors in the estimated trajectory, highlighting the effects of localization drift."
+        "text": "Each mapper was evaluated over three runs using the same locomotion controller. Mean cross-track error decreased from 0.66 m to 0.49 m. Simulator ground truth allowed us to distinguish actual tracking error from errors in the estimated trajectory, highlighting the effects of localization drift."
       },
       {
         "heading": "Traversability-weight sensitivity",
-        "text": "On the eleven-goal maze, traversability weights of 1, 10 and 20 resulted in means of 5.7, 7.3 and 7.7 goals reached respectively. Higher weights improved navigation on this course, although stairs and the second barrier continued to limit completion. Sensor blind spots and unobserved cells could also prevent the planner from finding physically traversable routes."
+        "text": "On the eleven-goal maze, we evaluated traversability weights of 1, 10 and 20. Higher weights improved navigation on this course, although stairs and the second barrier continued to limit completion. Sensor blind spots and unobserved cells could also prevent the planner from finding physically traversable routes."
       },
       {
         "heading": "Simulation videos",
