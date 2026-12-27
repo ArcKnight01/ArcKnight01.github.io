@@ -20,6 +20,7 @@
   "nuwave/index.html",
   "arm-adillo/index.html",
   "tilemap-sfml-project/index.html",
+  "graphsimulator/index.html",
   "calculus-iii-graph-project/index.html",
   "cabinator-senior-project/index.html",
   "ez-shop-llc-start-up/index.html",
@@ -32,5 +33,7 @@
   "experience/autonomus-software/index.html",
   "experience/autonomus-mechanical/index.html",
   "experience/mit-bwsi/index.html",
-  "robotics-mechanics-control/index.html"
+  "robotics-mechanics-control/index.html",
+  "compressing-garbage-can/index.html",
+  "quadruped-leg-structural-analysis/index.html"
 ]

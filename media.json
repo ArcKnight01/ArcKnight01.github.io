@@ -239,7 +239,8 @@
       "https://github.com/ArcKnight01/AStarTileMap",
       "https://github.com/ArcKnight01/AStarTileMap/tree/refactor_pathplanning",
       "/go2-terrain-navigation/",
-      "/ez-shop-llc-start-up/"
+      "/ez-shop-llc-start-up/",
+      "/graphsimulator/"
     ]
   },
   "silicon-synapse-lab": {
@@ -524,7 +525,8 @@
     ],
     "links": [
       "/tilemap-sfml-project/",
-      "https://github.com/ArcKnight01/AStarTileMap"
+      "https://github.com/ArcKnight01/AStarTileMap",
+      "https://github.com/ArcKnight01/Grocify"
     ]
   },
   "driverjolt-llc-start-up": {
@@ -738,6 +740,73 @@
         "title": "Surveillance Robot demonstration (moving, slow motion)",
         "url": "https://youtu.be/4Ku2FZpDZME"
       }
+    ]
+  },
+  "graphsimulator": {
+    "images": [
+      {
+        "src": "assets/graphsimulator-interface.png",
+        "alt": "Original Unity graph-creation interface before vertex placement."
+      },
+      {
+        "src": "assets/graphsimulator-nodes.png",
+        "alt": "Cyan ordinary nodes, a green start node and a red end node."
+      },
+      {
+        "src": "assets/graphsimulator-connected-graph.png",
+        "alt": "Manually constructed undirected graph; the selected vertex is highlighted in yellow."
+      },
+      {
+        "src": "assets/graphsimulator-pathfind-interface.png",
+        "alt": "Constructed graph with the experimental PathFind control; white lines represent graph edges, not a verified shortest path."
+      },
+      {
+        "src": "assets/graphsimulator-cost-prototype.png",
+        "alt": "Original C# prototype distance and cost functions; accumulated shortest-path cost was not verified."
+      }
+    ],
+    "links": [
+      "https://github.com/ArcKnight01/GraphSimulator",
+      "/tilemap-sfml-project/",
+      "https://github.com/ArcKnight01/GraphSimulator/blob/main/docs/AE3-Discrete-Structures-Project-Report.pdf"
+    ]
+  },
+  "compressing-garbage-can": {
+    "images": [
+      {
+        "src": "assets/garbage-concept.webp",
+        "alt": "Original team proposal sketch showing the proposed compressing garbage can."
+      },
+      {
+        "src": "assets/garbage-plate-analysis.webp",
+        "alt": "Team component-report calculations for the static loading of the bottom compression plate."
+      },
+      {
+        "src": "assets/garbage-screw-analysis.webp",
+        "alt": "Team component-report power screw torque and efficiency calculations."
+      }
+    ],
+    "links": [
+      "/mass-adjustable-rc-race-car/"
+    ]
+  },
+  "quadruped-leg-structural-analysis": {
+    "images": [
+      {
+        "src": "assets/mecd-original-cad.webp",
+        "alt": "Original quadruped-leg SolidWorks model in two configurations."
+      },
+      {
+        "src": "assets/mecd-improved-cad.webp",
+        "alt": "Revised SolidWorks model showing material-removal design iteration."
+      },
+      {
+        "src": "assets/mecd-mesh.webp",
+        "alt": "Abaqus finite-element mesh of the original leg model from the coursework report."
+      }
+    ],
+    "links": [
+      "/robot-dog/"
     ]
   }
 }

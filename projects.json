@@ -1388,6 +1388,63 @@
     ]
   },
   {
+    "id": "graphsimulator",
+    "title": "GraphSimulator",
+    "subtitle": "Discrete Structures AE3 · December 2022",
+    "category": "Software",
+    "route": "graphsimulator",
+    "summary": "An interactive 2D graph visualizer in C# and Unity, with an experimental A* pathfinding prototype.",
+    "sections": [
+      {
+        "heading": "Constructing undirected graphs",
+        "text": "I created a graphical interface providing modes for placing ordinary, start and end nodes and connecting pairs of vertices. The nodes are represented by cyan, green and red markers, respectively. Nodes store their neighbours, and the application draws white lines to represent undirected edges. This was the completed interactive demonstration."
+      },
+      {
+        "heading": "Experimental A* pathfinding",
+        "text": "I explored A* by implementing distance-based cost functions, open and closed node lists, neighbour traversal and parent references. Although graph creation was demonstrated, the original coursework reported a NullReferenceException in the pathfinding visualization. The prototype did not establish a correct shortest-path solution; a highlighted route cannot be inferred from these screenshots."
+      },
+      {
+        "heading": "Related project: TileMap and AStarTileMap",
+        "text": "This project explored graph construction and pathfinding early in my undergraduate studies. My related TileMap and AStarTileMap projects later explored map editors and interactive path planning in C++ and SFML. They are separate implementations, with AStarTileMap demonstrating search on tiled maps."
+      },
+      {
+        "heading": "Project resources",
+        "text": "https://github.com/ArcKnight01/GraphSimulator\n/tilemap-sfml-project/\nhttps://github.com/ArcKnight01/GraphSimulator/blob/main/docs/AE3-Discrete-Structures-Project-Report.pdf"
+      }
+    ],
+    "status": "Historical coursework · graph editor completed; pathfinding prototype unfinished",
+    "source": "https://github.com/ArcKnight01/GraphSimulator",
+    "paragraphs": [
+      "For my Discrete Structures AE3 coursework at Northeastern University in December 2022, I developed an interactive 2D graph visualizer using Unity and C#. The project explored how undirected graphs, vertices, edges and graph-search algorithms could be represented visually and translated into software. It was released in January 2023."
+    ],
+    "skills": [
+      "C#",
+      "Graph search",
+      "A*",
+      "Data structures",
+      "User interfaces",
+      "Algorithm design",
+      "Object-oriented programming",
+      "Software debugging",
+      "Data visualization",
+      "GitHub",
+      "Programming"
+    ],
+    "preview_description": [
+      "For my Discrete Structures AE3 coursework at Northeastern University in December 2022, I developed an interactive 2D graph visualizer using Unity and C#. The project explored how undirected graphs, vertices, edges and graph-search algorithms could be represented visually and translated into software. It was released in January 2023.",
+      "I created a graphical interface providing modes for placing ordinary, start and end nodes and connecting pairs of vertices. The nodes are represented by cyan, green and red markers, respectively. Nodes store their neighbours, and the application draws white lines to represent undirected edges. This was the completed interactive demonstration.",
+      "I explored A* by implementing distance-based cost functions, open and closed node lists, neighbour traversal and parent references. Although graph creation was demonstrated, the original coursework reported a NullReferenceException in the pathfinding visualization. The prototype did not establish a correct shortest-path solution; a highlighted route cannot be inferred from these screenshots."
+    ],
+    "preview_description_source": "Owner-provided original coursework report and public source repository",
+    "preview_skills": [
+      "C#",
+      "Graph search",
+      "A*",
+      "Data structures",
+      "User interfaces"
+    ]
+  },
+  {
     "id": "calculus-iii-graph-project",
     "title": "Calculus III Graph Project",
     "subtitle": "Self-directed mathematics",
@@ -1473,7 +1530,9 @@
       "Finding a better way through the aisles",
       "Participated in a year-long entrepreneurship course and business plan competition: the New England Chinese Information Networking Association (NECINA) Youth Entrepreneurship Service (YES) business plan competition, hosted at ThermoFisher Scientific. While meeting biweekly, networking, listening to seminars from distinguished entrepreneurs, I worked with a six-person team to create a start-up company from the ground up, and then compete against others in a business plan competition. We built a website, did market research, made a competitor matrix, and even worked on a demo! At the end, we presented our final business plan presentation to a panel of angel investors and judges. For this competition cycle, YES 14.0, which ran from September 2019 to May of 2020, our business, EZ-Shop, a grocery store mapping app service, won the 2nd Place award with an $800 prize! Although we were offered to continue presenting our startup to Mass Challenge, due to COVID and other circumstances, we discontinued the project and parted ways, but the idea has remained an inspiration for future projects, and I had continued it slightly in the MIT Blueprint Hackathon, developing an actual app for it. Also, the code for creating a map of the grocery store, from which an A* pathfinding algorithm would navigate through the aisles, inspired my project TileMap, which is a map creator built in SFML and C++. In my sophomore year of high school, our six-person team worked with mentors on the EZ-Shop Grocery Store Pathfinding App, mapping the quickest route through a grocery store and proposing personalised ads based on physical product locations. We also won the Most Innovative award and connected with investors.",
       "Related project: TileMap and AStarTileMap",
-      "The grocery-store mapping concept inspired my TileMap project, which I later extended into AStarTileMap, a C++ and SFML path-planning visualizer with A* demonstrations."
+      "The grocery-store mapping concept inspired my TileMap project, which I later extended into AStarTileMap, a C++ and SFML path-planning visualizer with A* demonstrations.",
+      "MIT Blueprint prototype: Grocify",
+      "The source code for the MIT Blueprint Hackathon prototype is available on GitHub."
     ],
     "source": "1yVoArVKTwt3jSeMlUsHA60woJ1RtDLSxbz839ygPJ_U",
     "skills": [
@@ -1508,6 +1567,10 @@
       {
         "title": "AStarTileMap source code",
         "url": "https://github.com/ArcKnight01/AStarTileMap"
+      },
+      {
+        "title": "Grocify — MIT Blueprint prototype code",
+        "url": "https://github.com/ArcKnight01/Grocify"
       }
     ]
   },
@@ -1629,6 +1692,113 @@
       "Soft robotics",
       "Technical writing",
       "Mechanical design"
+    ]
+  },
+  {
+    "id": "compressing-garbage-can",
+    "title": "Compressing Garbage Can",
+    "subtitle": "ME4550 · Mechanical Engineering Design · Spring 2025",
+    "category": "Mechanical Engineering",
+    "summary": "A team mechanical design study for a household trash compactor, using a motor-driven power screw and scissor-jack mechanism.",
+    "status": "Team coursework · design and analysis",
+    "source": "ME4550 team design proposal and component design report, Spring 2025",
+    "paragraphs": [
+      "For ME4550 Mechanical Engineering Design at Northeastern University, our five-member team developed a concept for an affordable, portable household trash compactor. The proposed mechanism uses a motor-driven power screw to move a scissor jack and compression plate, with hinged access for disposal."
+    ],
+    "skills": [
+      "Mechanical design",
+      "Mechanism design",
+      "Mathematical modeling",
+      "Engineering design reviews",
+      "Technical documentation",
+      "Mathematics",
+      "Data analysis",
+      "Technical reporting",
+      "Project management"
+    ],
+    "route": "compressing-garbage-can",
+    "sections": [
+      {
+        "heading": "Concept and requirements",
+        "text": "Our design proposal explored several configurations before selecting the screw-driven mechanism. We considered the arrangement of the compression plate, access to the container, portability, ease of use and the mechanical load path."
+      },
+      {
+        "heading": "Component engineering",
+        "text": "The team analyzed the proposed compression plate, scissor arms, fasteners and power screw using free-body diagrams and static loading assumptions. The report includes power-screw torque and efficiency calculations, buckling and fatigue checks, material selection and safety-factor calculations."
+      },
+      {
+        "heading": "Design status",
+        "text": "The available coursework documents establish the proposed design and engineering analysis. They do not establish a fabricated or tested final prototype, so the project is presented here as a team design study."
+      }
+    ],
+    "preview_description": [
+      "For ME4550 Mechanical Engineering Design at Northeastern University, our five-member team developed a concept for an affordable, portable household trash compactor. The proposed mechanism uses a motor-driven power screw to move a scissor jack and compression plate, with hinged access for disposal.",
+      "Our design proposal explored several configurations before selecting the screw-driven mechanism. We considered the arrangement of the compression plate, access to the container, portability, ease of use and the mechanical load path.",
+      "The team analyzed the proposed compression plate, scissor arms, fasteners and power screw using free-body diagrams and static loading assumptions. The report includes power-screw torque and efficiency calculations, buckling and fatigue checks, material selection and safety-factor calculations.",
+      "The available coursework documents establish the proposed design and engineering analysis. They do not establish a fabricated or tested final prototype, so the project is presented here as a team design study."
+    ],
+    "preview_description_source": "ME4550 team design proposal and component design report, Spring 2025",
+    "preview_skills": [
+      "Mechanical design",
+      "Mechanism design",
+      "Mathematical modeling",
+      "Engineering design reviews",
+      "Technical documentation"
+    ]
+  },
+  {
+    "id": "quadruped-leg-structural-analysis",
+    "title": "Quadruped Leg Structural Analysis & Design Optimization",
+    "subtitle": "ME4508 · MECD · Spring 2025",
+    "category": "Robotics",
+    "summary": "SolidWorks modeling and Abaqus finite-element analysis of a quadruped leg, comparing the original geometry with a revised, material-removed design.",
+    "status": "Team coursework · CAD and simulation analysis",
+    "source": "ME4508 team design report draft and convergence analysis, Spring 2025",
+    "paragraphs": [
+      "For ME4508 at Northeastern University, our two-person team analyzed the structure of a quadruped robot leg. We created and compared SolidWorks assemblies of the original and material-removed designs and explored how geometric changes affected the leg under a static standing-load case."
+    ],
+    "skills": [
+      "Abaqus",
+      "SolidWorks",
+      "Finite-element analysis",
+      "Mechanical design",
+      "CAD",
+      "Geometric modeling",
+      "Mathematical modeling",
+      "Numerical methods",
+      "Numerical optimization",
+      "Data analysis",
+      "Data visualization",
+      "Technical reporting"
+    ],
+    "route": "quadruped-leg-structural-analysis",
+    "sections": [
+      {
+        "heading": "Original and revised geometry",
+        "text": "Our design iteration removed material from the original geometry while retaining the mechanical layout. The models supplied the geometry for the finite-element study."
+      },
+      {
+        "heading": "Finite-element modeling and convergence",
+        "text": "We used Abaqus to assign materials, loads and boundary conditions and mesh the leg. Mesh-convergence analysis examined the sensitivity of the numerical solution to mesh refinement. The report compared displacement, von Mises stress and reaction forces for the original and revised geometries."
+      },
+      {
+        "heading": "Design evaluation",
+        "text": "The project illustrates the use of structural simulation to inform geometric optimization. The available report is a draft with inconsistent numerical inputs, so this page describes the method and geometry without reporting unverified quantitative performance improvements or physical validation."
+      }
+    ],
+    "preview_description": [
+      "For ME4508 at Northeastern University, our two-person team analyzed the structure of a quadruped robot leg. We created and compared SolidWorks assemblies of the original and material-removed designs and explored how geometric changes affected the leg under a static standing-load case.",
+      "Our design iteration removed material from the original geometry while retaining the mechanical layout. The models supplied the geometry for the finite-element study.",
+      "We used Abaqus to assign materials, loads and boundary conditions and mesh the leg. Mesh-convergence analysis examined the sensitivity of the numerical solution to mesh refinement. The report compared displacement, von Mises stress and reaction forces for the original and revised geometries.",
+      "The project illustrates the use of structural simulation to inform geometric optimization. The available report is a draft with inconsistent numerical inputs, so this page describes the method and geometry without reporting unverified quantitative performance improvements or physical validation."
+    ],
+    "preview_description_source": "ME4508 team design report draft and convergence analysis, Spring 2025",
+    "preview_skills": [
+      "Abaqus",
+      "SolidWorks",
+      "Finite-element analysis",
+      "Mechanical design",
+      "CAD"
     ]
   }
 ]
