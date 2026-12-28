@@ -604,5 +604,12 @@
     "asset": "assets/ursula-2024-big-idea-proposal-public.pdf",
     "match": "Public technical copy; contact details, signatures, detailed budget and signed support letters omitted. Pages 2–19 text verified unchanged.",
     "type": "Team proposal PDF"
+  },
+  {
+    "source": "Northeastern University SEDS, BIG Idea 2024 Proposal, February 2024, cover page",
+    "source_name": "URSULA project logo",
+    "asset": "assets/ursula-logo.webp",
+    "match": "Original embedded logo, losslessly converted to WebP",
+    "type": "Team proposal logo"
   }
 ]
