@@ -442,7 +442,7 @@
     "paragraphs": [
       "Undergraduate Research at the NEU Institute for Experiential Robotics Silicon Synapse Laboratory",
       "Working on \"Husky Carbon\"",
-      "During my undergraduate research at Professor Alireza Ramezani’s Silicon Synapse Lab at Northeastern’s Institute for Experiential Robotics, I worked on Husky Carbon, a biomimetic multimodal quadrupedal robot capable of walking, trotting, running and flying in simulation. My research involved model-based locomotion, multimodal control, perception and autonomous navigation, using Gazebo 11, ROS Noetic, Ubuntu 20.04 and ArduPilot.",
+      "During my undergraduate research at Professor Alireza Ramezani’s Silicon Synapse Lab at Northeastern’s Institute for Experiential Robotics, I worked on Husky Carbon, a biomimetic multimodal quadrupedal robot capable of walking, trotting, running and flying in simulation. My research involved model-based locomotion, multimodal control, perception and autonomous navigation, using Gazebo 11, ROS Noetic, RViz, Ubuntu 20.04 and ArduPilot.",
       "Image of Husky Carbon taken from Silicon Synapse website (linked below)",
       "Modelling and multimodal control",
       "Alongside master's student Frank Laubach, I adapted an existing OCS2-based NMPC and whole-body controller for Husky Carbon, using Pinocchio for robot kinematics and ArduPilot for flight. I worked on the URDF model and its Gazebo plugins, modelling passive leg dynamics, refining the inertial properties initially generated from SolidWorks, tuning actuator PID gains and simulating contact friction and damping.",
@@ -508,10 +508,11 @@
       "colcon",
       "Mapping",
       "Sensor data analysis",
-      "Build systems"
+      "Build systems",
+      "RViz"
     ],
     "preview_description": [
-      "During my undergraduate research at Professor Alireza Ramezani’s Silicon Synapse Lab at Northeastern’s Institute for Experiential Robotics, I worked on Husky Carbon, a biomimetic multimodal quadrupedal robot capable of walking, trotting, running and flying in simulation. My research involved model-based locomotion, multimodal control, perception and autonomous navigation, using Gazebo 11, ROS Noetic, Ubuntu 20.04 and ArduPilot.",
+      "During my undergraduate research at Professor Alireza Ramezani’s Silicon Synapse Lab at Northeastern’s Institute for Experiential Robotics, I worked on Husky Carbon, a biomimetic multimodal quadrupedal robot capable of walking, trotting, running and flying in simulation. My research involved model-based locomotion, multimodal control, perception and autonomous navigation, using Gazebo 11, ROS Noetic, RViz, Ubuntu 20.04 and ArduPilot.",
       "Alongside master's student Frank Laubach, I adapted an existing OCS2-based NMPC and whole-body controller for Husky Carbon, using Pinocchio for robot kinematics and ArduPilot for flight. I worked on the URDF model and its Gazebo plugins, modelling passive leg dynamics, refining the inertial properties initially generated from SolidWorks, tuning actuator PID gains and simulating contact friction and damping.",
       "I developed a Python ROS keyboard controller supporting simultaneous key inputs, publishing commands for legged locomotion. I worked with ArduPilot, MAVROS and DroneKit to achieve analogous flight control. We integrated ground and aerial motion into a unified interface and demonstrated both manual keyboard and waypoint control in Gazebo.",
       "I explored adapting the Multi-Morphobot (M4) A* planner to Husky Carbon with different traversal costs for ground locomotion and flight. I integrated Intel RealSense depth-camera and IMU plugins into the URDF and explored CuPy elevation mapping for terrain-aware navigation. Working alongside Ph.D. student Kevin Wu on Ubuntu 22.04 Jammy, I worked on migrating the packages from ROS Noetic to ROS 2 Humble."
@@ -890,7 +891,7 @@
       "MIT Lincoln Labs BWSI Build-A-CubeSat Challenge Internship / TA-ship.",
       "I interned as a teaching assistant for the MIT Lincoln Laboratory BeaverWorks Summer Institute (BWSI) Build-A-CubeSat Challenge in the summer of 2022, aiding instructor Madeleine Schroeder in preparing, developing and testing the labs and coursework before the students' start date. Throughout the course, I helped 24 highly intelligent and motivated students in their senior year of high school with their CubeSat projects. I worked full-time, 40 hours a week for a period of five weeks. Madeleine Schroeder was a Ph.D. candidate in MIT’s Space Propulsion Lab.",
       "Preparing the labs",
-      "Summer 2022, I TA'd MIT's BeaverWorks Build-A-CubeSat program -- but most of my work happened before the students arrived. I helped prepare, develop, debug, and test the labs and coursework in advance: writing code templates, building CAD models, and hunting down the bugs students would otherwise have hit.",
+      "Summer 2022, I TA'd MIT's BeaverWorks Build-A-CubeSat program -- but most of my work happened before the students arrived. I helped prepare, develop, debug, and test the labs and coursework in advance: writing code templates, building CAD models, and hunting down the bugs students would otherwise have hit. The coursework covered flight computers, communication systems, power systems, and attitude determination and control.",
       "Attitude determination and control",
       "My focus was the attitude determination and control system (ADCS) code, which was developed so that students could replicate it. I developed an IMU processing and sensor fusion pipeline that included moving-average filtering, tilt compensation, hard-iron magnetometer calibration, and a complementary filter combining gyroscope integration with attitude estimates from the accelerometer and magnetometer. The magnetometer calibration, orientation estimation and precision-check code are available in my CubeSat repositories on GitHub.",
       "Student labs",
