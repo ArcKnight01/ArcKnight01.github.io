@@ -583,5 +583,26 @@
     "asset": "assets/mecd-mesh.webp",
     "match": "Cropped figure from original coursework report; private report itself not published",
     "type": "Coursework report figure"
+  },
+  {
+    "source": "Northeastern University SEDS, BIG Idea 2024 Proposal, February 2024, page 7",
+    "source_name": "Figure 3: Inflated Arm with Gecko End Effector ISO (Left)",
+    "asset": "assets/ursula-cad.webp",
+    "match": "Original embedded CAD rendering, converted to WebP",
+    "type": "Team proposal figure"
+  },
+  {
+    "source": "Northeastern University SEDS, BIG Idea 2024 Proposal, February 2024, page 2",
+    "source_name": "Lunar construction concept rendering",
+    "asset": "assets/ursula-lunar-concept.webp",
+    "match": "Original embedded rendering, converted to WebP",
+    "type": "Team proposal figure"
+  },
+  {
+    "source": "Northeastern University SEDS, BIG Idea 2024 Proposal, February 2024, pages 1–19",
+    "source_name": "URSULA: Ultralight Robotic Soft-actuated Universal Lunar Assembler",
+    "asset": "assets/ursula-2024-big-idea-proposal-public.pdf",
+    "match": "Public technical copy; contact details, signatures, detailed budget and signed support letters omitted. Pages 2–19 text verified unchanged.",
+    "type": "Team proposal PDF"
   }
 ]
