@@ -46,7 +46,7 @@ What visitors lose is the ability to read a longer summary without leaving the l
 | NMPC-WBC Legged Controller | 194 | Already on the page |
 | Mass-Adjustable RC Race Car | 184 | Already on the page |
 | Robotics Mechanics & Control | 153 | Already on the page |
-| Husky Carbon — Multimodal Locomotion and Navigation | 224 | Already on the page |
+| Husky Carbon — Multimodal Locomotion and Navigation | 225 | Already on the page |
 | Unitree G1 — Motion Retargeting and Behavior Cloning | 188 | Already on the page |
 | NU-Tron · NULondon Robotics Club — UniBots UK 2023 | 72 | Already on the page |
 | Sinkers · MIT BWSI AUV Challenge | 46 | Covered |
@@ -174,7 +174,7 @@ Page: [`/silicon-synapse-lab/`](https://www.aidanrc.com/silicon-synapse-lab/) ·
 
 **Longer description, exact text**
 
-> During my undergraduate research at Professor Alireza Ramezani’s Silicon Synapse Lab at Northeastern’s Institute for Experiential Robotics, I worked on Husky Carbon, a biomimetic multimodal quadrupedal robot capable of walking, trotting, running and flying in simulation. My research involved model-based locomotion, multimodal control, perception and autonomous navigation, using Gazebo 11, ROS Noetic, Ubuntu 20.04 and ArduPilot.
+> During my undergraduate research at Professor Alireza Ramezani’s Silicon Synapse Lab at Northeastern’s Institute for Experiential Robotics, I worked on Husky Carbon, a biomimetic multimodal quadrupedal robot capable of walking, trotting, running and flying in simulation. My research involved model-based locomotion, multimodal control, perception and autonomous navigation, using Gazebo 11, ROS Noetic, RViz, Ubuntu 20.04 and ArduPilot.
 >
 > Alongside master's student Frank Laubach, I adapted an existing OCS2-based NMPC and whole-body controller for Husky Carbon, using Pinocchio for robot kinematics and ArduPilot for flight. I worked on the URDF model and its Gazebo plugins, modelling passive leg dynamics, refining the inertial properties initially generated from SolidWorks, tuning actuator PID gains and simulating contact friction and damping.
 >
