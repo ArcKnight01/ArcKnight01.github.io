@@ -55,7 +55,8 @@
 .story .button, .page-heading .button { margin:24px 12px 0 0 }
 .story small { display:block; color:#bbb; margin-top:12px }
 .turn { display:flex; justify-content:space-between; gap:16px; padding-top:42px }
-.turn a:first-child { background:none; border-color:#777 }
+.turn a:not(:last-child) { background:none; border-color:#777 }
+@media(min-width:801px) { .turn { flex-wrap:wrap } .turn a { white-space:nowrap } .turn a:last-child { margin-left:auto } }
 .turn a { text-align:center }
 .turn a:last-child, .project-copy .button { gap:14px }
 .plates,.pipeline { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-top:30px }
@@ -63,17 +64,15 @@
 .pipeline .shot { background:white }
 .pipeline img { aspect-ratio:1.65 }
 .shot { position:relative; background:#111; overflow:hidden; border:1px solid #ffffff20 }
-.shot a { display:block; position:relative; color:white }
+.shot a { display:flex; flex-direction:column; position:relative; color:white }
 .shot a:focus-visible { outline:3px solid var(--accent); outline-offset:-4px }
-.shot img { display:block; width:100%; height:auto; max-height:70vh; object-fit:contain; transition:transform .8s var(--ease) }
+.shot img { display:block; width:100%; height:auto; max-height:70vh; object-fit:contain }
 .plates img { aspect-ratio:4/3 }
+/* Every caption is a visible bar below its photo, with the Enlarge control inside the bar. */
 .shot span {
-  position:absolute; inset:auto 0 0; padding:42px 18px 18px;
-  font-size:14px; line-height:1.45; background:linear-gradient(transparent,#000e);
-  opacity:0; transform:translateY(10px); transition:opacity .35s var(--ease),transform .35s var(--ease);
+  display:block; background:#151515; padding:12px 104px 12px 14px;
+  font-size:13px; line-height:1.5; min-height:46px;
 }
-.shot a:is(:hover,:focus-visible) span { opacity:1; transform:none }
-.shot a:is(:hover,:focus-visible) img { transform:scale(1.035) }
 .viewer { padding:0; margin:auto; border:1px solid #444; color:white; background:#0c0c0e; width:min(94vw,1280px); max-width:none }
 .viewer::backdrop { background:#000e }
 html:has(.viewer[open]) { overflow:hidden }
@@ -101,9 +100,6 @@ html:has(.viewer[open]) { overflow:hidden }
  .turn { flex-direction:column-reverse }
  .viewer img { height:65dvh }
 }
-@media(hover:none) {
- .shot a span { position:static; opacity:1; display:block; transform:none; background:#151515; padding:14px 12px; font-size:13px; color:white }
-}
 @media(prefers-reduced-motion:no-preference) {
  .js .arrive.visible { animation:enter .35s ease-out both; animation-delay:var(--delay,0ms) }
  .viewer[open] { animation:enter .3s ease-out }
@@ -112,13 +108,13 @@ html:has(.viewer[open]) { overflow:hidden }
  @keyframes signal { 35% { text-shadow:-2px 0 #55defd,2px 0 #f14 } 75% { text-shadow:1px 0 #55defd,-1px 0 #f14 } }
 }
 @media(prefers-reduced-motion:reduce) {
- .shot a:is(:hover,:focus-visible) img { transform:none }
  .js .reveal { opacity:1; transform:none }
 }
 .page-heading .button { color:white; text-decoration:none }
 @media(max-width:800px) {
  .opening.paired .story { display:contents }
  .opening.paired > .shot { grid-row:3; margin:6px 0 }
+ .opening.paired:has(.eyebrow) > .shot { grid-row:4 }
  .opening.paired { gap:12px }
  .opening.paired .eyebrow, .opening.paired p { margin:0 }
  .opening.paired .case-subtitle { margin:0 }
@@ -132,13 +128,11 @@ html:has(.viewer[open]) { overflow:hidden }
 .story .button:not(.outline), .page-heading .button { background:#c51e29; border-color:#c51e29 }
 .story .button:not(.outline):hover, .page-heading .button:hover { background:#a81620 }
 .shot a::after {
-  content:'Enlarge'; position:absolute; bottom:12px; right:12px;
+  content:'Enlarge'; position:absolute; bottom:8px; right:8px;
   font:500 13px/1.4 var(--body); padding:7px 12px; background:#09090be8;
   color:white; border:1px solid #ffffff55; transition:background .25s;
 }
 .shot a:is(:hover,:focus-visible)::after { background-color:#b81c25 }
-@media (hover:hover) { .shot span { padding-right:105px } }
-@media (hover:none) { .shot a::after { top:8px; right:8px; bottom:auto } }
 .viewer button:first-child { background:#111e }
 .viewer p { margin:0 }
 .story .film { margin-top:26px }
@@ -272,8 +266,8 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
   }
   .chapter.edge-photo .story { grid-column-start:51; margin:0 }
   .overlap .shot img, .edge-photo .shot img { max-height:none }
-  .overlap .shot a::after { right:auto; left:16px }
-  .overlap .shot span { padding:48px 25% 20px 118px }
+  .overlap .shot a::after { right:auto; left:14px }
+  .overlap .shot span { padding:12px 25% 12px 122px }
   .overlap .shot img { min-height:340px; object-fit:cover }
   .overlap + .chapter { border-top:1px solid var(--line) }
   .pool + .original-grid { position:relative; border-top:0 }
@@ -288,8 +282,9 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
   .sponsors li { padding:12px }
   .sponsors img { height:66px }
   .chapter .plates { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px }
-  .plates .shot a::after { content:''; width:30px; height:30px; padding:0; background-position:center }
+  .plates .shot a::after { content:''; top:8px; bottom:auto; width:30px; height:30px; padding:0; background-position:center }
   .chapter .plates .shot a span { font-size:12px; padding:10px; overflow-wrap:anywhere }
+  .chapter .plates > .shot:last-child:nth-child(odd) { grid-column:1 / -1 }
   .chapter .plates .shot img { aspect-ratio:auto }
   .plates .shot { align-self:center }
 }
@@ -298,14 +293,8 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
 }
 
 /* Case-study figures: visible captions and uncropped technical plates on all devices. */
-.consistent-project .shot a { display:flex; flex-direction:column; height:100%; }
+.consistent-project .shot a { height:100%; }
 .consistent-project .shot img { aspect-ratio:auto; max-height:none; object-fit:contain; }
-.consistent-project .shot a span {
-  position:static; display:block; opacity:1; transform:none; background:#151515;
-  padding:12px 104px 12px 14px; font-size:13px; line-height:1.5; min-height:46px;
-}
-.consistent-project .shot a::after { bottom:8px; top:auto; }
-.consistent-project .shot a:is(:hover,:focus-visible) img { transform:none; }
 .consistent-project .plates { align-items:start; gap:18px; }
 .consistent-project .plates .shot { align-self:stretch; }
 .consistent-project .plates .shot img { flex:1; }
@@ -314,7 +303,7 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
 .rc-video figcaption { padding:12px 14px; color:#d5d5db; font-size:13px; }
 @media(max-width:800px) {
   .consistent-project .chapter .plates { grid-template-columns:1fr; gap:16px; }
-  .consistent-project .chapter .plates .shot a::after { content:'Enlarge'; width:auto; height:auto; padding:7px 12px 7px 32px; background-position:10px center; }
+  .consistent-project .chapter .plates .shot a::after { content:'Enlarge'; top:auto; bottom:8px; width:auto; height:auto; padding:7px 12px 7px 32px; background-position:10px center; }
   .consistent-project .chapter .plates .shot a span { padding:12px 104px 12px 14px; font-size:13px; }
   .consistent-project .opening.paired .story { display:flex; flex-direction:column; gap:12px; }
   .consistent-project .opening.paired > .shot { grid-row:auto; margin:12px 0 0; }
@@ -501,12 +490,19 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
 /* Curated preview tags: retain complete tag markup for searching. */
 .preview-skill-tags.skills-ready:not(.skills-expanded) > li:nth-child(n+6):not(.skill-more){display:none}
 .preview-skill-tags:not(.skills-ready) > .skill-more{display:none}
+/* Where scripts run, start with the short list so the page does not jump when they load. */
+@media(scripting:enabled){
+  .preview-skill-tags:not(.skills-expanded) > li:nth-child(n+6):not(.skill-more){display:none}
+  .preview-skill-tags:not(.skills-ready) > .skill-more{display:flex}
+}
 .skill-more-button{appearance:none;background:transparent;border:1px solid #ffffff24;color:var(--muted,#b6b6be);font:inherit;font-size:12px;min-height:30px;min-width:34px;padding:5px 9px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
 .skill-more-button:is(:hover,:focus-visible){border-color:#e1252f;color:var(--red-text)}
 
 
 /* Preserve the full owner-provided G1 motion-retargeting visualization. */
 .project-visual img[src*="g1-motion-retargeting"] { object-fit: contain; background: #16161a; }
+/* Drawings are shown whole rather than cropped to the card. */
+.project-visual img:is([src*="garbage-concept"],[src*="mecd-original-cad"]) { object-fit:contain; background:#fff; }
 
 /* Shared finishing rules from the final review. */
 video:focus-visible, summary:focus-visible { outline:2px solid var(--red-text); outline-offset:3px; }
@@ -531,10 +527,11 @@ video:focus-visible, summary:focus-visible { outline:2px solid var(--red-text); 
   .plates.portrait { grid-template-columns:repeat(4,minmax(0,1fr)); }
 }
 .plates.portrait img { aspect-ratio:auto; max-height:none; }
-/* Method figures keep the Enlarge control in the caption bar so it never covers an axis. */
-:is(.pipeline,.diagram) .shot a { display:flex; flex-direction:column; }
-:is(.pipeline,.diagram) .shot a span { position:static; opacity:1; transform:none; background:#151515; padding:12px 104px 12px 14px; font-size:13px; min-height:46px; }
-:is(.pipeline,.diagram) .shot a::after { top:auto; right:8px; bottom:8px; }
+/* Narrow gallery columns use the icon alone, leaving room for the caption. */
+@media(min-width:801px) and (max-width:1100px) {
+  .plates:is(.portrait,:has(> :nth-child(3):last-child)) .shot a::after { content:''; width:30px; height:30px; padding:0; background-position:center; }
+  .plates:is(.portrait,:has(> :nth-child(3):last-child)) .shot a span { padding-right:46px; }
+}
 .consistent-project .plates .shot { align-self:start; }
 /* Centred lead panels centre their tags too. */
 :is(.spotlight,.screen) .skill-tags { justify-content:center; }
@@ -542,6 +539,10 @@ video:focus-visible, summary:focus-visible { outline:2px solid var(--red-text); 
 .back-link { display:inline-block; padding-top:6px; }
 .footer-top nav a, .footer-bottom a, .film > a, .subtle-link, .experience-project { padding-block:5px; }
 @media(hover:none) { .footer-top nav a, .footer-bottom a, .film > a, .subtle-link { padding-block:10px; } .footer-top nav { gap:4px 20px; } .footer-bottom > div { gap:2px 22px; } }
+
+/* Tightly tracked headings keep a clear gap between words. */
+h1, h2 { word-spacing:.09em; }
+@media(max-width:720px) { .experience-section .skill-filter { margin-bottom:34px; } }
 
 /* Contact form delivery states. */
 #contact-form button[type="submit"]:disabled { cursor:not-allowed; opacity:.65; }

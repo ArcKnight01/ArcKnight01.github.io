@@ -16,6 +16,14 @@ Project images combine recovered aidanrc.com media with matched Maker Portfolio 
 
 The canonical public domain is `https://www.aidanrc.com/`. Keep each generated page’s absolute canonical link, `robots.txt` sitemap declaration, and `sitemap.xml` URL list synchronized with `generated-pages.json` when changing published routes. The legacy `/home/` redirect points canonically to the root and is intentionally excluded from the sitemap.
 
+### Plans and records
+
+- [Local website editor plan](docs/local-editor-plan.md): click-to-edit on your own computer, then publish. Not built.
+- [Modular structure plan](docs/modular-structure-plan.md): one content file per project, with reusable cards and sections. Not built.
+- [Longer project descriptions](docs/project-descriptions.md): exact text of every "Read full description" box, and where it belongs if the boxes are removed.
+
+Every project photo shows its caption, and an Enlarge label, in a bar below the image. The last button on each project page follows the order of the cards in `projects/index.html`. When adding, removing or moving a project, update the Next button on the page before it.
+
 ### Project gallery and icon sources
 
 - NU-Tron assembly and MiniCOBRA workshop photos come from the project folders in Google Drive. The NU-Tron vision examples come from [NURobotics-London-Robot](https://github.com/ArcKnight01/NURobotics-London-Robot), and the two buoy frames come from [Sinkers](https://github.com/22BobbyW/Sinkers).
