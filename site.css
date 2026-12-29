@@ -555,10 +555,17 @@ h1, h2 { word-spacing:.09em; }
    Content remains visible without JavaScript and is never pre-hidden. */
 .js .reveal, .js .reveal.visible { opacity:1; transform:none; }
 @media(prefers-reduced-motion:no-preference) {
-  .scroll-arrive { animation:reveal-from-bottom .78s cubic-bezier(.23,.65,.25,1) var(--reveal-delay,0ms) both; }
+  .scroll-arrive {
+    animation:reveal-from-bottom .68s cubic-bezier(.23,.65,.25,1) var(--reveal-delay,0ms) both,
+              reveal-opacity .95s linear var(--reveal-delay,0ms) both;
+  }
   @keyframes reveal-from-bottom {
-    from { opacity:.25; transform:translate3d(0,10px,0); clip-path:inset(100% 0 0 0); }
-    to { opacity:1; transform:none; clip-path:inset(0 0 0 0); }
+    from { transform:translate3d(0,10px,0); clip-path:inset(100% 0 0 0); }
+    to { transform:none; clip-path:inset(0 0 0 0); }
+  }
+  @keyframes reveal-opacity {
+    from { opacity:0; }
+    to { opacity:1; }
   }
   .scroll-arrive:focus-within, .scroll-arrive:target, .scroll-arrive:has(:target) {
     animation:none!important; opacity:1; transform:none; clip-path:none;
