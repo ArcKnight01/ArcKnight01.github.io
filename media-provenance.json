@@ -695,5 +695,75 @@
     "asset": "assets/maker2024-phoebe-intake-preview.mp4",
     "match": "Eight-second silent excerpt from 7.5 seconds",
     "type": "project card preview"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/Building Phoebe",
+    "source_name": "BuildingPhoebeMontage.mov",
+    "asset": "assets/maker2024-phoebe-construction.mp4",
+    "match": "Full clip; H.264, silent",
+    "type": "original project video"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/Building Phoebe",
+    "source_name": "BuildingPhoebeMontage.mov",
+    "asset": "assets/maker2024-phoebe-construction-poster.webp",
+    "match": "Still extracted from the corresponding video",
+    "type": "video poster"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/Claw/4BarLift Videos",
+    "source_name": "PhoebeClaw1.MOV",
+    "asset": "assets/maker2024-phoebe-claw-operation.mp4",
+    "match": "Full clip; H.264, silent",
+    "type": "original project video"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/Claw/4BarLift Videos",
+    "source_name": "PhoebeClaw1.MOV",
+    "asset": "assets/maker2024-phoebe-claw-operation-poster.webp",
+    "match": "Still extracted from the corresponding video",
+    "type": "video poster"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Still Images",
+    "source_name": "Copy of PhoebeSpinningInCircles.MOV",
+    "asset": "assets/maker2024-phoebe-turning.mp4",
+    "match": "Full clip; H.264, silent",
+    "type": "original project video"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Still Images",
+    "source_name": "Copy of PhoebeSpinningInCircles.MOV",
+    "asset": "assets/maker2024-phoebe-turning-poster.webp",
+    "match": "Still extracted from the corresponding video",
+    "type": "video poster"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/IntakePerspectives",
+    "source_name": "IntakeSideviewRingLoadedAndLaunched.MOV",
+    "asset": "assets/maker2024-phoebe-intake-side.mp4",
+    "match": "Excerpt from 12 seconds to end; H.264, silent",
+    "type": "original project video"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/IntakePerspectives",
+    "source_name": "IntakeSideviewRingLoadedAndLaunched.MOV",
+    "asset": "assets/maker2024-phoebe-intake-side-poster.webp",
+    "match": "Still extracted from the corresponding video",
+    "type": "video poster"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/Competition Videos",
+    "source_name": "Competition5.MOV",
+    "asset": "assets/maker2024-phoebe-competition.mp4",
+    "match": "Excerpt from 18 to 60 seconds; H.264, silent",
+    "type": "original project video"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/Competition Videos",
+    "source_name": "Competition5.MOV",
+    "asset": "assets/maker2024-phoebe-competition-poster.webp",
+    "match": "Still extracted from the corresponding video",
+    "type": "video poster"
   }
 ]
