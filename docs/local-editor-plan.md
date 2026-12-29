@@ -1,6 +1,8 @@
 # Local website editor: plan
 
-Status: plan only, written 27 December 2026. No part of the editor is built.
+Status: plan only, written 27 December 2026 and updated 29 December. No part of the editor is built.
+
+Decided 29 December 2026: Google Drive stays the master copy for now.
 
 ## Goal
 
@@ -74,6 +76,16 @@ In both cases the editor:
 
 **Undo a publish** creates a new commit that reverses it, so no history is lost.
 
+## Keeping Google Drive up to date
+
+Drive holds the master text, so an edit made in the editor is not finished until Drive has it too. The editor never opens or changes Drive. It helps you do that step:
+
+1. Each time you publish, it adds your text changes to a **Copy to Drive** list. Each entry has the page, a link to its Google Doc from `content-manifest.json`, the old text and the new text, with a Copy button.
+2. You paste the change into the Google Doc and tick it off. The bar at the top shows how many are waiting.
+3. When you bring newer text in from Drive, the editor shows each difference and you choose what to accept. It warns you first if the list is not empty, because older Drive text could undo a published edit.
+
+If you make a large change to the wording, start in Drive. The editor suits small fixes, photos and layout.
+
 ## Safety
 
 - The server accepts connections from your own computer only. It also checks a one-time key and the page address, so another website open in your browser cannot send it commands.
@@ -93,7 +105,7 @@ Each phase is useful by itself and has a clear finish line.
 | 0. Structure | Content files and builder | Built pages match today's pages with no differences | Large |
 | 1. Local preview | One command opens the site and refreshes after a file edit | It starts on your computer from the README steps | Small |
 | 2. Text editing | Click, type, save, undo | Any sentence on any page can be changed, and only that text changes | Medium |
-| 3. Publishing | Review list, checks, pull request, publish now | A test change goes live and is then undone | Medium |
+| 3. Publishing | Review list, checks, pull request, publish now, Copy to Drive list | A test change goes live, appears on the Drive list, and is then undone | Medium |
 | 4. Photos | Replace, add, caption, credit, reorder | A gallery photo can be added without touching a file | Medium |
 | 5. Cards and sections | New project, new section, reorder, drafts | A complete test project can be made in the browser | Large |
 
@@ -115,13 +127,13 @@ Phase 0 is most of the groundwork. Phases 0 to 3 give you a working text editor.
 
 | Risk | Response |
 | --- | --- |
-| Drive or the old generator overwrites an edit | Choose one master copy before phase 0, and retire `recreate_site.py`. |
+| Older Drive text overwrites a published edit | Keep the Copy to Drive list, and approve each difference when bringing text in from Drive. |
+| The old generator overwrites an edit | Do not run `recreate_site.py` once phase 0 is done. The new builder replaces it. |
 | The move changes approved wording | Copy text from the current pages by script, and require a comparison with no differences. |
 | Something private is published | Show every new file before publishing, and remove hidden photo details. |
 | The editor becomes a project of its own | Stop after phase 3 unless you need more. |
 
 ## Decisions for you
 
-1. **Master copy.** Should this repository replace Google Drive as the master copy of the text? Recommended: yes.
-2. **Default publishing.** Should Publish create a pull request, or go straight to the live site? Recommended: a pull request by default, with "Publish now" available.
-3. **First version.** Is text editing and publishing (phases 0 to 3) enough to start with? Recommended: yes.
+1. **Default publishing.** Should Publish create a pull request, or go straight to the live site? Recommended: a pull request by default, with "Publish now" available.
+2. **First version.** Is text editing and publishing (phases 0 to 3) enough to start with? Recommended: yes.
