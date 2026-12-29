@@ -22,7 +22,7 @@ The canonical public domain is `https://www.aidanrc.com/`. Keep each generated p
 - [Modular structure plan](docs/modular-structure-plan.md): one content file per project, with reusable cards and sections. Not built.
 - [Longer project descriptions](docs/project-descriptions.md): archived text of every former "Read full description" box and its integration into the project pages.
 
-On Projects, a card with `data-preview` plays a short, silent clip on hover, or when it is centered on a touch screen. Clips are about eight seconds and named `*-preview.mp4`; keep them small, since phones download them while scrolling. `projects/gallery.css` and `projects/previews.js` control the gallery. The red status label under each card's text is edited in `projects/index.html`.
+On Projects, a card with `data-preview` plays a short, silent clip on hover, or when it is centered on a touch screen. Clips are about eight seconds and named `*-preview.mp4`; keep them small, since phones download them while scrolling. Projects without footage use a slow sequence of photos already on their page. `projects/gallery.css` and `projects/previews.js` control the gallery. The red status label under each card's text is edited in `projects/index.html`.
 
 Every project photo shows its caption, and an Enlarge label, in a bar below the image. The last button on each project page follows the order of the cards in `projects/index.html`. When adding, removing or moving a project, update the Next button on the page before it.
 
@@ -31,6 +31,7 @@ Every project photo shows its caption, and an Enlarge label, in a bar below the 
 - NU-Tron assembly and MiniCOBRA workshop photos come from the project folders in Google Drive. The NU-Tron vision examples come from [NURobotics-London-Robot](https://github.com/ArcKnight01/NURobotics-London-Robot), and the two buoy frames come from [Sinkers](https://github.com/22BobbyW/Sinkers).
 - Go2 estimation and control diagrams come from [NMPC-WBC-legged-controller](https://github.com/ArcKnight01/NMPC-WBC-legged-controller). The elevation and roughness comparisons come from the EECE555x_Project_Diagrams final report plots on GitLab.
 - The [Silicon Synapse Lab](https://siliconsynapse.sites.northeastern.edu/) lists eight lab sponsors. These credits apply to the lab as a whole.
+- Card previews reuse media already published for each project. Most footage comes from the ArcKnight01 YouTube channel; the VEX and ARM-adillo clips come from the original website. The Robotics Mechanics & Control image and clip are cropped from the Project 2 video, and the clip plays at 2× speed. CubeSat, RoboSail, Arcturus, NUWave, A* Pathfinding, Garbage Can, Quadruped Leg, GraphSimulator, DriverJolt, Robot Dog and URSULA use photo sequences.
 - GitHub buttons reuse the original NU-Tron mark. Other button icons come from [Bootstrap Icons](https://icons.getbootstrap.com/) under the [MIT license](assets/icons/LICENSE.txt).
 
 - Mass-Adjustable RC Race Car: original Capstone Day (April 14, 2026) and prototype photographs, driving footage from Drive, plus design review figures and engineering details from the [public capstone repository](https://github.com/ArcKnight01/Capstone-II-Mass-Adjustable-RC-Car-Project).

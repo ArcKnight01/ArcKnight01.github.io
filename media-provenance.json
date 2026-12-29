@@ -326,6 +326,13 @@
     "type": "owner-approved project material"
   },
   {
+    "source": "https://youtu.be/Qbv0InoEb-Y",
+    "source_name": "Project 2 UR5e video, 0:29",
+    "asset": "assets/rmc-ur5e-arm.webp",
+    "match": "Cropped still from the video",
+    "type": "owner-approved project material"
+  },
+  {
     "source": "RMC_Project_1.pdf",
     "source_name": "Figure 1(a)",
     "asset": "assets/rmc-gripper-cad.webp",
