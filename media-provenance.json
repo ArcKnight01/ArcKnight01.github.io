@@ -618,5 +618,82 @@
     "asset": "assets/ursula-logo.webp",
     "match": "Original embedded logo, losslessly converted to WebP",
     "type": "Team proposal logo"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/FAST Intake Videos",
+    "source_name": "Intake&Driving.mov",
+    "asset": "assets/maker2024-phoebe-intake-driving.mp4",
+    "match": "Trimmed to 7.5–46.3 seconds; H.264, silent",
+    "type": "original project video"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/FAST Intake Videos",
+    "source_name": "Intake&Driving.mov",
+    "asset": "assets/maker2024-phoebe-intake-driving-poster.webp",
+    "match": "Still extracted from the corresponding video",
+    "type": "video poster"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/Claw/4BarLift Videos",
+    "source_name": "4BarLift.mov",
+    "asset": "assets/maker2024-phoebe-four-bar-lift.mp4",
+    "match": "Full clip; H.264, silent",
+    "type": "original project video"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/Claw/4BarLift Videos",
+    "source_name": "4BarLift.mov",
+    "asset": "assets/maker2024-phoebe-four-bar-lift-poster.webp",
+    "match": "Still extracted from the corresponding video",
+    "type": "video poster"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/IntakePerspectives",
+    "source_name": "IntakeTopViewWith3RingsDeposit.MOV",
+    "asset": "assets/maker2024-phoebe-ring-deposit.mp4",
+    "match": "Full clip; H.264, silent",
+    "type": "original project video"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/IntakePerspectives",
+    "source_name": "IntakeTopViewWith3RingsDeposit.MOV",
+    "asset": "assets/maker2024-phoebe-ring-deposit-poster.webp",
+    "match": "Still extracted from the corresponding video",
+    "type": "video poster"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Turning Point",
+    "source_name": "Copy of BucsRobotDriving.mp4",
+    "asset": "assets/maker2024-vex-turning-point-driving.mp4",
+    "match": "Full clip; H.264, silent",
+    "type": "original project video"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Turning Point",
+    "source_name": "Copy of BucsRobotDriving.mp4",
+    "asset": "assets/maker2024-vex-turning-point-driving-poster.webp",
+    "match": "Still extracted from the corresponding video",
+    "type": "video poster"
+  },
+  {
+    "source": "Maker Portfolio 2024 / UniBots UK 2023 - NUTron/Videos/CAD model",
+    "source_name": "NUTron CAD model.mp4",
+    "asset": "assets/maker2024-nutron-cad.mp4",
+    "match": "Full clip; H.264, silent",
+    "type": "original project video"
+  },
+  {
+    "source": "Maker Portfolio 2024 / UniBots UK 2023 - NUTron/Videos/CAD model",
+    "source_name": "NUTron CAD model.mp4",
+    "asset": "assets/maker2024-nutron-cad-poster.webp",
+    "match": "Still extracted from the corresponding video",
+    "type": "video poster"
+  },
+  {
+    "source": "Maker Portfolio 2024 / VEX Robotics Tipping Point - Phoebe/Videos/FAST Intake Videos",
+    "source_name": "Intake&Driving.mov",
+    "asset": "assets/maker2024-phoebe-intake-preview.mp4",
+    "match": "Eight-second silent excerpt from 7.5 seconds",
+    "type": "project card preview"
   }
 ]

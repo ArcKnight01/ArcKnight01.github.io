@@ -97,7 +97,23 @@
     ],
     "links": [
       "https://github.com/ArcKnight01/BucsRoboticsV5-version4code/tree/master",
-      "https://youtu.be/A9BO_gP9G-I"
+      "https://youtu.be/A9BO_gP9G-I",
+      {
+        "title": "Phoebe · Intake and driving",
+        "url": "/assets/maker2024-phoebe-intake-driving.mp4"
+      },
+      {
+        "title": "Phoebe · Four-bar lift",
+        "url": "/assets/maker2024-phoebe-four-bar-lift.mp4"
+      },
+      {
+        "title": "Phoebe · Ring deposition",
+        "url": "/assets/maker2024-phoebe-ring-deposit.mp4"
+      },
+      {
+        "title": "Bucs Robot · VEX Turning Point",
+        "url": "/assets/maker2024-vex-turning-point-driving.mp4"
+      }
     ]
   },
   "unibots-uk-2023": {
@@ -200,6 +216,10 @@
       {
         "title": "UniBots UK 2023 — Final competition round",
         "url": "https://youtu.be/evMhrHgle4I"
+      },
+      {
+        "title": "NU-Tron · Fusion 360 assembly",
+        "url": "/assets/maker2024-nutron-cad.mp4"
       }
     ]
   },
