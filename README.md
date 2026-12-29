@@ -20,7 +20,7 @@ The canonical public domain is `https://www.aidanrc.com/`. Keep each generated p
 
 - [Local website editor plan](docs/local-editor-plan.md): click-to-edit on your own computer, then publish. Not built.
 - [Modular structure plan](docs/modular-structure-plan.md): one content file per project, with reusable cards and sections. Not built.
-- [Longer project descriptions](docs/project-descriptions.md): exact text of every "Read full description" box, and where it belongs if the boxes are removed.
+- [Longer project descriptions](docs/project-descriptions.md): archived text of every former "Read full description" box and its integration into the project pages.
 
 Every project photo shows its caption, and an Enlarge label, in a bar below the image. The last button on each project page follows the order of the cards in `projects/index.html`. When adding, removing or moving a project, update the Next button on the page before it.
 
@@ -55,7 +55,7 @@ The skill vocabulary is aligned with the owner’s current CV; domain-specific c
 
 ### Original-site preservation
 
-The source snapshot in `original-site-content.json` contains the original published copy and linked control destinations of all 19 aidanrc.com pages. The public pages integrate substantive original information into current copy, without duplicate historical wording sections or placeholder “dud” descriptions. All 26 Projects cards and four About highlights retain a short preview and have a native keyboard-accessible “Read full description” disclosure. The Projects descriptions are recorded in `projects.json` as `preview_description` paragraphs with a source note; use exact original project-listing text when still accurate, change only outdated status, conflicting facts, or placeholder text, and use the current detailed page for newer projects. The original wording is preserved verbatim in the Drive original archive and red comparison text next to current black text in the new source-of-truth documents. Keep all existing links and media; retain obsolete or conflicting claims only in the historical comparison rather than presenting them as current. The 2025 cover letter remains accessible from About.
+The source snapshot in `original-site-content.json` contains the original published copy and linked control destinations of all 19 aidanrc.com pages. The public pages integrate substantive original information into current copy, without duplicate historical wording sections or placeholder “dud” descriptions. All 26 Projects cards and four About highlights retain their short previews and link to the full project pages. The former expanded Projects descriptions are retained in `projects.json` as archival `preview_description` paragraphs with a source note; use exact original project-listing text when still accurate, change only outdated status, conflicting facts, or placeholder text, and use the current detailed page for newer projects. The original wording is preserved verbatim in the Drive original archive and red comparison text next to current black text in the new source-of-truth documents. Keep all existing links and media; retain obsolete or conflicting claims only in the historical comparison rather than presenting them as current. The 2025 cover letter remains accessible from About.
 
 - Current editable source: https://drive.google.com/drive/folders/1vLVT0kc3M7XAY_2uknKsQGdQEvKPjvtn
 - Original immutable archive: https://drive.google.com/drive/folders/1GABbfBhz_T6fZcrpAsKHCJV1HWodMzGI
