@@ -411,7 +411,7 @@ if (location.hash.startsWith('#project=')) {
       element.style.setProperty('--reveal-delay', delay + 'ms');
       element.classList.add('scroll-arrive');
       const completed = event => {
-        if (event.target !== element || event.animationName !== 'reveal-from-bottom') return;
+        if (event.target !== element || event.animationName !== 'reveal-opacity') return;
         element.removeEventListener('animationend', completed);
         element.removeEventListener('animationcancel', completed);
         finish(element);
