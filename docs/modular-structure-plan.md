@@ -1,10 +1,15 @@
 # Modular site structure: plan
 
-Status: plan only, written 27 December 2026. Nothing here is built, and the live site does not depend on it.
+Status: plan only, written 27 December 2026 and updated 29 December. Nothing here is built, and the live site does not depend on it.
+
+## Decided so far
+
+- **Google Drive stays the master copy for now.** The content files are the website's working copy of the approved text. If the two disagree, Drive wins, unless the change is still waiting on the editor's [Copy to Drive list](local-editor-plan.md#keeping-google-drive-up-to-date).
+- **The "Read full description" boxes are gone.** They were removed on 29 December 2026, and their text is kept in the [description record](project-descriptions.md).
 
 ## Goal
 
-Each project, job, photo and sentence should be stored once, in a small content file. A build command turns those files into the pages you have now. To add a project, you fill in one file and drop in photos. The card, page, skill tags, Next links, sitemap and data files follow from it.
+Within the website, each project, job, photo and sentence should be stored once, in a small content file. A build command turns those files into the pages you have now. To add a project, you fill in one file and drop in photos. The card, page, skill tags, Next links, sitemap and data files follow from it.
 
 The [local editor](local-editor-plan.md) would be a friendly way to change these same files. You could also edit them by hand.
 
@@ -72,7 +77,7 @@ This shortened example uses the current NEST text.
     },
     { "type": "gallery", "heading": "Inside the MiniCOBRA build", "columns": 3, "photos": ["nest-bench", "nest-station"] }
   ],
-  "archived_description": ["The longer description from the current card"]
+  "archived_description": ["The longer description from the former card box"]
 }
 ```
 
@@ -160,7 +165,7 @@ Use Python with Jinja templates and JSON files. The existing metadata test is al
 
 Each step is its own pull request and leaves the site working.
 
-1. **Extract.** A script reads the current HTML into content files. The current pages are the source, because they are the newest approved copy.
+1. **Extract.** A script reads the current HTML into content files. The current pages are the starting point, because they are what is published. Differences from the Drive documents are listed for you to settle, and are not changed automatically.
 2. **Build and compare.** Build into a separate folder and compare with the current pages: same text, links, photos, captions and order, and matching screenshots on phone, tablet and desktop. Differences are fixed in the templates, not accepted.
 3. **Shared parts first.** Switch the header, footer and page heads.
 4. **Experience pages.** Six similar pages make a good trial.
@@ -173,6 +178,4 @@ To undo any step, revert its pull request.
 
 ## Decisions for you
 
-1. **Should this repository become the master copy?** Recommended: yes. Google Drive is the master today. If both can be edited, they will drift apart. Drive would keep the unchanged original archive and the photo originals.
-2. **Should the "Read full description" boxes stay?** This can wait. The [description record](project-descriptions.md) shows that 24 of the 26 can go without losing facts, and two need an answer from you.
-3. **Should the older project pages keep their individual layouts?** Recommended: keep them during the move, then decide page by page.
+1. **Should the older project pages keep their individual layouts?** Recommended: keep them during the move, then decide page by page.
