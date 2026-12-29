@@ -29,11 +29,11 @@
       },
       {
         "heading": "Simulation videos",
-        "text": "See the same controller from the perspective of the robot’s sensor and planning data.\n\nWatch the Go2 adjust its steps as the terrain changes."
+        "text": "RViz view of the estimated pose, elevation map, and planned route.\n\nSee the same controller from the perspective of the robot’s sensor and planning data.\n\nWatch the Go2 adjust its steps as the terrain changes."
       },
       {
         "heading": "Project resources",
-        "text": "/assets/go2-navigation-report.pdf\nhttps://www.youtube.com/watch?v=U1N4qltKPI4\nhttps://www.youtube.com/watch?v=nXRkz19xFPk\nhttps://github.com/ArcKnight01/NMPC-WBC-legged-controller\nhttps://gitlab.com/eece5554_rsn_project/EECE555x_Project_Diagrams\nhttps://gitlab.com/eece5554_rsn_project/traversability"
+        "text": "/assets/go2-navigation-report.pdf\nhttps://www.youtube.com/watch?v=5mx9Ti4M_Jk\nhttps://www.youtube.com/watch?v=U1N4qltKPI4\nhttps://www.youtube.com/watch?v=nXRkz19xFPk\nhttps://github.com/ArcKnight01/NMPC-WBC-legged-controller\nhttps://gitlab.com/eece5554_rsn_project/EECE555x_Project_Diagrams\nhttps://gitlab.com/eece5554_rsn_project/traversability"
       }
     ],
     "status": "Simulation results · final report available",
