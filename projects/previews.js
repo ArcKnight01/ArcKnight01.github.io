@@ -47,7 +47,8 @@
       function finish() {
         if (current?.video !== video) return;
         finished.add(next);
-        stop();
+        // On tablets, the next card in the row can now play.
+        update();
       }
       video.addEventListener('playing', () => {
         if (current?.video === video) next.classList.add('playing');
