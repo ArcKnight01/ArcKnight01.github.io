@@ -1,7 +1,7 @@
 #project-list {
   --gallery-surface: var(--background, #09090b);
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
   gap: 32px;
 }
 #project-list .project-row:not([hidden]) {
@@ -31,6 +31,13 @@
 }
 #project-list .project-visual:focus-visible { outline: 3px solid #ff636b; outline-offset: 3px; }
 #project-list .project-visual img { width: 100%; height: 100%; transform: none; }
+/* This photo is wider than the frame: rest it on the bottom so it meets the blend. */
+#project-list .project-visual img[src*="nest-full-robot"] { object-position: bottom; }
+/* Reveal the picture, not the link. A clipped link ignores taps until the reveal ends. */
+@media (prefers-reduced-motion: no-preference) {
+  #project-list .project-visual.scroll-arrive { animation: reveal-opacity .95s linear both; }
+  #project-list .project-visual.scroll-arrive > :first-child { animation: reveal-from-bottom .68s cubic-bezier(.23,.65,.25,1) both; }
+}
 #project-list .project-visual video {
   position: absolute;
   inset: 0;
