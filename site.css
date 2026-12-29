@@ -68,7 +68,9 @@
 .shot a { display:flex; flex-direction:column; position:relative; color:white }
 .shot a:focus-visible { outline:3px solid var(--accent); outline-offset:-4px }
 .shot img { display:block; width:100%; height:auto; max-height:calc(70vh/var(--zoom)); object-fit:contain }
-.plates img:where(:not(.consistent-project .shot img)) { aspect-ratio:4/3 }
+/* Photos left out here show uncropped. Never use aspect-ratio:auto for that: it discards the reserved space. */
+.plates img:where(:not(:is(.consistent-project .shot,.original-grid .plates,.competition .plates,.samples,.plates.portrait) img,.chapter .plates .shot img)) { aspect-ratio:4/3 }
+@media(min-width:801px) { .chapter .plates .shot img:where(:not(:is(.consistent-project .shot,.original-grid .plates,.competition .plates,.samples,.plates.portrait) img)) { aspect-ratio:4/3 } }
 /* Every caption is a visible bar below its photo, with the Enlarge control inside the bar. */
 .shot span {
   display:block; background:#151515; padding:12px 104px 12px 14px;
@@ -159,7 +161,6 @@ html:has(.viewer[open]) { overflow:hidden }
 .notes summary { cursor:pointer; padding:22px 0; color:var(--accent); font-weight:600 }
 .notes .chapter { padding-top:8px }
 .original-grid .plates img,.competition .plates img { max-height:none }
-.original-grid .plates img:where(:not(.consistent-project .shot img)),.competition .plates img:where(:not(.consistent-project .shot img)) { aspect-ratio:auto }
 .original-grid .plates { align-items:center }
 .metrics { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin:0; text-align:center }
 .chapter:has(.metrics) { padding:35px 0 }
@@ -246,7 +247,6 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
 .repo-mark img { width:100%; height:auto; transition:filter .3s,transform .3s }
 .repository:is(:hover,:focus-within) .repo-mark img { filter:brightness(2); transform:scale(1.035) }
 .samples { margin:22px 0 42px }
-.samples img:where(:not(.consistent-project .shot img)) { aspect-ratio:auto }
 .sponsors {
   list-style:none; padding:0; margin:35px 0 0; display:grid;
   grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px;
@@ -288,7 +288,6 @@ a[href^="mailto:"] { --symbol:url('/assets/icons/envelope.svg') }
   .plates .shot a::after { content:''; top:8px; bottom:auto; width:30px; height:30px; padding:0; background-position:center }
   .chapter .plates .shot a span { font-size:12px; padding:10px; overflow-wrap:anywhere }
   .chapter .plates > .shot:last-child:nth-child(odd) { grid-column:1 / -1 }
-  .chapter .plates .shot img:where(:not(.consistent-project .shot img)) { aspect-ratio:auto }
   .plates .shot { align-self:center }
 }
 @media (prefers-reduced-motion:reduce) {
@@ -519,7 +518,6 @@ video:focus-visible, summary:focus-visible { outline:2px solid var(--red-text); 
   .plates.portrait { grid-template-columns:repeat(4,minmax(0,1fr)); }
 }
 .plates.portrait img { max-height:none; }
-.plates.portrait img:where(:not(.consistent-project .shot img)) { aspect-ratio:auto; }
 /* Narrow gallery columns use the icon alone, leaving room for the caption. */
 @media(min-width:801px) and (max-width:1100px) {
   .plates:is(.portrait,:has(> :nth-child(3):last-child)) .shot a::after { content:''; width:30px; height:30px; padding:0; background-position:center; }
