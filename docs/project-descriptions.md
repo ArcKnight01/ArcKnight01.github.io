@@ -1,6 +1,8 @@
 # Longer project descriptions: record and integration plan
 
-Recorded 27 December 2026 from the published pages. The "Read full description" boxes are still on the site. This file keeps their exact text and shows what would happen to it if they were removed.
+Recorded 27 December 2026 from the published pages. Consolidated 29 December 2026: the longer descriptions are integrated into the detail pages, and the former listing disclosures are archived here verbatim. The short card descriptions and links remain unchanged.
+
+Owner confirmations on 29 December: the CubeSat course had 24 students; RoboSail had both wind-speed and wind-direction sensors installed. The CubeSat page now incorporates the expanded teaching description and the RoboSail page incorporates the favorite-project, model-airplane controller and remote sail-adjustment wording. DriverJolt retains the original gentle-alert detail. The other longer descriptions were already represented in the respective pages. The review below is the historical pre-consolidation record, including the original wording and discrepancies.
 
 ## Result
 
