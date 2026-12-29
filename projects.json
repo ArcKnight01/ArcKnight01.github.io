@@ -5,11 +5,11 @@
     "subtitle": "EECE5554 — Robot Sensing and Navigation",
     "category": "Robotics",
     "route": null,
-    "summary": "For EECE 5554 Robot Sensing and Navigation, we developed a terrain-aware navigation stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating probabilistic elevation mapping, traversability estimation, A* path planning and trajectory tracking. We evaluated a custom C++/CUDA elevation mapper against the elevation_mapping_cupy baseline on a six-goal rough-terrain course, and investigated the effect of traversability weights on route selection in an eleven-goal maze.",
+    "summary": "For EECE 5554 Robot Sensing and Navigation, Corinne Belanger, William Chu, Jacob Sullivan and I developed a terrain-aware navigation stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo to plan and follow routes over uneven terrain. My work encompassed software architecture, mathematical formulation, development and integration of the elevation mapper, traversability costmap, A* path planner and trajectory follower, alongside the companion locomotion controller. On the simulated six-goal rough-terrain course, our custom mapper achieved an RMS elevation error of 11.7 cm, with a mean cross-track error of 0.49 m for navigation.\n\nThe stack integrates probabilistic elevation mapping, traversability estimation, A* path planning and trajectory tracking. We evaluated our custom C++/CUDA elevation mapper against the elevation_mapping_cupy baseline and investigated the effect of traversability weights on route selection in an eleven-goal maze.",
     "sections": [
       {
-        "heading": "Probabilistic elevation mapping and system architecture",
-        "text": "Corinne Belanger, William Chu, Jacob Sullivan and I developed the navigation stack in ROS 2 Jazzy at Northeastern. My work encompassed software architecture, mathematical formulation, development and integration of the elevation mapper, traversability costmap, A* path planner and trajectory follower, alongside the companion locomotion controller.\n\nUsing the estimated robot pose and point clouds from the simulated Intel RealSense D435 and Unitree L1 LiDAR, our custom mapper transformed observations into a gravity-aligned rolling elevation grid. A per-cell Kalman filtering approach fused height measurements and their uncertainties, while derived terrain geometry and traversability layers informed navigation. FAST-LIO provided LiDAR-inertial odometry to support state estimation and mapping."
+        "heading": "System architecture and probabilistic elevation mapping",
+        "text": "Using the estimated robot pose and point clouds from the simulated Intel RealSense D435 and Unitree L1 LiDAR, our custom mapper transformed observations into a gravity-aligned rolling elevation grid. A per-cell Kalman filtering approach fused height measurements and their uncertainties, while derived terrain geometry and traversability layers informed navigation. FAST-LIO provided LiDAR-inertial odometry to support state estimation and mapping."
       },
       {
         "heading": "Traversability-aware path planning and trajectory tracking",
@@ -126,11 +126,11 @@
     "subtitle": "EECE5550 — Mobile Robotics",
     "category": "Robotics",
     "route": null,
-    "summary": "For EECE 5550 Mobile Robotics, we developed a modular, terrain-aware locomotion stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo, integrating contact-aided state estimation, gait and foothold planning, centroidal nonlinear model predictive control (NMPC) and whole-body control (WBC). We evaluated our custom controller against a hybrid implementation and the Legubiao baseline on a 16-waypoint rough-terrain course.",
+    "summary": "For EECE 5550 Mobile Robotics, Andrew Schwebel, Matt Geisel and I developed a modular, terrain-aware locomotion stack for the Unitree Go2 in ROS 2 Jazzy and Gazebo to track routes over rough terrain. My work encompassed the system architecture, mathematical formulation, software development and integration of the state estimator, locomotion reference, nonlinear model predictive control (NMPC) and whole-body control (WBC) with our companion navigation stack. Our custom controller reached all 16 waypoints in each of the three simulated runs included in the reported means, completing the course in 99.3 s on average with an RMS cross-track error of 0.41 m.\n\nThe hierarchical stack integrates contact-aided state estimation, gait and foothold planning, centroidal NMPC and WBC. We evaluated our custom controller against a hybrid implementation and the Legubiao baseline on the 16-waypoint rough-terrain course.",
     "sections": [
       {
-        "heading": "From a route to twelve joints",
-        "text": "Andrew Schwebel, Matt Geisel and I developed a hierarchical locomotion and control stack for the simulated Unitree Go2. My work encompassed the system architecture, mathematical formulation, software development and integration of the state estimator, locomotion reference, NMPC and WBC with our companion navigation stack.\n\nOur custom contact-aided error-state Kalman filter (ESKF) fused inertial measurements with joint kinematics and foot-contact information to estimate the robot's base pose and velocity. We also incorporated FAST-LIO odometry corrections to mitigate accumulated drift."
+        "heading": "System architecture and state estimation",
+        "text": "Our custom contact-aided error-state Kalman filter (ESKF) fused inertial measurements with joint kinematics and foot-contact information to estimate the robot's base pose and velocity. We also incorporated FAST-LIO odometry corrections to mitigate accumulated drift."
       },
       {
         "heading": "Terrain-aware locomotion reference",
@@ -261,7 +261,7 @@
     "subtitle": "MEIE4702 — Capstone II",
     "category": "Robotics",
     "route": null,
-    "summary": "For our Northeastern Mechanical Engineering Capstone, Team 15 designed and developed a mass-adjustable, instrumented RC race car to investigate and visualize vehicle load transfer and its effects on handling. The platform used a modified Traxxas chassis with adjustable center of mass and track width, with an adjustable wheelbase explored during the design phase. It was intended as a teaching platform for ME 4690, Fundamentals of High-Performance Road Vehicle Dynamics.",
+    "summary": "For our Northeastern Mechanical Engineering Capstone, Team 15 designed and developed a mass-adjustable, instrumented RC race car to investigate and visualize vehicle load transfer and its effects on handling. It was intended as a teaching platform for ME 4690, Fundamentals of High-Performance Road Vehicle Dynamics. My primary contribution was developing onboard telemetry and state-estimation software. In the final manually controlled driving test, the integrated prototype recorded steering inputs, attitude, acceleration and estimated vehicle motion.\n\nThe platform used a modified Traxxas chassis with adjustable center of mass and track width, with an adjustable wheelbase explored during the design phase.",
     "sections": [
       {
         "heading": "Designing a configurable chassis",
@@ -269,7 +269,7 @@
       },
       {
         "heading": "Data acquisition and instrumentation",
-        "text": "My primary contribution was developing onboard telemetry and state-estimation software. A Raspberry Pi 4B acquired acceleration and orientation measurements from a BNO055 9-DOF absolute orientation IMU, while an Arduino Nano measured the steering receiver's pulse width without interfering with manual RC control. The software recorded sensor measurements, steering inputs and estimated vehicle motion for subsequent analysis. An optional GPS HAT was explored as an additional position-measurement source."
+        "text": "A Raspberry Pi 4B acquired acceleration and orientation measurements from a BNO055 9-DOF absolute orientation IMU, while an Arduino Nano measured the steering receiver's pulse width without interfering with manual RC control. The software recorded sensor measurements, steering inputs and estimated vehicle motion for subsequent analysis. An optional GPS HAT was explored as an additional position-measurement source."
       },
       {
         "heading": "Odometry and sensor fusion",
