@@ -22,7 +22,8 @@
   }
 
   function update() {
-    const eligible = links.filter(link => visible.get(link) >= 0.65 && !link.closest('[hidden]'));
+    const eligible = links.filter(link =>
+      visible.get(link) >= 0.65 && !finished.has(link) && !link.closest('[hidden]'));
     const distance = link => {
       const box = link.getBoundingClientRect();
       return Math.abs(box.top + box.height / 2 - innerHeight / 2);
@@ -83,5 +84,10 @@
   document.addEventListener('visibilitychange', update);
   reducedMotion.addEventListener('change', update);
   touch.addEventListener('change', update);
-  window.addEventListener('pagehide', stop);
+  window.addEventListener('pagehide', () => {
+    hovered = null;
+    stop();
+  });
+  // Back and Forward can restore this page without running the script again.
+  window.addEventListener('pageshow', event => { if (event.persisted) update(); });
 })();

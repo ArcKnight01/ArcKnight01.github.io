@@ -22,6 +22,8 @@ The canonical public domain is `https://www.aidanrc.com/`. Keep each generated p
 - [Modular structure plan](docs/modular-structure-plan.md): one content file per project, with reusable cards and sections. Not built.
 - [Longer project descriptions](docs/project-descriptions.md): archived text of every former "Read full description" box and its integration into the project pages.
 
+On Projects, a card with `data-preview` plays a short, silent clip on hover, or when it is centered on a touch screen. Clips are about eight seconds and named `*-preview.mp4`; keep them small, since phones download them while scrolling. `projects/gallery.css` and `projects/previews.js` control the gallery. The red status label under each card's text is edited in `projects/index.html`.
+
 Every project photo shows its caption, and an Enlarge label, in a bar below the image. The last button on each project page follows the order of the cards in `projects/index.html`. When adding, removing or moving a project, update the Next button on the page before it.
 
 ### Project gallery and icon sources
