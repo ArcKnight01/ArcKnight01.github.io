@@ -354,7 +354,7 @@ if (location.hash.startsWith('#project=')) {
   if (/^[a-z0-9-]+$/.test(id)) location.replace(`/${id}/`);
 }
 
-// One-shot directional scroll reveals. Content is never hidden in advance:
+// One-shot upward scroll reveals with a soft fade. Content is never hidden in advance:
 // unsupported browsers, anchors, keyboard focus and reduced motion remain usable.
 (() => {
   if (!('IntersectionObserver' in window)) return;
@@ -373,9 +373,6 @@ if (location.hash.startsWith('#project=')) {
   const targets = [...document.querySelectorAll(selectors)].filter(element =>
     !element.closest('#contact-form, .skill-filter, .filter-bar') &&
     !element.parentElement.closest(selectors));
-  const projectListing = Boolean(document.querySelector('#project-list'));
-  const projectDetail = Boolean(document.querySelector('.case-study'))
-    && !location.pathname.startsWith('/experience/');
   const pending = new Set(targets);
   const active = new Set();
   let observer;
@@ -384,7 +381,7 @@ if (location.hash.startsWith('#project=')) {
     observer?.unobserve(element);
     pending.delete(element);
     active.delete(element);
-    element.classList.remove('scroll-arrive', 'reveal-down', 'reveal-right');
+    element.classList.remove('scroll-arrive');
     element.style.removeProperty('--reveal-delay');
   }
 
@@ -409,24 +406,12 @@ if (location.hash.startsWith('#project=')) {
       pending.delete(element);
       if (motion.matches || element.matches(':focus-within')) continue;
       active.add(element);
-      // Repeated project cards and gallery items share a direction, while distinct
-      // detail sections can vary. Home/experience retain deliberate variation.
-      const card = element.closest('.project-row');
-      const galleryItem = element.matches('.gallery-tile, .plates .shot, .project-gallery figure, .project-gallery > img');
-      const position = node => [...node.parentElement.children].indexOf(node);
-      const isMedia = element.matches('.shot, .project-visual, .case-hero, .split-image, .gallery-tile, .project-gallery figure, .project-gallery > img, .film-frame, .chapter > .film');
-      const downward = projectListing ? false
-        : projectDetail ? !galleryItem && (isMedia || element.matches('.story > h2'))
-        : galleryItem ? position(element) % 2 === 0
-        : isMedia && card ? position(card) % 2 === 0
-        : element.matches('.experience-row') ? position(element) % 2 === 0
-        : isMedia || element.matches('.story > h2, .contact-callout h2');
       // Small, deterministic staggering within the same layout block.
       const delay = element.matches('.button') ? 100 : element.matches('p') ? 50 : 0;
       element.style.setProperty('--reveal-delay', delay + 'ms');
-      element.classList.add('scroll-arrive', downward ? 'reveal-down' : 'reveal-right');
+      element.classList.add('scroll-arrive');
       const completed = event => {
-        if (event.target !== element || !['reveal-from-top','reveal-from-left'].includes(event.animationName)) return;
+        if (event.target !== element || event.animationName !== 'reveal-from-bottom') return;
         element.removeEventListener('animationend', completed);
         element.removeEventListener('animationcancel', completed);
         finish(element);
