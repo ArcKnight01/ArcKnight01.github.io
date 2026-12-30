@@ -31,11 +31,8 @@
   object-position: center;
   pointer-events: none;
 }
-.home-preview-link video {
-  opacity: 0;
-  transition: opacity .35s ease;
-}
-.home-preview-link video.playing { opacity: 1; }
+.home-preview-link video[hidden] { display: none !important; }
+.home-preview-link video { opacity: 1; }
 .home-preview-title {
   position: absolute;
   z-index: 1;

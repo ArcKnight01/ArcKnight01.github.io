@@ -1,50 +1,60 @@
-// Only the visible homepage showcase plays; the existing project page catalogue is unchanged.
+// Reuse one muted, inline video element across all clips, including on WebKit.
 (() => {
   const showcase = document.querySelector('[data-home-preview]');
   if (!showcase || !('IntersectionObserver' in window)) return;
-  const items = JSON.parse(showcase.querySelector('#home-preview-items').textContent);
+  const items = JSON.parse(showcase.querySelector('#home-preview-items').textContent).filter(item => item.video);
   if (items.length < 2) return;
   const link = showcase.querySelector('.home-preview-link');
   const title = showcase.querySelector('.home-preview-title');
   const button = showcase.querySelector('.home-preview-pause');
+  const video = link.querySelector('video');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const connection = navigator.connection;
   const clipLimit = 8;
-  const posterDuration = 5000;
   const loadLimit = 10000;
   let poster = showcase.querySelector('.home-preview-poster');
   let nextPoster;
   let index = 0;
-  let video;
-  let failed = false;
   let visible = false;
   let pausedByUser = false;
+  let playbackBlocked = false;
+  let explicitStart = false;
   let pointerHeld = false;
   let timer;
+  let playAttempt = 0;
 
   function enabled() {
-    return !reducedMotion.matches && !connection?.saveData;
+    return explicitStart || (!reducedMotion.matches && !connection?.saveData);
   }
   function shouldPlay() {
     return enabled() && visible && !document.hidden &&
-      !pausedByUser && !pointerHeld && !link.matches(':focus');
+      !pausedByUser && !playbackBlocked && !pointerHeld && !link.matches(':focus-visible');
   }
   function clearTimer() {
     clearTimeout(timer);
     timer = undefined;
   }
-  function stopVideo() {
+  function pauseVideo(unload = false) {
     clearTimer();
-    if (!video) return;
-    const old = video;
-    video = undefined;
-    old.pause();
-    old.removeAttribute('src');
-    old.load();
-    old.remove();
+    playAttempt++;
+    video.autoplay = false;
+    video.pause();
+    if (unload) {
+      video.hidden = true;
+      if (video.hasAttribute('src')) {
+        video.removeAttribute('src');
+        video.load();
+      }
+    }
+  }
+  function renderControl() {
+    const paused = pausedByUser || playbackBlocked || !enabled();
+    button.hidden = false;
+    button.textContent = paused ? 'Play' : 'Pause';
+    button.setAttribute('aria-label', paused ? 'Play project previews' : 'Pause project previews');
   }
   function preloadPoster() {
-    if (!enabled() || !visible || document.hidden || pausedByUser) return;
+    if (!shouldPlay()) return;
     const next = items[(index + 1) % items.length];
     if (nextPoster?.getAttribute('src') === next.poster) return;
     nextPoster = new Image();
@@ -55,11 +65,10 @@
   }
   function goNext() {
     if (!shouldPlay()) return;
-    stopVideo();
-    failed = false;
+    pauseVideo(true);
     index = (index + 1) % items.length;
     const item = items[index];
-    // Remove the previous frame before changing its link so image and destination agree.
+    // Keep the displayed image, title and link bound to the same project.
     const image = nextPoster || new Image();
     image.className = 'home-preview-poster';
     image.alt = '';
@@ -76,76 +85,77 @@
     title.append(arrow);
     update();
   }
-  function fallback(current) {
-    if (current !== video) return;
-    stopVideo();
-    failed = true;
-    update();
+  function blockPlayback(attempt) {
+    if (attempt !== playAttempt || !shouldPlay()) return;
+    // If autoplay is denied or loading fails, keep the current linked poster.
+    // A direct Play tap retries in the user's gesture; never rotate stills.
+    playbackBlocked = true;
+    pauseVideo(true);
+    renderControl();
+  }
+  function watchPlayback(attempt) {
+    clearTimer();
+    timer = setTimeout(() => blockPlayback(attempt), loadLimit);
   }
   function update() {
-    clearTimer();
-    button.hidden = !enabled();
-    button.textContent = pausedByUser ? 'Play' : 'Pause';
-    button.setAttribute('aria-label', pausedByUser ? 'Play project previews' : 'Pause project previews');
+    renderControl();
     if (!shouldPlay()) {
-      if (!enabled()) stopVideo();
-      else video?.pause();
+      pauseVideo(!enabled() || playbackBlocked);
       return;
     }
     preloadPoster();
     const item = items[index];
-    if (!item.video || failed) {
-      timer = setTimeout(goNext, posterDuration);
-      return;
+    if (!video.hasAttribute('src')) {
+      video.poster = item.poster;
+      video.defaultMuted = true;
+      video.muted = true;
+      video.playsInline = true;
+      video.setAttribute('webkit-playsinline', '');
+      // WebKit needs a visible, muted inline element, not an invisible one
+      // waiting for its own playing event before becoming visible.
+      video.hidden = false;
+      video.autoplay = true;
+      video.src = item.video;
     }
-    if (!video) {
-      const current = document.createElement('video');
-      current.muted = true;
-      current.playsInline = true;
-      current.preload = 'none';
-      current.setAttribute('aria-hidden', 'true');
-      video = current;
-      current.addEventListener('playing', () => {
-        if (video !== current || !shouldPlay()) return;
-        clearTimer();
-        current.classList.add('playing');
-      });
-      current.addEventListener('ended', () => { if (video === current) goNext(); });
-      current.addEventListener('timeupdate', () => {
-        if (video === current && current.currentTime >= clipLimit) goNext();
-      });
-      current.addEventListener('error', () => fallback(current));
-      current.addEventListener('waiting', () => {
-        if (video === current && shouldPlay()) {
-          clearTimer();
-          timer = setTimeout(() => fallback(current), loadLimit);
-        }
-      });
-      current.src = item.video;
-      link.insertBefore(current, title);
-    }
-    const current = video;
-    if (current.ended || current.currentTime >= clipLimit) { goNext(); return; }
-    // Already-playing video needs no new watchdog; a new play or stall does.
-    if (!current.paused && current.readyState >= 3) return;
-    timer = setTimeout(() => fallback(current), loadLimit);
-    current.play().catch(() => {
-      if (video === current && shouldPlay()) fallback(current);
-    });
+    if (video.ended || video.currentTime >= clipLimit) { goNext(); return; }
+    if (!video.paused && video.readyState >= 3) return;
+    const attempt = ++playAttempt;
+    watchPlayback(attempt);
+    video.play().catch(() => blockPlayback(attempt));
   }
 
+  video.addEventListener('playing', () => {
+    if (!shouldPlay()) { pauseVideo(); return; }
+    clearTimer();
+  });
+  video.addEventListener('ended', goNext);
+  video.addEventListener('timeupdate', () => {
+    if (video.currentTime >= clipLimit) goNext();
+  });
+  video.addEventListener('error', () => {
+    if (video.hasAttribute('src') && video.error) blockPlayback(playAttempt);
+  });
+  video.addEventListener('waiting', () => {
+    if (shouldPlay()) watchPlayback(playAttempt);
+  });
   const observer = new IntersectionObserver(entries => {
     visible = entries.some(entry => entry.target === showcase && entry.intersectionRatio >= .3);
     update();
   }, {threshold: [0, .3]});
   observer.observe(showcase);
   button.addEventListener('click', () => {
-    pausedByUser = !pausedByUser;
+    if (pausedByUser || playbackBlocked || !enabled()) {
+      explicitStart = true;
+      playbackBlocked = false;
+      pausedByUser = false;
+      // Run play() synchronously within this gesture rather than a timer.
+    } else {
+      pausedByUser = true;
+    }
     update();
   });
-  // Freeze the visible project while it is focused or being pressed, so the target
-  // cannot switch underneath a keyboard, mouse, or touch activation.
-  link.addEventListener('focus', update);
+  // Freeze the current project during keyboard focus or a press, not hover.
+  link.addEventListener('focus', () => { if (link.matches(':focus-visible')) update(); });
   link.addEventListener('blur', update);
   link.addEventListener('pointerdown', () => { pointerHeld = true; update(); });
   function releasePointer() {
@@ -156,9 +166,13 @@
   window.addEventListener('pointerup', releasePointer);
   window.addEventListener('pointercancel', releasePointer);
   document.addEventListener('visibilitychange', update);
-  reducedMotion.addEventListener?.('change', update);
-  connection?.addEventListener?.('change', update);
-  window.addEventListener('pagehide', () => { visible = false; stopVideo(); });
+  function preferenceChanged() {
+    explicitStart = false;
+    update();
+  }
+  reducedMotion.addEventListener?.('change', preferenceChanged);
+  connection?.addEventListener?.('change', preferenceChanged);
+  window.addEventListener('pagehide', () => { visible = false; pauseVideo(true); });
   window.addEventListener('pageshow', event => {
     if (event.persisted) { observer.unobserve(showcase); observer.observe(showcase); }
   });
