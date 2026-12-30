@@ -1,7 +1,7 @@
 // Reuse one muted, inline video element across all clips, including on WebKit.
 (() => {
   const showcase = document.querySelector('[data-home-preview]');
-  if (!showcase || !('IntersectionObserver' in window)) return;
+  if (!showcase) return;
   const items = JSON.parse(showcase.querySelector('#home-preview-items').textContent).filter(item => item.video);
   if (items.length < 2) return;
   const link = showcase.querySelector('.home-preview-link');
@@ -15,7 +15,6 @@
   let poster = showcase.querySelector('.home-preview-poster');
   let nextPoster;
   let index = 0;
-  let visible = false;
   let pausedByUser = false;
   let playbackBlocked = false;
   let explicitStart = false;
@@ -27,7 +26,7 @@
     return explicitStart || (!reducedMotion.matches && !connection?.saveData);
   }
   function shouldPlay() {
-    return enabled() && visible && !document.hidden &&
+    return enabled() && !document.hidden &&
       !pausedByUser && !playbackBlocked && !pointerHeld && !link.matches(':focus-visible');
   }
   function clearTimer() {
@@ -37,7 +36,6 @@
   function pauseVideo(unload = false) {
     clearTimer();
     playAttempt++;
-    video.autoplay = false;
     video.pause();
     if (unload) {
       video.hidden = true;
@@ -111,10 +109,9 @@
       video.muted = true;
       video.playsInline = true;
       video.setAttribute('webkit-playsinline', '');
-      // WebKit needs a visible, muted inline element, not an invisible one
-      // waiting for its own playing event before becoming visible.
+      // Use play() instead of the autoplay attribute: WebKit permits muted
+      // programmatic playback outside the viewport, including before scrolling.
       video.hidden = false;
-      video.autoplay = true;
       video.src = item.video;
     }
     if (video.ended || video.currentTime >= clipLimit) { goNext(); return; }
@@ -138,11 +135,6 @@
   video.addEventListener('waiting', () => {
     if (shouldPlay()) watchPlayback(playAttempt);
   });
-  const observer = new IntersectionObserver(entries => {
-    visible = entries.some(entry => entry.target === showcase && entry.intersectionRatio >= .3);
-    update();
-  }, {threshold: [0, .3]});
-  observer.observe(showcase);
   button.addEventListener('click', () => {
     if (pausedByUser || playbackBlocked || !enabled()) {
       explicitStart = true;
@@ -172,8 +164,10 @@
   }
   reducedMotion.addEventListener?.('change', preferenceChanged);
   connection?.addEventListener?.('change', preferenceChanged);
-  window.addEventListener('pagehide', () => { visible = false; pauseVideo(true); });
+  window.addEventListener('pagehide', () => pauseVideo(true));
   window.addEventListener('pageshow', event => {
-    if (event.persisted) { observer.unobserve(showcase); observer.observe(showcase); }
+    if (event.persisted) update();
   });
+  // Start immediately on page load; scrolling never controls this carousel.
+  update();
 })();
