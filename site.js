@@ -399,6 +399,24 @@ if (location.hash.startsWith('#project=')) {
   }
 
   observer = new IntersectionObserver(entries => {
+    // Stagger neighboring project cards, not every item in the entire catalog.
+    // Measure the current grid after filtering or resizing, so each row starts
+    // at zero. Single-column and full-width cards only stagger when entering together.
+    const enteringCards = new Set(entries.filter(entry => entry.isIntersecting && pending.has(entry.target))
+      .map(entry => entry.target.closest('#project-list .project-row')).filter(Boolean));
+    const cardDelays = new Map();
+    if (enteringCards.size) {
+      const layout = [...document.querySelectorAll('#project-list .project-row:not([hidden])')]
+        .map(card => ({card, bounds: card.getBoundingClientRect()}))
+        .filter(({bounds}) => bounds.width && bounds.height);
+      let singleColumnIndex = 0;
+      for (const {card, bounds} of layout) {
+        if (!enteringCards.has(card)) continue;
+        const row = layout.filter(other => Math.abs(other.bounds.top - bounds.top) < 2);
+        const index = row.length > 1 ? row.findIndex(other => other.card === card) : singleColumnIndex++;
+        cardDelays.set(card, Math.min(index, 3) * 100);
+      }
+    }
     for (const entry of entries) {
       if (!entry.isIntersecting || !pending.has(entry.target)) continue;
       const element = entry.target;
@@ -406,8 +424,9 @@ if (location.hash.startsWith('#project=')) {
       pending.delete(element);
       if (motion.matches || element.matches(':focus-within')) continue;
       active.add(element);
-      // Small, deterministic staggering within the same layout block.
-      const delay = element.matches('.button') ? 100 : element.matches('p') ? 50 : 0;
+      // Retain the existing within-card cadence, adding the neighboring-card delay.
+      const cardDelay = cardDelays.get(element.closest('#project-list .project-row')) || 0;
+      const delay = cardDelay + (element.matches('.button') ? 100 : element.matches('p') ? 50 : 0);
       element.style.setProperty('--reveal-delay', delay + 'ms');
       element.classList.add('scroll-arrive');
       const completed = event => {
