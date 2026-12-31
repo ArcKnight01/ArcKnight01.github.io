@@ -24,8 +24,8 @@
 <section class="chapter wide go2-explainer">
 <div class="story">
 <h2>System architecture</h2>
-<p>Uneven terrain makes legged locomotion difficult: a stance foot may lose contact or slip, and noisier leg kinematics and inertial measurements make estimating the robot's position and heading more challenging. A controller must coordinate body motion with stable, feasible foot contacts rather than treating the robot as a point following a path.</p>
-<p>The goal of this project was to create a modular, terrain-aware controller for quadrupedal locomotion over rough terrain. Inspired by the ROS 1 <em>legged_control</em> package, our ROS 2 Jazzy implementation separates the foothold reference from the nonlinear model predictive controller. The four main packages are state estimation, locomotion reference, NMPC and WBC. The trajectory follower from our companion EECE 5554 project converts the planned path into desired velocity commands, and the execution interface translates the controller's output into commands for the simulation.</p>
+<p>One of the places where mobile legged robots have the largest advantages over wheeled robots is on rough ground. In these environments, legged robots must locomote while identifying solid footholds, pushing against the ground without slipping, and maintaining an accurate estimate of position.</p>
+<p>To tackle this problem, we created a custom controller that takes in simulated sensor data and commands from our companion EECE 5554 project and outputs motor torques to a Unitree Go2 simulated in Gazebo. The controller consists of four main ROS 2 packages: state estimation, locomotion reference, NMPC and WBC. Our hierarchical NMPC-WBC design was heavily inspired by the deprecated OCS2-based <em>legged_control</em> ROS 1 package, but deviates from this reference by planning foothold references separately rather than solving for them directly using NMPC, and extends the controller to handle uneven terrain.</p>
 </div>
 <figure class="shot diagram-viewer" data-diagram-viewer>
 <div class="diagram-toolbar" aria-label="System architecture · navigation, estimation and control">
@@ -43,7 +43,7 @@
 <div class="story">
 <h2>Contact-aided state estimation</h2>
 <p>Our custom contact-aided error-state Kalman filter (ESKF) fused inertial measurements with joint kinematics and foot-contact information to estimate the robot's base pose and velocity. We also incorporated FAST-LIO odometry corrections to mitigate accumulated drift.</p>
-<p>The filter maintains estimates of the base orientation, position and velocity, accelerometer and gyroscope biases, and four foot anchors. During prediction, it integrates bias-corrected IMU measurements and propagates uncertainty. During correction, joint forward kinematics provides foot-position measurements. Foot-force measurements and a slip-consistency check determine whether a stance foot can be treated as an anchor; swing-foot uncertainty is higher because the foot is not constrained to the ground.</p>
+<p>The filter maintains a nominal state containing the base orientation, position, velocity, accelerometer and gyroscope biases, and four foot anchors. The IMU samples are bias-corrected and integrated over each prediction step, and covariance is propagated along with the linearized error dynamics. In the correction step, forward kinematics of the joint angles gives the body-frame position of the stance feet. A foot is treated as a reliable stance measurement only if its measured contact force exceeds a threshold and the predicted foot velocity is consistent with stance. A swinging foot is assigned a larger process noise because it is not constrained to remain in contact with the ground.</p>
 </div>
 <figure class="shot diagram-viewer" data-diagram-viewer>
 <div class="diagram-toolbar" aria-label="Contact-aided state estimator">
@@ -61,7 +61,7 @@
 <div class="story">
 <h2>Terrain-aware locomotion reference</h2>
 <p>The locomotion reference generated the desired body motion, gait schedule and planned footholds. The terrain-aware foothold planner refined nominal touchdown positions using the elevation map, evaluating candidate footholds based on terrain geometry and feasibility while limiting abrupt changes during swing. The resulting foothold and body references informed the NMPC, with the contact schedule coordinating stance and swing trajectories.</p>
-<p>The gait scheduler plans when each foot makes contact with the ground. For the implemented trot, diagonally opposite legs alternate between stance and swing. Raibert heuristics determine nominal footholds from commanded velocity and velocity error. A weighted grid search then considers distance from the nominal and previous footholds, nearby step edges, terrain traversability and height uncertainty. The standalone swing-leg controller provided swing trajectories and inverse-kinematic joint references in the hybrid baseline; the custom NMPC used OCS2's swing references.</p>
+<p>The purpose of the terrain-aware locomotion reference is to determine where each foot should be, and when. The gait scheduler creates a contact schedule for trotting, in which diagonally opposite legs alternate between stance and swing. Raibert heuristics determine the nominal foot landing position based on commanded velocity and velocity error. To make the locomotion reference terrain-aware, the foothold planner searches map cells within 10 cm of the optimal flat-terrain foothold site and assigns each a cost. The cost keeps the foothold close to the Raibert point, prevents abrupt changes in foot placement mid-swing, and avoids edges, poor traversability and high uncertainty. The standalone swing-leg controller was used in the hybrid baseline, while OCS2's swing references were used in the custom controller.</p>
 </div>
 <figure class="shot diagram-viewer" data-diagram-viewer>
 <div class="diagram-toolbar" aria-label="Locomotion reference · gait, footholds and swing trajectories">
@@ -79,7 +79,7 @@
 <div class="story">
 <h2>Terrain-aware nonlinear model predictive control</h2>
 <p>Our centroidal NMPC used OCS2's multiple-shooting sequential quadratic programming (SQP) formulation, solved using HPIPM, to optimize predicted body motion, contact forces and joint velocities over a 0.75-second horizon. The nominal MPC update target was 100 Hz, with the latest available policy evaluated between solves. Terrain-aware reference tracking and contact constraints accounted for the planned footholds and surface geometry.</p>
-<p>The NMPC converts the estimated rigid-body state into a centroidal state containing normalized momentum, base pose and joint angles. The reference combines the desired robot twist with the contact schedule and planned footholds; the terrain-aware body pitch reference is derived from a support plane fitted through stance feet and planned footholds.</p>
+<p>Our NMPC uses the centroidal model: the state is the centroidal momentum divided by mass, the base pose and the joint angles; the input is the four foot forces and joint velocities. The reference step builds a nominal body reference trajectory from the commanded twist and terrain, using the contact schedule and swing timings. To account for sloped terrain, the reference pitch of the body is derived from a plane fitted through the stance feet and the locomotion reference's planned footholds.</p>
 </div>
 <figure class="shot diagram-viewer" data-diagram-viewer>
 <div class="diagram-toolbar" aria-label="Model predictive control · observation, references and optimization">
@@ -96,8 +96,8 @@
 <section class="chapter wide go2-explainer">
 <div class="story">
 <h2>Formulating the optimal control problem</h2>
-<p>The optimal control problem minimizes the weighted state and input tracking costs over the prediction horizon. The state matrix Q penalizes deviations in normalized linear and angular momentum, base pose and nominal joint angles. The input matrix R penalizes deviations in foot contact forces and joint velocities. The contact schedule imposes zero swing-foot force, zero stance-foot velocity and swing-height tracking; a relaxed barrier penalizes contact forces outside the terrain-aligned friction cone.</p>
-<p>OCS2 solves the nonlinear problem using multiple-shooting sequential quadratic programming (SQP), approximating the costs and linearizing the dynamics and constraints about a candidate trajectory. HPIPM solves the resulting quadratic programs to update the predicted policy.</p>
+<p>Our optimal control problem penalizes how far the predicted state is from the reference state and how far the inputs are from the reference inputs, which limits effort. Increasing a weight in the state-tracking matrix Q makes the corresponding state error more costly; increasing a weight in the input-tracking matrix R makes the corresponding input deviation more costly. The constraints include zero swing-foot force, zero stance-foot velocity and swing-height tracking. Stance forces are penalized for violating the friction cone using a relaxed barrier; the cone is aligned with the surface normal of the planned foothold if valid, and the terrain-plane normal otherwise.</p>
+<p>OCS2 solves this using multiple-shooting sequential quadratic programming (SQP). At each SQP iteration, the solver approximates the cost quadratically and linearizes the dynamics and relevant constraints around the current candidate trajectory, then solves the resulting quadratic program with HPIPM.</p>
 </div>
 <figure class="shot diagram-viewer" data-diagram-viewer>
 <div class="diagram-toolbar" aria-label="MPC · optimal control problem">
@@ -115,7 +115,7 @@
 <div class="story">
 <h2>Terrain-aware whole-body control</h2>
 <p>The custom whole-body controller formulated a weighted quadratic program (QP) using the floating-base rigid-body model from Pinocchio. At a nominal 200 Hz, qpOASES computed joint torques by tracking the NMPC policy while accounting for full-body dynamics, friction, contact and actuator constraints.</p>
-<p>Where the NMPC plans using a simplified centroidal model, the WBC uses the full floating-base rigid-body dynamics to compute the joint torques required to carry out the plan. The execution interface combines these feedforward torques with proportional-derivative corrections toward the desired joint positions and velocities before applying commands through ROS 2 Control in Gazebo.</p>
+<p>The MPC plans with a simplified model, while the WBC uses the full rigid-body dynamics to find the torques that carry out the plan. The execution interface applies the WBC's feedforward torque plus a proportional-derivative correction toward the joint positions and velocities the MPC planned, through ROS 2 Control in Gazebo.</p>
 </div>
 <figure class="shot diagram-viewer" data-diagram-viewer>
 <div class="diagram-toolbar" aria-label="Whole-body controller and joint commands">
@@ -132,7 +132,7 @@
 <section class="chapter wide go2-explainer">
 <div class="story">
 <h2>Formulating the weighted quadratic program</h2>
-<p>The WBC decision vector contains generalized base and joint accelerations, foot contact forces and joint torques. Its weighted least-squares tasks track swing-foot motion, base acceleration and contact-force references derived from the NMPC policy. The equations of motion, stance-foot acceleration constraints, zero swing-foot force, the friction pyramid and joint torque limits constrain the solution. qpOASES solves the resulting quadratic program, whose last twelve decision variables are the feedforward joint torques.</p>
+<p>The WBC decision vector stacks the generalized accelerations, contact forces and joint torques. The hard constraints are the equations of motion, zero acceleration for the stance feet, zero swing-foot force, the friction pyramid and the Go2's torque limits. The base acceleration, swing-foot tracking and contact forces are converted to least-squares row blocks, weighted and summed into one quadratic program, which qpOASES solves. The joint torques are the last twelve entries of the solution.</p>
 </div>
 <figure class="shot diagram-viewer" data-diagram-viewer>
 <div class="diagram-toolbar" aria-label="WBC · weighted quadratic program">
@@ -149,7 +149,7 @@
 <section class="chapter wide">
 <div class="story">
 <h2>Experimental results</h2>
-<p>We evaluated the controller in Gazebo on a circular route around a mound, with sixteen waypoints spaced around a three-metre-radius loop. The comparison used the Legubiao reference controller, our complete controller and a hybrid pairing the reference controller with our swing-leg controller. Simulator ground truth was used to assess the tracking and estimation errors; only the separate diagnostic run used ground-truth odometry and foothold heights as inputs.</p>
+<p>The test route consisted of sixteen waypoints 22.5° apart on a 3 m-radius circle surrounding a mound about 0.5 m high. The route started and ended at the origin, following a counterclockwise loop over varied terrain. Our full controller was tested in Gazebo against the Legubiao baseline and a hybrid running the baseline with our swing-leg controller. Ground truth was only used to score the runs, except in the separate diagnostic run using ground-truth odometry and foothold heights.</p>
 <p>Our custom controller and the Legubiao baseline each completed all 16 waypoints in the three runs included in their reported means. The custom controller completed the course in 99.3 s compared with 133.6 s for the baseline (26% faster), reducing RMS cross-track error from 1.00 m to 0.41 m. The hybrid implementation, which paired our locomotion reference with the baseline controller, stalled in all three runs, averaging 2.67 waypoints. Two additional attempts were excluded from the reported means: the custom controller fell after four waypoints in one attempt, and the baseline stopped after three in another.</p><div class="plates"><figure class="shot"><a href="/assets/go2-waypoints.webp?v=legend-20261224"><img alt="Sixteen-waypoint loop · simulated and estimated trajectories" height="1610" loading="lazy" src="/assets/go2-waypoints.webp?v=legend-20261224" width="1442"/><span aria-hidden="true">Sixteen-waypoint loop · simulated and estimated trajectories</span></a></figure><figure class="shot"><a href="/assets/go2-drift.webp"><img alt="Lateral drift and waypoints passed · three-run comparison" height="1618" loading="lazy" src="/assets/go2-drift.webp" width="1792"/><span aria-hidden="true">Lateral drift and waypoints passed · three-run comparison</span></a></figure></div></div>
 </section>
 <section class="chapter paired">
@@ -161,7 +161,7 @@
 <section class="chapter">
 <div class="story">
 <h2>Future work</h2>
-<p>Further development would focus on reducing position drift, refining the NMPC and WBC weights, and evaluating the individual components independently. The original project objectives progressed from flat-ground locomotion to waypoint tracking over rough terrain in simulation, with simulation-to-real transfer as a reach goal. Hardware trials on the physical Unitree Go2 remain future work.</p>
+<p>One potential avenue for future work is further optimization of this stack. With better component-level tests, the state estimator, locomotion reference, NMPC and WBC could be tested and optimized in parallel. We could also tune the NMPC and WBC weights and investigate methods to correct the remaining drift in state estimation. Finally, hardware trials on the Unitree Go2 remain the project's Level 3 reach goal.</p>
 </div>
 </section>
 <section class="chapter wide">
