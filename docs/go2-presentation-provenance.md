@@ -1,0 +1,3 @@
+## EECE 5550 · Terrain-Aware Locomotion Controller for Go2
+
+Original 26-slide course deck: `Mobile Robotics Robot Quadraped Slides` (Google Slides, December 7, 2026; title on slide 1: Terrain-Aware Locomotion Controller for Go2). The public PDF at `/assets/eece5550-final-presentation.pdf` is a static export of all 26 slides. Embedded video previews do not play in a PDF; the project page contains separate demos. Two embedded Drive video hyperlinks with anyone-edit permission were removed from the public PDF without changing any slide pixels, and the original source remains unchanged. The PDF is a dated course presentation, not a claim of current implementation or validation status.
