@@ -1,0 +1,18 @@
+/* Education coursework disclosures. Native details remains usable without JavaScript. */
+#education .education-coursework{margin-top:12px;border-top:1px solid #ffffff18;min-width:0}
+#education .education-coursework summary{padding:10px 0;cursor:pointer;color:var(--text);font-size:15px;font-weight:600;line-height:1.45}
+#education .education-coursework summary::marker{color:var(--red-text)}
+#education .education-coursework summary:hover{color:var(--red-text)}
+#education .education-coursework summary:focus-visible,#education .coursework-list a:focus-visible{outline:2px solid var(--red-text);outline-offset:3px}
+#education .coursework-content{padding:0 0 5px}
+#education .coursework-group{font:600 14px/1.5 var(--body);color:var(--muted);margin:14px 0 5px}
+#education .coursework-list{padding:0;margin:0;list-style:none}
+#education .coursework-list li{display:block;border:0;border-bottom:1px solid #ffffff10;padding:0;font-size:15px;line-height:1.5}
+#education .coursework-list li:last-child{border-bottom:0}
+#education .coursework-list a{display:grid;grid-template-columns:100px minmax(0,1fr);gap:10px;align-items:baseline;padding:7px 0;color:var(--text);text-decoration:none}
+#education .coursework-list a:hover,#education .coursework-list a:focus-visible{color:var(--red-text)}
+#education .coursework-list a span:last-child{text-decoration:underline;text-underline-offset:3px;text-decoration-color:#ffffff30;overflow-wrap:anywhere}
+#education .coursework-list a:hover span:last-child{text-decoration-color:currentColor}
+#education .course-code{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px;font-weight:600;white-space:nowrap}
+#education .coursework-projects{font-size:14px}
+@media(max-width:480px){#education .coursework-list a{grid-template-columns:82px minmax(0,1fr);gap:8px;padding:9px 0}#education .coursework-list li{font-size:14px}#education .course-code{font-size:12px}}
