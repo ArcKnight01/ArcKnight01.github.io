@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>NMPC-WBC Legged Controller | Aidan Carrier</title><meta content="A path describes where a robot should go. It does not specify how a floating body and twelve actuated joints should coordinate contact forces, footholds, and joint torques. This project studies that connection for the Unitree Go2." name="description"/><meta content="#080808" name="theme-color"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e1252f'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='white'%3EAC%3C/text%3E%3C/svg%3E" rel="icon"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="/site.css?v=photo-space-2" rel="stylesheet"/><script defer="" src="/site.js?v=upward-fade-2"></script><link rel="canonical" href="https://www.aidanrc.com/nmpc-wbc-controller/"><link rel="stylesheet" href="/go2-diagrams.css?v=3"/>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>NMPC-WBC Legged Controller | Aidan Carrier</title><meta content="A path describes where a robot should go. It does not specify how a floating body and twelve actuated joints should coordinate contact forces, footholds, and joint torques. This project studies that connection for the Unitree Go2." name="description"/><meta content="#080808" name="theme-color"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e1252f'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='white'%3EAC%3C/text%3E%3C/svg%3E" rel="icon"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="/site.css?v=photo-space-2" rel="stylesheet"/><script defer="" src="/site.js?v=upward-fade-2"></script><link rel="canonical" href="https://www.aidanrc.com/nmpc-wbc-controller/"><link rel="stylesheet" href="/go2-diagrams.css?v=4"/>
 <script defer src="/go2-diagrams.js?v=1"></script>
 </head><body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
@@ -21,7 +21,7 @@
 <div><dt>Mean loop time</dt><dd>99.3 s</dd></div>
 <div><dt>RMS cross-track error</dt><dd>0.41 m</dd></div></dl></div>
 </section>
-<section class="chapter wide">
+<section class="chapter wide go2-explainer">
 <div class="story">
 <h2>System architecture</h2>
 <p>Uneven terrain makes legged locomotion difficult: a stance foot may lose contact or slip, and noisier leg kinematics and inertial measurements make estimating the robot's position and heading more challenging. A controller must coordinate body motion with stable, feasible foot contacts rather than treating the robot as a point following a path.</p>
@@ -39,7 +39,7 @@
 <noscript><div class="diagram-fallback"><a href="/assets/go2-diagrams/system-full.svg">Open full diagram</a></div></noscript>
 </figure>
 </section>
-<section class="chapter wide">
+<section class="chapter wide go2-explainer diagram-left">
 <div class="story">
 <h2>Contact-aided state estimation</h2>
 <p>Our custom contact-aided error-state Kalman filter (ESKF) fused inertial measurements with joint kinematics and foot-contact information to estimate the robot's base pose and velocity. We also incorporated FAST-LIO odometry corrections to mitigate accumulated drift.</p>
@@ -57,7 +57,7 @@
 <noscript><div class="diagram-fallback"><a href="/assets/go2-diagrams/estimator-full.svg">Open full diagram</a></div></noscript>
 </figure>
 </section>
-<section class="chapter wide">
+<section class="chapter wide go2-explainer">
 <div class="story">
 <h2>Terrain-aware locomotion reference</h2>
 <p>The locomotion reference generated the desired body motion, gait schedule and planned footholds. The terrain-aware foothold planner refined nominal touchdown positions using the elevation map, evaluating candidate footholds based on terrain geometry and feasibility while limiting abrupt changes during swing. The resulting foothold and body references informed the NMPC, with the contact schedule coordinating stance and swing trajectories.</p>
@@ -75,7 +75,7 @@
 <noscript><div class="diagram-fallback"><a href="/assets/go2-diagrams/locomotion-full.svg">Open full diagram</a></div></noscript>
 </figure>
 </section>
-<section class="chapter wide">
+<section class="chapter wide go2-explainer diagram-left">
 <div class="story">
 <h2>Terrain-aware nonlinear model predictive control</h2>
 <p>Our centroidal NMPC used OCS2's multiple-shooting sequential quadratic programming (SQP) formulation, solved using HPIPM, to optimize predicted body motion, contact forces and joint velocities over a 0.75-second horizon. The nominal MPC update target was 100 Hz, with the latest available policy evaluated between solves. Terrain-aware reference tracking and contact constraints accounted for the planned footholds and surface geometry.</p>
@@ -93,7 +93,7 @@
 <noscript><div class="diagram-fallback"><a href="/assets/go2-diagrams/mpc-full.svg">Open full diagram</a></div></noscript>
 </figure>
 </section>
-<section class="chapter wide">
+<section class="chapter wide go2-explainer">
 <div class="story">
 <h2>Formulating the optimal control problem</h2>
 <p>The optimal control problem minimizes the weighted state and input tracking costs over the prediction horizon. The state matrix Q penalizes deviations in normalized linear and angular momentum, base pose and nominal joint angles. The input matrix R penalizes deviations in foot contact forces and joint velocities. The contact schedule imposes zero swing-foot force, zero stance-foot velocity and swing-height tracking; a relaxed barrier penalizes contact forces outside the terrain-aligned friction cone.</p>
@@ -111,7 +111,7 @@
 <noscript><div class="diagram-fallback"><a href="/assets/go2-diagrams/mpc-optimal-control-problem-full.svg">Open full diagram</a></div></noscript>
 </figure>
 </section>
-<section class="chapter wide">
+<section class="chapter wide go2-explainer diagram-left">
 <div class="story">
 <h2>Terrain-aware whole-body control</h2>
 <p>The custom whole-body controller formulated a weighted quadratic program (QP) using the floating-base rigid-body model from Pinocchio. At a nominal 200 Hz, qpOASES computed joint torques by tracking the NMPC policy while accounting for full-body dynamics, friction, contact and actuator constraints.</p>
@@ -129,7 +129,7 @@
 <noscript><div class="diagram-fallback"><a href="/assets/go2-diagrams/wbc-full.svg">Open full diagram</a></div></noscript>
 </figure>
 </section>
-<section class="chapter wide">
+<section class="chapter wide go2-explainer">
 <div class="story">
 <h2>Formulating the weighted quadratic program</h2>
 <p>The WBC decision vector contains generalized base and joint accelerations, foot contact forces and joint torques. Its weighted least-squares tasks track swing-foot motion, base acceleration and contact-force references derived from the NMPC policy. The equations of motion, stance-foot acceleration constraints, zero swing-foot force, the friction pyramid and joint torque limits constrain the solution. qpOASES solves the resulting quadratic program, whose last twelve decision variables are the feedforward joint torques.</p>
