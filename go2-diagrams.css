@@ -1,0 +1,15 @@
+/* Independent, accessible detail-level controls for the Go2 architecture diagrams. */
+.diagram-viewer { min-width:0; align-self:start; }
+.diagram-viewer .diagram-toolbar { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 12px; background:#151515; border-bottom:1px solid #ffffff28; flex-wrap:wrap; }
+.diagram-viewer .diagram-toolbar-label { color:#e1e1e1; font:500 12px/1.4 var(--body); text-transform:uppercase; letter-spacing:.08em; }
+.diagram-viewer .diagram-options { display:inline-flex; align-items:stretch; border:1px solid #ffffff55; border-radius:6px; padding:2px; gap:2px; background:#080808; }
+.diagram-viewer .diagram-options button { appearance:none; cursor:pointer; min-height:44px; min-width:70px; border:1px solid transparent; border-radius:4px; padding:8px 14px; font:600 13px/1.3 var(--body); color:#eee; background:transparent; }
+.diagram-viewer .diagram-options button[aria-pressed="true"] { color:#fff; background:#a32b2f; border-color:#ef7679; }
+@media (hover:hover) { .diagram-viewer .diagram-options button[aria-pressed="false"]:hover { background:#353535; } }
+.diagram-viewer .diagram-options button:focus-visible { outline:3px solid #fff; outline-offset:2px; }
+.diagram-viewer > a > img { background:#fff; aspect-ratio:auto; object-fit:contain; }
+.diagram-pair { display:grid; gap:16px; min-width:0; align-content:start; }
+.diagram-fallback { padding:10px 14px; }
+.diagram-fallback a { color:white; text-decoration:underline; }
+.diagram-fallback a::after { content:none; }
+@media(max-width:480px) { .diagram-viewer .diagram-options { flex:1; justify-content:stretch; } .diagram-viewer .diagram-options button { flex:1; } }

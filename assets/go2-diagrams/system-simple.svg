@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2640" height="1480" viewBox="0 0 2640 1480" font-family="Arial, Liberation Sans, Helvetica, sans-serif">
+<rect x="0" y="0" width="2640" height="1480" fill="#ffffff"/>
+<text data-cell="title" x="540" y="51" font-size="22" font-weight="bold" fill="#000000">Go2 Terrain-Aware Locomotion: Process-only</text>
+<g data-cell="e2"><path d="M1990,250 L2080,250 L2080,450 L910,450 L910,670 L991,670" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1000,670 991,674 991,666" fill="#262626" stroke="none"/></g>
+<g data-cell="e19"><path d="M1570,310 L1640,310 L1640,420 L570,420 L570,1160 L1140,1160 L1140,1181" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1140,1190 1136,1181 1144,1181" fill="#262626" stroke="none"/></g>
+<g data-cell="e24"><path d="M1570,840 L1670,840 L1670,740 L1790,740 L1790,710 L1811,710" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1820,710 1811,714 1811,706" fill="#262626" stroke="none"/></g>
+<g data-cell="e7"><path d="M1570,670 L1811,670" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1820,670 1811,674 1811,666" fill="#262626" stroke="none"/></g>
+<g data-cell="e4"><path d="M1990,690 L2080,690 L2080,960 L910,960 L910,1155 A5,5 0 0 1 910,1165 L910,1220 L991,1220" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1000,1220 991,1224 991,1216" fill="#262626" stroke="none"/></g>
+<g data-cell="e8"><path d="M1170,1240 L1391,1240" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1400,1240 1391,1244 1391,1236" fill="#262626" stroke="none"/></g>
+<g data-cell="e12"><path d="M770,500 L880,500 L880,750 L1640,750 L1640,700 L1780,700 L1780,675 A5,5 0 0 0 1780,665 L1780,650 L1811,650" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1820,650 1811,654 1811,646" fill="#262626" stroke="none"/></g>
+<g data-cell="e0"><path d="M1570,900 L1791,900" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1800,900 1791,904 1791,896" fill="#262626" stroke="none"/></g>
+<g data-cell="e1"><path d="M1900,830 L1900,729" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1900,720 1904,729 1896,729" fill="#262626" stroke="none"/></g>
+<g data-cell="e3"><path d="M1170,240 L1391,240" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1400,240 1391,244 1391,236" fill="#262626" stroke="none"/></g>
+<g data-cell="e5"><path d="M1170,670 L1391,670" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1400,670 1391,674 1391,666" fill="#262626" stroke="none"/></g>
+<g data-cell="e6"><path d="M1570,210 L1770,210 L1770,230 L1811,230" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1820,230 1811,234 1811,226" fill="#262626" stroke="none"/></g>
+<g data-cell="e9"><path d="M1990,270 L2020,270 L2020,445 A5,5 0 0 1 2020,455 L2020,660 L2100,660 L2100,990 L1370,990 L1370,965 A5,5 0 0 0 1370,955 L1370,800 L1560,800 L1560,821" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1560,830 1556,821 1564,821" fill="#262626" stroke="none"/></g>
+<g data-cell="e11"><path d="M770,520 L830,520 L830,770 L1640,770 L1640,835 A5,5 0 0 1 1640,845 L1640,860 L1791,860" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1800,860 1791,864 1791,856" fill="#262626" stroke="none"/></g>
+<g data-cell="e14"><path d="M770,540 L800,540 L800,1155 A5,5 0 0 1 800,1165 L800,1200 L905,1200 A5,5 0 0 1 915,1200 L991,1200" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1000,1200 991,1204 991,1196" fill="#262626" stroke="none"/></g>
+<g data-cell="e20"><path d="M770,210 L960,210 L960,90 L1790,90 L1790,210 L1811,210" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1820,210 1811,214 1811,206" fill="#262626" stroke="none"/></g>
+<g data-cell="e22"><path d="M770,230 L991,230" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1000,230 991,234 991,226" fill="#262626" stroke="none"/></g>
+<g data-cell="e23"><path d="M770,250 L830,250 L830,340 L1330,340 L1330,260 L1391,260" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1400,260 1391,264 1391,256" fill="#262626" stroke="none"/></g>
+<g data-cell="e13"><path d="M770,460 L880,460 L880,425 A5,5 0 0 0 880,415 L880,370 L1370,370 L1370,310 L1391,310" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1400,310 1391,314 1391,306" fill="#262626" stroke="none"/></g>
+<g data-cell="e16"><path d="M1570,230 L1730,230 L1730,445 A5,5 0 0 1 1730,455 L1730,630 L1811,630" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1820,630 1811,634 1811,626" fill="#262626" stroke="none"/></g>
+<g data-cell="e17"><path d="M1570,250 L1670,250 L1670,445 A5,5 0 0 1 1670,455 L1670,580 L1160,580 L1160,611" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1160,620 1156,611 1164,611" fill="#262626" stroke="none"/></g>
+<g data-cell="e21"><path d="M770,270 L800,270 L800,390 L540,390 L540,1350 L1360,1350 L1360,1245 A5,5 0 0 0 1360,1235 L1360,1200 L1391,1200" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1400,1200 1391,1204 1391,1196" fill="#262626" stroke="none"/></g>
+<g data-cell="e10"><path d="M1990,710 L2030,710 L2030,955 A5,5 0 0 1 2030,965 L2030,985 A5,5 0 0 1 2030,995 L2030,1160 L1560,1160 L1560,1181" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1560,1190 1556,1181 1564,1181" fill="#262626" stroke="none"/></g>
+<g data-cell="e15"><path d="M1570,290 L1665,290 A5,5 0 0 1 1675,290 L1700,290 L1700,445 A5,5 0 0 1 1700,455 L1700,665 A5,5 0 0 1 1700,675 L1700,695 A5,5 0 0 1 1700,705 L1700,735 A5,5 0 0 1 1700,745 L1700,840 L1791,840" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1800,840 1791,844 1791,836" fill="#262626" stroke="none"/></g>
+<g data-cell="e25"><path d="M1570,920 L1600,920 L1600,955 A5,5 0 0 1 1600,965 L1600,985 A5,5 0 0 1 1600,995 L1600,1120 L1160,1120 L1160,1181" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1160,1190 1156,1181 1164,1181" fill="#262626" stroke="none"/></g>
+<g data-cell="e26"><path d="M1570,710 L1610,710 L1610,745 A5,5 0 0 1 1610,755 L1610,765 A5,5 0 0 1 1610,775 L1610,835 A5,5 0 0 1 1610,845 L1610,880 L1791,880" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1800,880 1791,884 1791,876" fill="#262626" stroke="none"/></g>
+<g data-cell="e18"><path d="M1570,270 L1610,270 L1610,285 A5,5 0 0 1 1610,295 L1610,305 A5,5 0 0 1 1610,315 L1610,415 A5,5 0 0 1 1610,425 L1610,445 A5,5 0 0 1 1610,455 L1610,550 L1480,550 L1480,575 A5,5 0 0 1 1480,585 L1480,611" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1480,620 1476,611 1484,611" fill="#262626" stroke="none"/></g>
+<g data-cell="sensors"><rect x="600" y="180" width="170" height="100" fill="#ffe0df" stroke="#a23c3c" stroke-width="1.5"/><text x="685.0" y="235.8" font-size="16" text-anchor="middle" fill="#000000">Sensors</text></g>
+<g data-cell="rm"><rect x="600" y="450" width="170" height="100" fill="#ffe4cc" stroke="#a35420" stroke-width="1.5"/><text x="685.0" y="505.8" font-size="16" text-anchor="middle" fill="#000000">Robot Model</text></g>
+<g data-cell="loc"><rect x="1000" y="180" width="170" height="100" fill="#ddecff" stroke="#365d9b" stroke-width="1.5"/><text x="1085.0" y="235.8" font-size="16" text-anchor="middle" fill="#000000">Localization</text></g>
+<g data-cell="se"><rect x="1400" y="150" width="170" height="170" fill="#ffe4cc" stroke="#a35420" stroke-width="1.5"/><text x="1485.0" y="240.8" font-size="16" text-anchor="middle" fill="#000000">State Estimation</text></g>
+<g data-cell="em"><rect x="1820" y="180" width="170" height="100" fill="#ddecff" stroke="#365d9b" stroke-width="1.5"/><text x="1905.0" y="235.8" font-size="16" text-anchor="middle" fill="#000000">Elevation Mapping</text></g>
+<g data-cell="pp"><rect x="1000" y="620" width="170" height="100" fill="#ddecff" stroke="#365d9b" stroke-width="1.5"/><text x="1085.0" y="675.8" font-size="16" text-anchor="middle" fill="#000000">Path Planner</text></g>
+<g data-cell="tf"><rect x="1400" y="620" width="170" height="100" fill="#ddecff" stroke="#365d9b" stroke-width="1.5"/><text x="1485.0" y="675.8" font-size="16" text-anchor="middle" fill="#000000">Trajectory Follower</text></g>
+<g data-cell="mpc"><rect x="1820" y="620" width="170" height="100" fill="#ffe4cc" stroke="#a35420" stroke-width="1.5"/><text x="1905.0" y="675.8" font-size="16" text-anchor="middle" fill="#000000">MPC</text></g>
+<g data-cell="terr"><rect x="1400" y="830" width="170" height="100" fill="#ffe4cc" stroke="#a35420" stroke-width="1.5"/><text x="1485.0" y="885.8" font-size="16" text-anchor="middle" fill="#000000">Terrain Processing</text></g>
+<g data-cell="lrg"><rect x="1800" y="830" width="200" height="100" fill="#ffe4cc" stroke="#a35420" stroke-width="1.5"/><text x="1900.0" y="885.8" font-size="16" text-anchor="middle" fill="#000000">Locomotion Reference</text></g>
+<g data-cell="wbc"><rect x="1000" y="1190" width="170" height="100" fill="#ffe4cc" stroke="#a35420" stroke-width="1.5"/><text x="1085.0" y="1245.8" font-size="16" text-anchor="middle" fill="#000000">WBC</text></g>
+<g data-cell="exe"><rect x="1400" y="1190" width="170" height="100" fill="#ffe0df" stroke="#a23c3c" stroke-width="1.5"/><text x="1485.0" y="1245.8" font-size="16" text-anchor="middle" fill="#000000">Execution Interface</text></g>
+<g data-cell="legend"><rect x="540" y="1400" width="1390" height="40" fill="#ffffff" stroke="#808080" stroke-width="1"/><text x="550" y="1424.5" font-size="16" font-weight="bold">Legend</text>
+<rect data-cell="legend_sw0" x="632.9375" y="1412" width="30" height="16" fill="#ffe4cc" stroke="#a35420" stroke-width="1.5"/>
+<text data-cell="legend_tx0" x="670.9375" y="1424.5" font-size="16">EECE5550 core implementation</text>
+<rect data-cell="legend_sw1" x="924.78125" y="1412" width="30" height="16" fill="#ddecff" stroke="#365d9b" stroke-width="1.5"/>
+<text data-cell="legend_tx1" x="962.78125" y="1424.5" font-size="16">EECE5554 implementation</text>
+<rect data-cell="legend_sw2" x="1181.03125" y="1412" width="30" height="16" fill="#ffe0df" stroke="#a23c3c" stroke-width="1.5"/>
+<text data-cell="legend_tx2" x="1219.03125" y="1424.5" font-size="16">Third-party library / driver / framework</text>
+<rect data-cell="legend_sw3" x="1511.953125" y="1412" width="30" height="16" fill="#ffffff" stroke="#000000" stroke-width="2.5"/>
+<text data-cell="legend_tx3" x="1549.953125" y="1424.5" font-size="16">Data object</text>
+<rect data-cell="legend_sw4" x="1656.96875" y="1412" width="30" height="16" fill="none" stroke="#404040" stroke-width="1.5" stroke-dasharray="8 4"/>
+<text data-cell="legend_tx4" x="1694.96875" y="1424.5" font-size="16">Subsystem boundary (dashed)</text>
+</g></svg>

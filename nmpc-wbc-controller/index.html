@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>NMPC-WBC Legged Controller | Aidan Carrier</title><meta content="A path describes where a robot should go. It does not specify how a floating body and twelve actuated joints should coordinate contact forces, footholds, and joint torques. This project studies that connection for the Unitree Go2." name="description"/><meta content="#080808" name="theme-color"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e1252f'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='white'%3EAC%3C/text%3E%3C/svg%3E" rel="icon"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="/site.css?v=photo-space-2" rel="stylesheet"/><script defer="" src="/site.js?v=upward-fade-2"></script><link rel="canonical" href="https://www.aidanrc.com/nmpc-wbc-controller/"></head><body><a class="skip" href="#main">Skip to content</a>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>NMPC-WBC Legged Controller | Aidan Carrier</title><meta content="A path describes where a robot should go. It does not specify how a floating body and twelve actuated joints should coordinate contact forces, footholds, and joint torques. This project studies that connection for the Unitree Go2." name="description"/><meta content="#080808" name="theme-color"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e1252f'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='white'%3EAC%3C/text%3E%3C/svg%3E" rel="icon"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="/site.css?v=photo-space-2" rel="stylesheet"/><script defer="" src="/site.js?v=upward-fade-2"></script><link rel="canonical" href="https://www.aidanrc.com/nmpc-wbc-controller/"><link rel="stylesheet" href="/go2-diagrams.css?v=1"/>
+<script defer src="/go2-diagrams.js?v=1"></script>
+</head><body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <div class="header-inner"><a class="brand" href="/">Aidan Carrier</a><button aria-controls="navigation" aria-expanded="false" class="menu-toggle">Menu</button>
 <nav aria-label="Main navigation" id="navigation"><a href="/about/">About</a><a aria-current="page" href="/projects/">Projects</a><a href="/experience/">Experience</a><a href="/contact-us/">Contact</a><a class="github-link" href="https://github.com/ArcKnight01" rel="noopener noreferrer" target="_blank">GitHub</a></nav></div></header>
@@ -22,21 +24,74 @@
 <section class="chapter wide">
 <div class="story">
 <h2>System architecture and state estimation</h2>
-<p>Our custom contact-aided error-state Kalman filter (ESKF) fused inertial measurements with joint kinematics and foot-contact information to estimate the robot's base pose and velocity. We also incorporated FAST-LIO odometry corrections to mitigate accumulated drift.</p><div class="plates"><figure class="shot"><a href="/assets/go2-system.webp"><img alt="System architecture · navigation, estimation and control" height="782" loading="lazy" src="/assets/go2-system.webp" width="2200"/><span aria-hidden="true">System architecture · navigation, estimation and control</span></a></figure><figure class="shot"><a href="/assets/go2-estimator.webp"><img alt="Contact-aided state estimator" height="1276" loading="lazy" src="/assets/go2-estimator.webp" width="2400"/><span aria-hidden="true">Contact-aided state estimator</span></a></figure></div></div>
+<p>Our custom contact-aided error-state Kalman filter (ESKF) fused inertial measurements with joint kinematics and foot-contact information to estimate the robot's base pose and velocity. We also incorporated FAST-LIO odometry corrections to mitigate accumulated drift.</p><div class="plates"><figure class="shot diagram-viewer" data-diagram-viewer>
+<div class="diagram-toolbar" aria-label="System architecture · navigation, estimation and control">
+<div class="diagram-toolbar-label">Diagram view</div>
+<div class="diagram-options" role="group" aria-label="System architecture · navigation, estimation and control detail level">
+<button type="button" aria-pressed="true" aria-label="Simple (process only)" data-src="/assets/go2-diagrams/system-simple.svg" data-width="2640" data-height="1480" data-alt="System architecture · navigation, estimation and control (process-only diagram)">Simple</button>
+<button type="button" aria-pressed="false" aria-label="Full diagram" data-src="/assets/go2-diagrams/system-full.svg" data-width="4670" data-height="2630" data-alt="System architecture · navigation, estimation and control (full diagram)">Full</button>
+</div>
+</div>
+<a href="/assets/go2-diagrams/system-simple.svg"><img alt="System architecture · navigation, estimation and control (process-only diagram)" height="1480" loading="lazy" src="/assets/go2-diagrams/system-simple.svg" width="2640"/><span aria-hidden="true">System architecture · navigation, estimation and control</span></a>
+<noscript><div class="diagram-fallback"><a href="/assets/go2-diagrams/system-full.svg">Open full diagram</a></div></noscript>
+</figure><figure class="shot diagram-viewer" data-diagram-viewer>
+<div class="diagram-toolbar" aria-label="Contact-aided state estimator">
+<div class="diagram-toolbar-label">Diagram view</div>
+<div class="diagram-options" role="group" aria-label="Contact-aided state estimator detail level">
+<button type="button" aria-pressed="true" aria-label="Simple (process only)" data-src="/assets/go2-diagrams/estimator-simple.svg" data-width="1940" data-height="1090" data-alt="Contact-aided state estimator (process-only diagram)">Simple</button>
+<button type="button" aria-pressed="false" aria-label="Full diagram" data-src="/assets/go2-diagrams/estimator-full.svg" data-width="2610" data-height="1470" data-alt="Contact-aided state estimator (full diagram)">Full</button>
+</div>
+</div>
+<a href="/assets/go2-diagrams/estimator-simple.svg"><img alt="Contact-aided state estimator (process-only diagram)" height="1090" loading="lazy" src="/assets/go2-diagrams/estimator-simple.svg" width="1940"/><span aria-hidden="true">Contact-aided state estimator</span></a>
+<noscript><div class="diagram-fallback"><a href="/assets/go2-diagrams/estimator-full.svg">Open full diagram</a></div></noscript>
+</figure></div></div>
 </section>
 <section class="chapter paired">
 <div class="story">
 <h2>Terrain-aware locomotion reference</h2>
 <p>The locomotion reference generated the desired body motion, gait schedule and planned footholds. The terrain-aware foothold planner refined nominal touchdown positions using the elevation map, evaluating candidate footholds based on terrain geometry and feasibility while limiting abrupt changes during swing. The resulting foothold and body references informed the NMPC, with the contact schedule coordinating stance and swing trajectories.</p>
 </div>
-<figure class="shot"><a href="/assets/go2-footholds.webp"><img alt="Locomotion reference · gait, footholds and swing trajectories" height="765" loading="lazy" src="/assets/go2-footholds.webp" width="2200"/><span aria-hidden="true">Locomotion reference · gait, footholds and swing trajectories</span></a></figure>
+<figure class="shot diagram-viewer" data-diagram-viewer>
+<div class="diagram-toolbar" aria-label="Locomotion reference · gait, footholds and swing trajectories">
+<div class="diagram-toolbar-label">Diagram view</div>
+<div class="diagram-options" role="group" aria-label="Locomotion reference · gait, footholds and swing trajectories detail level">
+<button type="button" aria-pressed="true" aria-label="Simple (process only)" data-src="/assets/go2-diagrams/locomotion-simple.svg" data-width="1920" data-height="1080" data-alt="Locomotion reference · gait, footholds and swing trajectories (process-only diagram)">Simple</button>
+<button type="button" aria-pressed="false" aria-label="Full diagram" data-src="/assets/go2-diagrams/locomotion-full.svg" data-width="3040" data-height="1710" data-alt="Locomotion reference · gait, footholds and swing trajectories (full diagram)">Full</button>
+</div>
+</div>
+<a href="/assets/go2-diagrams/locomotion-simple.svg"><img alt="Locomotion reference · gait, footholds and swing trajectories (process-only diagram)" height="1080" loading="lazy" src="/assets/go2-diagrams/locomotion-simple.svg" width="1920"/><span aria-hidden="true">Locomotion reference · gait, footholds and swing trajectories</span></a>
+<noscript><div class="diagram-fallback"><a href="/assets/go2-diagrams/locomotion-full.svg">Open full diagram</a></div></noscript>
+</figure>
 </section>
 <section class="chapter paired">
 <div class="story">
 <h2>Terrain-aware NMPC and whole-body control</h2>
 <p>Our centroidal NMPC used OCS2's multiple-shooting sequential quadratic programming (SQP) formulation, solved using HPIPM, to optimize predicted body motion, contact forces and joint velocities over a 0.75-second horizon. The nominal MPC update target was 100 Hz, with the latest available policy evaluated between solves. Terrain-aware reference tracking and contact constraints accounted for the planned footholds and surface geometry.</p>
 <p>The custom whole-body controller formulated a weighted quadratic program (QP) using the floating-base rigid-body model from Pinocchio. At a nominal 200 Hz, qpOASES computed joint torques by tracking the NMPC policy while accounting for full-body dynamics, friction, contact and actuator constraints.</p></div>
-<figure class="shot"><a href="/assets/go2-wbc.webp"><img alt="Whole-body controller and joint commands" height="1411" loading="lazy" src="/assets/go2-wbc.webp" width="2400"/><span aria-hidden="true">Whole-body controller and joint commands</span></a></figure>
+<div class="diagram-pair">
+<figure class="shot diagram-viewer" data-diagram-viewer>
+<div class="diagram-toolbar" aria-label="Model predictive control · observation, references and optimization">
+<div class="diagram-toolbar-label">Diagram view</div>
+<div class="diagram-options" role="group" aria-label="Model predictive control · observation, references and optimization detail level">
+<button type="button" aria-pressed="true" aria-label="Simple (process only)" data-src="/assets/go2-diagrams/mpc-simple.svg" data-width="2490" data-height="1400" data-alt="Model predictive control · observation, references and optimization (process-only diagram)">Simple</button>
+<button type="button" aria-pressed="false" aria-label="Full diagram" data-src="/assets/go2-diagrams/mpc-full.svg" data-width="4020" data-height="2270" data-alt="Model predictive control · observation, references and optimization (full diagram)">Full</button>
+</div>
+</div>
+<a href="/assets/go2-diagrams/mpc-simple.svg"><img alt="Model predictive control · observation, references and optimization (process-only diagram)" height="1400" loading="lazy" src="/assets/go2-diagrams/mpc-simple.svg" width="2490"/><span aria-hidden="true">Model predictive control · observation, references and optimization</span></a>
+<noscript><div class="diagram-fallback"><a href="/assets/go2-diagrams/mpc-full.svg">Open full diagram</a></div></noscript>
+</figure>
+<figure class="shot diagram-viewer" data-diagram-viewer>
+<div class="diagram-toolbar" aria-label="Whole-body controller and joint commands">
+<div class="diagram-toolbar-label">Diagram view</div>
+<div class="diagram-options" role="group" aria-label="Whole-body controller and joint commands detail level">
+<button type="button" aria-pressed="true" aria-label="Simple (process only)" data-src="/assets/go2-diagrams/wbc-simple.svg" data-width="2930" data-height="1650" data-alt="Whole-body controller and joint commands (process-only diagram)">Simple</button>
+<button type="button" aria-pressed="false" aria-label="Full diagram" data-src="/assets/go2-diagrams/wbc-full.svg" data-width="3940" data-height="2220" data-alt="Whole-body controller and joint commands (full diagram)">Full</button>
+</div>
+</div>
+<a href="/assets/go2-diagrams/wbc-simple.svg"><img alt="Whole-body controller and joint commands (process-only diagram)" height="1650" loading="lazy" src="/assets/go2-diagrams/wbc-simple.svg" width="2930"/><span aria-hidden="true">Whole-body controller and joint commands</span></a>
+<noscript><div class="diagram-fallback"><a href="/assets/go2-diagrams/wbc-full.svg">Open full diagram</a></div></noscript>
+</figure>
+</div>
 </section>
 <section class="chapter wide">
 <div class="story">

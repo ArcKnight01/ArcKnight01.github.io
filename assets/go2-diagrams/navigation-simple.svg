@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1550" height="870" viewBox="0 0 1550 870" font-family="Arial, Liberation Sans, Helvetica, sans-serif">
+<rect x="0" y="0" width="1550" height="870" fill="#ffffff"/>
+<text data-cell="title" x="200" y="51" font-size="22" font-weight="bold" fill="#000000">EECE5554 Robot Sensing and Navigation: Process-only</text>
+<g data-cell="e5"><path d="M1260,390 L1350,390 L1350,530 L200,530 L200,660 L281,660" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="290,660 281,664 281,656" fill="#262626" stroke="none"/></g>
+<g data-cell="e0"><path d="M460,390 L681,390" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="690,390 681,394 681,386" fill="#262626" stroke="none"/></g>
+<g data-cell="e1"><path d="M460,170 L490,170 L490,90 L1060,90 L1060,350 L1081,350" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1090,350 1081,354 1081,346" fill="#262626" stroke="none"/></g>
+<g data-cell="e2"><path d="M860,660 L1081,660" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1090,660 1081,664 1081,656" fill="#262626" stroke="none"/></g>
+<g data-cell="e4"><path d="M460,660 L681,660" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="690,660 681,664 681,656" fill="#262626" stroke="none"/></g>
+<g data-cell="e6"><path d="M460,190 L660,190 L660,350 L681,350" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="690,350 681,354 681,346" fill="#262626" stroke="none"/></g>
+<g data-cell="e7"><path d="M860,390 L1081,390" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="1090,390 1081,394 1081,386" fill="#262626" stroke="none"/></g>
+<g data-cell="e8"><path d="M460,210 L530,210 L530,310 L370,310 L370,331" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="370,340 366,331 374,331" fill="#262626" stroke="none"/></g>
+<g data-cell="e9"><path d="M860,170 L890,170 L890,270 L770,270 L770,331" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="770,340 766,331 774,331" fill="#262626" stroke="none"/></g>
+<g data-cell="e3"><path d="M860,410 L960,410 L960,525 A5,5 0 0 1 960,535 L960,580 L770,580 L770,601" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="770,610 766,601 774,601" fill="#262626" stroke="none"/></g>
+<g data-cell="e10"><path d="M860,430 L930,430 L930,500 L450,500 L450,525 A5,5 0 0 1 450,535 L450,601" fill="none" stroke="#262626" stroke-width="1.5"/><polygon points="450,610 446,601 454,601" fill="#262626" stroke="none"/></g>
+<g data-cell="sensors"><rect x="290" y="120" width="170" height="100" fill="#ffe0df" stroke="#a23c3c" stroke-width="1.5"/><text x="375.0" y="175.8" font-size="16" text-anchor="middle" fill="#000000">Sensors</text></g>
+<g data-cell="rm"><rect x="690" y="120" width="170" height="100" fill="#ffe4cc" stroke="#a35420" stroke-width="1.5"/><text x="775.0" y="175.8" font-size="16" text-anchor="middle" fill="#000000">Robot Model</text></g>
+<g data-cell="loc"><rect x="290" y="340" width="170" height="100" fill="#dcf2e3" stroke="#2e7d4f" stroke-width="1.5"/><text x="375.0" y="395.8" font-size="16" text-anchor="middle" fill="#000000">Localization</text></g>
+<g data-cell="se"><rect x="690" y="340" width="170" height="100" fill="#ffe4cc" stroke="#a35420" stroke-width="1.5"/><text x="775.0" y="395.8" font-size="16" text-anchor="middle" fill="#000000">State Estimation</text></g>
+<g data-cell="em"><rect x="1090" y="340" width="170" height="100" fill="#ddecff" stroke="#365d9b" stroke-width="1.5"/><text x="1175.0" y="395.8" font-size="16" text-anchor="middle" fill="#000000">Elevation Mapping</text></g>
+<g data-cell="pp"><rect x="290" y="610" width="170" height="100" fill="#ddecff" stroke="#365d9b" stroke-width="1.5"/><text x="375.0" y="665.8" font-size="16" text-anchor="middle" fill="#000000">Path Planner</text></g>
+<g data-cell="tf"><rect x="690" y="610" width="170" height="100" fill="#ddecff" stroke="#365d9b" stroke-width="1.5"/><text x="775.0" y="665.8" font-size="16" text-anchor="middle" fill="#000000">Trajectory Follower</text></g>
+<g data-cell="controller"><rect x="1090" y="610" width="170" height="100" fill="#ffe4cc" stroke="#a35420" stroke-width="1.5"/><text x="1175.0" y="665.8" font-size="16" text-anchor="middle" fill="#000000">Legged Controller</text></g>
+<g data-cell="legend"><rect x="200" y="760" width="1000" height="66" fill="#ffffff" stroke="#808080" stroke-width="1"/><text x="210" y="797.5" font-size="16" font-weight="bold">Legend</text>
+<rect data-cell="legend_sw0" x="292.9375" y="772" width="30" height="16" fill="#ffe4cc" stroke="#a35420" stroke-width="1.5"/>
+<text data-cell="legend_tx0" x="330.9375" y="784.5" font-size="16">EECE5550 core implementation</text>
+<rect data-cell="legend_sw1" x="584.78125" y="772" width="30" height="16" fill="#ddecff" stroke="#365d9b" stroke-width="1.5"/>
+<text data-cell="legend_tx1" x="622.78125" y="784.5" font-size="16">EECE5554 implementation</text>
+<rect data-cell="legend_sw2" x="841.03125" y="772" width="30" height="16" fill="#dcf2e3" stroke="#2e7d4f" stroke-width="1.5"/>
+<text data-cell="legend_tx2" x="879.03125" y="784.5" font-size="16">EECE5554 proposed / not yet implemented</text>
+<rect data-cell="legend_sw3" x="292.9375" y="798" width="30" height="16" fill="#ffe0df" stroke="#a23c3c" stroke-width="1.5"/>
+<text data-cell="legend_tx3" x="330.9375" y="810.5" font-size="16">Third-party library / driver / framework</text>
+<rect data-cell="legend_sw4" x="623.859375" y="798" width="30" height="16" fill="#ffffff" stroke="#000000" stroke-width="2.5"/>
+<text data-cell="legend_tx4" x="661.859375" y="810.5" font-size="16">Data object</text>
+<rect data-cell="legend_sw5" x="768.875" y="798" width="30" height="16" fill="none" stroke="#404040" stroke-width="1.5" stroke-dasharray="8 4"/>
+<text data-cell="legend_tx5" x="806.875" y="810.5" font-size="16">Subsystem boundary (dashed)</text>
+</g></svg>
