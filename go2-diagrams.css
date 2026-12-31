@@ -27,3 +27,15 @@
   .chapter.paired.right:has(> .diagram-detail-grid) > :nth-last-child(2) { grid-area:1 / 2; }
 }
 @media(max-width:800px) { .chapter.paired > .diagram-detail-grid:last-child { grid-area:auto; } }
+
+/* Pair each explanation with its diagram when both have comfortable space. */
+.go2-explainer { gap:clamp(24px,3vw,46px); }
+.go2-explainer > .diagram-viewer { align-self:center; }
+@media(min-width:1000px) {
+  .go2-explainer { grid-template-columns:minmax(0, 42fr) minmax(0, 58fr); }
+  .go2-explainer > .story { grid-area:1 / 1; }
+  .go2-explainer > .diagram-viewer { grid-area:1 / 2; }
+  .go2-explainer.diagram-left { grid-template-columns:minmax(0, 58fr) minmax(0, 42fr); }
+  .go2-explainer.diagram-left > .story { grid-area:1 / 2; }
+  .go2-explainer.diagram-left > .diagram-viewer { grid-area:1 / 1; }
+}
