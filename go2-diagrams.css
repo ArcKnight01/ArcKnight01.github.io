@@ -18,3 +18,12 @@
 .diagram-detail-grid { grid-column:1/-1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; min-width:0; align-items:start; }
 @media(min-width:1250px) { .diagram-detail-grid-three { grid-template-columns:repeat(3,minmax(0,1fr)); } }
 @media(max-width:800px) { .diagram-detail-grid { grid-template-columns:minmax(0,1fr); gap:16px; } }
+
+/* Retain the paired overview layout; detail cards belong on their own full-width row. */
+@media(min-width:801px) {
+  .chapter.paired > .diagram-detail-grid:last-child { grid-area:2 / 1 / auto / -1; }
+  .chapter.paired:nth-of-type(odd):has(> .diagram-detail-grid) > :nth-last-child(2),
+  .chapter.paired.left:has(> .diagram-detail-grid) > :nth-last-child(2) { grid-area:1 / 1; }
+  .chapter.paired.right:has(> .diagram-detail-grid) > :nth-last-child(2) { grid-area:1 / 2; }
+}
+@media(max-width:800px) { .chapter.paired > .diagram-detail-grid:last-child { grid-area:auto; } }
