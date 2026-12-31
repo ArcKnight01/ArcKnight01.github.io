@@ -510,7 +510,9 @@
       "Mapping",
       "Sensor data analysis",
       "Build systems",
-      "RViz"
+      "RViz",
+      "XML",
+      "xacro"
     ],
     "preview_description": [
       "During my undergraduate research at Professor Alireza Ramezani’s Silicon Synapse Lab at Northeastern’s Institute for Experiential Robotics, I worked on Husky Carbon, a biomimetic multimodal quadrupedal robot capable of walking, trotting, running and flying in simulation. My research involved model-based locomotion, multimodal control, perception and autonomous navigation, using Gazebo 11, ROS Noetic, RViz, Ubuntu 20.04 and ArduPilot.",
@@ -931,7 +933,11 @@
       "Technical documentation",
       "Git",
       "GitHub",
-      "Software debugging"
+      "Software debugging",
+      "Power systems",
+      "Communication systems",
+      "Telemetry",
+      "PiCamera"
     ],
     "original_site_listing": {
       "title": "MIT Lincoln Labs BeaverWorks Summer Institute 'Build A CubeSat\" Internship/TA-ship",
@@ -1607,7 +1613,10 @@
       "Prototyping",
       "Market research",
       "Software design",
-      "Project management"
+      "Project management",
+      "Business planning",
+      "Squarespace",
+      "Web design"
     ],
     "original_site_listing": {
       "title": "DriverJolt",
