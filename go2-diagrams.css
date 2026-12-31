@@ -13,3 +13,8 @@
 .diagram-fallback a { color:white; text-decoration:underline; }
 .diagram-fallback a::after { content:none; }
 @media(max-width:480px) { .diagram-viewer .diagram-options { flex:1; justify-content:stretch; } .diagram-viewer .diagram-options button { flex:1; } }
+
+/* Detailed component diagrams sit below their corresponding overview section. */
+.diagram-detail-grid { grid-column:1/-1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; min-width:0; align-items:start; }
+@media(min-width:1250px) { .diagram-detail-grid-three { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:800px) { .diagram-detail-grid { grid-template-columns:minmax(0,1fr); gap:16px; } }
